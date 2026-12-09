@@ -1,0 +1,34 @@
+# The Load Test — EP01 Raw Output SHA256 Checksums (stark-2, single RTX 3090 24GB, 2026-12-10)
+# Phase A: Tela v0.5.18 spark=off (dense) 5s 768p
+8f64dac134d302f7b2be5a0ae43f14a7056932d6601e21b65e83893acbd12afd  tela_nospark_5s_seed53.mp4
+015002624e9f4e5d46dd2be96372e82e8e7262522994881645d635b1145825cb  tela_nospark_5s_seed54.mp4
+66022c19ed9605bc6fa20733773f692f122799deddb7d24fdcf615cb4e77114c  tela_nospark_5s_seed55.mp4
+
+# Phase B: Tela v0.5.18 spark=on 15s 480p (identical R2VA prompt to ComfyUI)
+40f641aeedd637885f4af439761013a26a0897d4809367b1022111ff80086901  tela_sameprompt_15s_seed46.mp4
+6205b940979a27bb90e4475cff430dea16316eb0a7c93be04b50b09e8baaa130  tela_sameprompt_15s_seed47.mp4
+a8a230b38465d16faa5221161c92423eac1fb1599e55963f70adac9f79959a96  tela_sameprompt_15s_seed48.mp4
+
+# Phase C: ComfyUI v0.48.0 native BlockSparseAttention (spark-attn, keep_percent=20, exact_kv_and_rows)
+015ab85cdf526158639fdabb0e1a99dec2b5972e5ec975bb21a772211bbf2749  comfy048_spark_5s_seed53_00001_.mp4
+6ed69571e02a9fabf9b1eb3b44ce12d6b92e702798dd552d31fbe7513ead82a9  comfy048_spark_5s_seed54_00001_.mp4
+e4abda0237441c87f9b016cdda91c31618003bd9d9b81af7b5025f255775cad4  comfy048_spark_5s_seed55_00001_.mp4
+38a1ff83118d6c3a6ac190fcca3d8009d918e1022b438338ed56769fb88e8092  comfy048_spark_15s_seed46_00001_.mp4
+15e1a892755c991123b7ba4574a995144038db960dba75086821fa3b62b0a704  comfy048_spark_15s_seed47_00001_.mp4
+bb693e8a5cc9b75a5be9321c561454bfb8e65c4395ced15389fa8d8eb108b0ea  comfy048_spark_15s_seed48_00001_.mp4
+
+# Phase D: Tela v0.5.18 10-Clip Consecutive First-Pass Batch (7/10 Usable = 70%)
+48e54f7823c2e9a15c0208c62f2e362f66d2d11340e2c7234249300cb522f494  batch10_clip01_seed101.mp4  # PASS
+88a0ae03897ed3116f74f3921fd3e477ea325b4691bec11f47932f01796dde30  batch10_clip02_seed102.mp4  # PASS
+7d1f0c54834cfb00bd76091de892d35750fc96a66a6a162da88862b25e951fd8  batch10_clip03_seed103.mp4  # PASS
+0d218a58a80b540551c3306b913a0a888bedbc625918a001952258b1bcdc1e75  batch10_clip04_seed104.mp4  # FAIL (near-black frame)
+09efb565b354022c1155bb61dd87a10498509cac2103d58d6a68768e7041dc86  batch10_clip05_seed105.mp4  # PASS
+8090eb37bfb0b9b3379e95e83e0c3132c52d3e5f41cc9405508d16c6fd7e8048  batch10_clip06_seed106.mp4  # PASS
+89e8b6e1cc6e3637047493785a54ec18a36e79c6f5771af35891560cb5296c88  batch10_clip07_seed107.mp4  # PASS
+f6866e032954786441e02d2a09d4a12173415492d024fb99d423b56059fd0cfa  batch10_clip08_seed108.mp4  # FAIL (garbled keycap text)
+fdd0f5e411e914f12cfceba75382a7b22bd50f2aa00b40e8e165e69477a6e96b  batch10_clip09_seed109.mp4  # PASS
+70c35618aebe1c126d3d41b214f9452caccaee868e0470a79cad6c26cddbc994  batch10_clip10_seed110.mp4  # FAIL (underexposed blur)
+
+# Root-Cause Color-Bleed Verification (Tela v0.5.18 + 8-step Turbo LoRA, seed=53)
+3d1134fc86def426e31cf886168ec1279de6ca08a88f610d6743a0b7f039a8aa  tela_sparkon_turbolora_ref_seed53.mp4    # CLEAN (zero bleed)
+77a1272005d7a6191347a4f9542bb60328b488e87c5ed1319d1f21cf9a4d29c9  tela_sparkon_turbolora_noref_seed53.mp4  # CLEAN & FASTEST (124.5s)
