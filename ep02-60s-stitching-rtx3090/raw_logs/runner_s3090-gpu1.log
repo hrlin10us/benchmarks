@@ -1,0 +1,15 @@
+[GPU 1] RUN -> m1a_hardcut_768p_s07.mp4
+[GPU 1] DONE m1a_hardcut_768p_s07.mp4: rc=0 wall=205.61s metrics={'file': 'm1a_hardcut_768p_s07.mp4', 'exit_code': 0, 'wall_s': 205.61, 'encode_s': 27.77, 'dit_s': 155.65, 'vae_s': 10.27, 'total_s': 194.06, 'peak_mib': 22517}
+[GPU 1] RUN -> m1a_hardcut_768p_s08.mp4
+[GPU 1] DONE m1a_hardcut_768p_s08.mp4: rc=0 wall=182.86s metrics={'file': 'm1a_hardcut_768p_s08.mp4', 'exit_code': 0, 'wall_s': 182.86, 'encode_s': 4.51, 'dit_s': 158.36, 'vae_s': 10.26, 'total_s': 173.42, 'peak_mib': 22517}
+[GPU 1] RUN -> m1a_hardcut_768p_s09.mp4
+[GPU 1] DONE m1a_hardcut_768p_s09.mp4: rc=0 wall=179.52s metrics={'file': 'm1a_hardcut_768p_s09.mp4', 'exit_code': 0, 'wall_s': 179.52, 'encode_s': 6.66, 'dit_s': 158.29, 'vae_s': 10.27, 'total_s': 175.55, 'peak_mib': 22518}
+[GPU 1] RUN -> m1a_hardcut_768p_s10.mp4
+[GPU 1] DONE m1a_hardcut_768p_s10.mp4: rc=0 wall=175.85s metrics={'file': 'm1a_hardcut_768p_s10.mp4', 'exit_code': 0, 'wall_s': 175.85, 'encode_s': 2.23, 'dit_s': 159.24, 'vae_s': 10.28, 'total_s': 172.01, 'peak_mib': 22518}
+[GPU 1] RUN -> m1a_hardcut_768p_s11.mp4
+[GPU 1] DONE m1a_hardcut_768p_s11.mp4: rc=0 wall=179.58s metrics={'file': 'm1a_hardcut_768p_s11.mp4', 'exit_code': 0, 'wall_s': 179.58, 'encode_s': 6.64, 'dit_s': 158.58, 'vae_s': 10.27, 'total_s': 175.75, 'peak_mib': 22517}
+[GPU 1] RUN -> m1a_hardcut_768p_s12.mp4
+[GPU 1] DONE m1a_hardcut_768p_s12.mp4: rc=0 wall=175.68s metrics={'file': 'm1a_hardcut_768p_s12.mp4', 'exit_code': 0, 'wall_s': 175.68, 'encode_s': 2.24, 'dit_s': 159.08, 'vae_s': 10.29, 'total_s': 171.86, 'peak_mib': 22517}
+[GPU 1] RUN -> m3b_window_480p_60s_avg.mp4
+[GPU 1] DONE m3b_window_480p_60s_avg.mp4: rc=0 wall=1034.77s metrics={'file': 'm3b_window_480p_60s_avg.mp4', 'exit_code': 0, 'wall_s': 1034.77, 'encode_s': 2.22, 'dit_s': 985.48, 'vae_s': 40.58, 'total_s': 1028.54, 'peak_mib': 22758}
+=== ROLE s3090-gpu1 ALL DONE (7 jobs) ===

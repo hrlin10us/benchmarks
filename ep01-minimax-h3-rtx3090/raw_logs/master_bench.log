@@ -1,0 +1,585 @@
+=== PHASE A: Tela v0.5.18 spark=off 5s (seeds 53,54,55) ===
+--- PhaseA seed=53 2026-12-10T05:23:28+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 6.7 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  dense
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.40 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6991.3 sheet_ms=87.8 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=176.6 restore_ms=20.1 sample_ms=169514.3 decode_ms=10237.5
+render · render · 5.2 s at 0.98 MP · 187.5 s (DiT 169.5 · encode 7.1 · decode 10.2 · other 0.6) · 36.3 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.14s dit=169.49s vae=10.24s total=187.48s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22578
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed53.mp4 hit=0 encode_ms=7138.670923 sample_ms=169514.311924 decode_ms=10237.527037 s=188.051208
+WALL=195.13 MAXRSS=16046224
+8f64dac134d302f7b2be5a0ae43f14a7056932d6601e21b65e83893acbd12afd  ~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed53.mp4
+--- PhaseA seed=54 2026-12-10T05:26:43+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 7.8 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  dense
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.16 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6745.9 sheet_ms=88.6 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=173.0 restore_ms=20.3 sample_ms=170510.2 decode_ms=10276.5
+render · render · 5.2 s at 0.98 MP · 188.3 s (DiT 170.5 · encode 6.9 · decode 10.3 · other 0.6) · 36.5 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=6.94s dit=170.48s vae=10.28s total=188.34s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22578
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed54.mp4 hit=0 encode_ms=6942.571909 sample_ms=170510.237488 decode_ms=10276.478121 s=188.873233
+WALL=197.01 MAXRSS=16046352
+015002624e9f4e5d46dd2be96372e82e8e7262522994881645d635b1145825cb  ~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed54.mp4
+--- PhaseA seed=55 2026-12-10T05:30:00+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 7.2 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  dense
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.26 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6844.8 sheet_ms=88.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=180.1 restore_ms=20.4 sample_ms=170311.2 decode_ms=10233.7
+render · render · 5.2 s at 0.98 MP · 188.2 s (DiT 170.3 · encode 7.0 · decode 10.2 · other 0.7) · 36.4 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.01s dit=170.28s vae=10.23s total=188.22s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22578
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed55.mp4 hit=0 encode_ms=7013.439274 sample_ms=170311.170449 decode_ms=10233.740264 s=188.813021
+WALL=196.31 MAXRSS=16045888
+66022c19ed9605bc6fa20733773f692f122799deddb7d24fdcf615cb4e77114c  ~/the-load-test/ep01/bench_results/clips/tela_nospark_5s_seed55.mp4
+=== PHASE B: Tela v0.5.18 spark=on 15s SAME R2VA_PROMPT (seeds 46,47,48) ===
+--- PhaseB seed=46 2026-12-10T05:33:17+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 9.1 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.19 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6758.0 sheet_ms=76.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=194.2 restore_ms=13.6 sample_ms=136858.6 decode_ms=10490.4
+render · render · 15.1 s at 0.38 MP · 155.0 s (DiT 136.8 · encode 6.9 · decode 10.5 · other 0.8) · 10.3 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=6.93s dit=136.75s vae=10.49s total=155.02s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=23092
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed46.mp4 hit=0 encode_ms=6934.998751 sample_ms=136858.558356 decode_ms=10490.427594 s=155.751124
+WALL=165.46 MAXRSS=15984648
+40f641aeedd637885f4af439761013a26a0897d4809367b1022111ff80086901  ~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed46.mp4
+--- PhaseB seed=47 2026-12-10T05:36:02+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 7.3 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+[RESUME-GUARD 2026-12-10T05:36:15+08:00] Waiting for previous PID 848477 to finish current clip...
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.34 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6894.0 sheet_ms=76.2 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=200.0 restore_ms=13.3 sample_ms=136991.2 decode_ms=10504.0
+render · render · 15.1 s at 0.38 MP · 155.2 s (DiT 136.9 · encode 7.1 · decode 10.5 · other 0.7) · 10.3 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.07s dit=136.89s vae=10.50s total=155.19s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=23092
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed47.mp4 hit=0 encode_ms=7067.495288 sample_ms=136991.156370 decode_ms=10503.989129 s=155.987182
+WALL=163.65 MAXRSS=15985816
+6205b940979a27bb90e4475cff430dea16316eb0a7c93be04b50b09e8baaa130  ~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed47.mp4
+--- PhaseB seed=48 2026-12-10T05:38:46+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 8.5 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.60 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+[RESUME-GUARD 2026-12-10T05:41:30+08:00] Previous PID 848477 exited; taking over cleanly without stdout pipe.
+=== [RESUME] PHASE B: Tela v0.5.18 spark=on 15s SAME R2VA_PROMPT (seeds 46,47,48) ===
+--- PhaseB seed=46 ALREADY EXISTS (2015467 bytes) ---
+40f641aeedd637885f4af439761013a26a0897d4809367b1022111ff80086901  ~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed46.mp4
+--- PhaseB seed=47 ALREADY EXISTS (2923396 bytes) ---
+6205b940979a27bb90e4475cff430dea16316eb0a7c93be04b50b09e8baaa130  ~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed47.mp4
+--- PhaseB seed=48 2026-12-10T05:41:33+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 7.4 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.61 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=7330.7 sheet_ms=77.7 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=193.6 restore_ms=13.4 sample_ms=137095.0 decode_ms=10525.3
+render · render · 15.1 s at 0.38 MP · 155.8 s (DiT 137.0 · encode 7.5 · decode 10.5 · other 0.8) · 10.3 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.51s dit=136.99s vae=10.53s total=155.81s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=23092
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed48.mp4 hit=0 encode_ms=7506.386544 sample_ms=137095.013594 decode_ms=10525.264908 s=156.674726
+WALL=164.56 MAXRSS=15985060
+a8a230b38465d16faa5221161c92423eac1fb1599e55963f70adac9f79959a96  ~/the-load-test/ep01/bench_results/clips/tela_sameprompt_15s_seed48.mp4
+=== [RESUME] PHASE C: ComfyUI v0.48.0 Native BlockSparseAttention (spark-attn) on GPU0 port 8190 ===
+ComfyUI v0.48.0 ready on 8190 (14s)
+BlockSparseAttention loaded OK: ['BlockSparseAttention']
+=== Running comfy048_spark_5s seed=53 (1344x768 124f) ===
+RESULT comfy048_spark_5s seed=53: 192.75s err=None files=['comfy048_spark_5s_seed53_00001_.mp4']
+=== Running comfy048_spark_5s seed=54 (1344x768 124f) ===
+RESULT comfy048_spark_5s seed=54: 175.85s err=None files=['comfy048_spark_5s_seed54_00001_.mp4']
+=== Running comfy048_spark_5s seed=55 (1344x768 124f) ===
+RESULT comfy048_spark_5s seed=55: 175.51s err=None files=['comfy048_spark_5s_seed55_00001_.mp4']
+=== Running comfy048_spark_15s seed=46 (832x480 362f) ===
+RESULT comfy048_spark_15s seed=46: 208.07s err=None files=['comfy048_spark_15s_seed46_00001_.mp4']
+=== Running comfy048_spark_15s seed=47 (832x480 362f) ===
+RESULT comfy048_spark_15s seed=47: 202.1s err=None files=['comfy048_spark_15s_seed47_00001_.mp4']
+=== Running comfy048_spark_15s seed=48 (832x480 362f) ===
+RESULT comfy048_spark_15s seed=48: 202.25s err=None files=['comfy048_spark_15s_seed48_00001_.mp4']
+=== [RESUME] PHASE D: Tela v0.5.18 10-Clip Consecutive First-Pass Batch (5s 768p) ===
+--- PhaseD clip=1/10 seed=101 2026-12-10T06:03:51+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 2.4 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.34 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6950.6 sheet_ms=89.6 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=173.3 restore_ms=21.0 sample_ms=114434.4 decode_ms=10261.3
+render · render · 5.2 s at 0.98 MP · 132.5 s (DiT 114.3 · encode 7.1 · decode 10.3 · other 0.8) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.13s dit=114.33s vae=10.26s total=132.50s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22689
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip01_seed101.mp4 hit=0 encode_ms=7125.798698 sample_ms=114434.359946 decode_ms=10261.257078 s=133.018086
+WALL=136.04 MAXRSS=16046772
+48e54f7823c2e9a15c0208c62f2e362f66d2d11340e2c7234249300cb522f494  ~/the-load-test/ep01/bench_results/clips/batch10_clip01_seed101.mp4
+--- PhaseD clip=2/10 seed=102 2026-12-10T06:06:07+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 4.4 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.35 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6937.5 sheet_ms=89.2 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=171.1 restore_ms=21.1 sample_ms=114493.3 decode_ms=10215.1
+render · render · 5.2 s at 0.98 MP · 132.6 s (DiT 114.4 · encode 7.2 · decode 10.2 · other 0.8) · 25.7 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.22s dit=114.38s vae=10.22s total=132.57s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip02_seed102.mp4 hit=0 encode_ms=7215.751728 sample_ms=114493.301633 decode_ms=10215.114128 s=133.014166
+WALL=137.79 MAXRSS=16046520
+88a0ae03897ed3116f74f3921fd3e477ea325b4691bec11f47932f01796dde30  ~/the-load-test/ep01/bench_results/clips/batch10_clip02_seed102.mp4
+--- PhaseD clip=3/10 seed=103 2026-12-10T06:08:25+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 7.2 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.45 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=7037.5 sheet_ms=88.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=172.5 restore_ms=21.0 sample_ms=114281.0 decode_ms=10238.3
+render · render · 5.2 s at 0.98 MP · 132.5 s (DiT 114.2 · encode 7.2 · decode 10.2 · other 0.9) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.22s dit=114.18s vae=10.24s total=132.49s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip03_seed103.mp4 hit=0 encode_ms=7217.178552 sample_ms=114280.989149 decode_ms=10238.348568 s=133.211940
+WALL=140.77 MAXRSS=16046484
+7d1f0c54834cfb00bd76091de892d35750fc96a66a6a162da88862b25e951fd8  ~/the-load-test/ep01/bench_results/clips/batch10_clip03_seed103.mp4
+--- PhaseD clip=4/10 seed=104 2026-12-10T06:10:46+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 5.0 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.38 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6960.4 sheet_ms=88.7 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=177.4 restore_ms=20.6 sample_ms=114532.8 decode_ms=10223.7
+render · render · 5.2 s at 0.98 MP · 132.5 s (DiT 114.4 · encode 7.1 · decode 10.2 · other 0.7) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.13s dit=114.43s vae=10.22s total=132.52s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip04_seed104.mp4 hit=0 encode_ms=7132.981026 sample_ms=114532.849091 decode_ms=10223.682376 s=132.947760
+WALL=138.28 MAXRSS=16047000
+0d218a58a80b540551c3306b913a0a888bedbc625918a001952258b1bcdc1e75  ~/the-load-test/ep01/bench_results/clips/batch10_clip04_seed104.mp4
+--- PhaseD clip=5/10 seed=105 2026-12-10T06:13:05+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 5.2 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.24 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6822.8 sheet_ms=88.3 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=172.6 restore_ms=20.7 sample_ms=114523.0 decode_ms=10231.6
+render · render · 5.2 s at 0.98 MP · 132.4 s (DiT 114.4 · encode 7.0 · decode 10.2 · other 0.7) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.01s dit=114.42s vae=10.23s total=132.40s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip05_seed105.mp4 hit=0 encode_ms=7005.277332 sample_ms=114522.960836 decode_ms=10231.642964 s=132.919661
+WALL=138.47 MAXRSS=16046300
+09efb565b354022c1155bb61dd87a10498509cac2103d58d6a68768e7041dc86  ~/the-load-test/ep01/bench_results/clips/batch10_clip05_seed105.mp4
+--- PhaseD clip=6/10 seed=106 2026-12-10T06:15:23+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 5.0 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.37 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6968.5 sheet_ms=89.1 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=177.0 restore_ms=21.6 sample_ms=114489.2 decode_ms=10253.4
+render · render · 5.2 s at 0.98 MP · 132.5 s (DiT 114.4 · encode 7.1 · decode 10.3 · other 0.7) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.12s dit=114.38s vae=10.25s total=132.49s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip06_seed106.mp4 hit=0 encode_ms=7115.629204 sample_ms=114489.172382 decode_ms=10253.405372 s=132.986250
+WALL=138.34 MAXRSS=16046652
+8090eb37bfb0b9b3379e95e83e0c3132c52d3e5f41cc9405508d16c6fd7e8048  ~/the-load-test/ep01/bench_results/clips/batch10_clip06_seed106.mp4
+--- PhaseD clip=7/10 seed=107 2026-12-10T06:17:42+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 5.1 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.76 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=7385.5 sheet_ms=88.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=175.6 restore_ms=20.9 sample_ms=114325.3 decode_ms=10236.7
+render · render · 5.2 s at 0.98 MP · 132.8 s (DiT 114.2 · encode 7.6 · decode 10.2 · other 0.8) · 25.7 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.57s dit=114.21s vae=10.24s total=132.78s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip07_seed107.mp4 hit=0 encode_ms=7573.768794 sample_ms=114325.271548 decode_ms=10236.667841 s=133.298243
+WALL=138.76 MAXRSS=16045808
+89e8b6e1cc6e3637047493785a54ec18a36e79c6f5771af35891560cb5296c88  ~/the-load-test/ep01/bench_results/clips/batch10_clip07_seed107.mp4
+--- PhaseD clip=8/10 seed=108 2026-12-10T06:20:01+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 4.9 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.05 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6630.3 sheet_ms=88.5 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=177.2 restore_ms=21.1 sample_ms=114355.5 decode_ms=10222.6
+render · render · 5.2 s at 0.98 MP · 132.0 s (DiT 114.2 · encode 6.8 · decode 10.2 · other 0.8) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=6.80s dit=114.25s vae=10.22s total=132.03s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip08_seed108.mp4 hit=0 encode_ms=6799.801794 sample_ms=114355.543763 decode_ms=10222.649803 s=132.582803
+WALL=137.86 MAXRSS=16046648
+f6866e032954786441e02d2a09d4a12173415492d024fb99d423b56059fd0cfa  ~/the-load-test/ep01/bench_results/clips/batch10_clip08_seed108.mp4
+--- PhaseD clip=9/10 seed=109 2026-12-10T06:22:19+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 5.0 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.48 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=7057.3 sheet_ms=88.9 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=173.0 restore_ms=20.9 sample_ms=114431.4 decode_ms=10235.0
+render · render · 5.2 s at 0.98 MP · 132.5 s (DiT 114.3 · encode 7.2 · decode 10.2 · other 0.7) · 25.7 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.24s dit=114.33s vae=10.23s total=132.54s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip09_seed109.mp4 hit=0 encode_ms=7240.488912 sample_ms=114431.425856 decode_ms=10234.961843 s=133.065545
+WALL=138.44 MAXRSS=16046328
+fdd0f5e411e914f12cfceba75382a7b22bd50f2aa00b40e8e165e69477a6e96b  ~/the-load-test/ep01/bench_results/clips/batch10_clip09_seed109.mp4
+--- PhaseD clip=10/10 seed=110 2026-12-10T06:24:37+08:00 ---
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+model checkpoint=~/ComfyUI/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors [path]
+model text_encoder=~/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors [path]
+model video_vae=~/ComfyUI/models/vae/minimax_h3_video_vae_fp16.safetensors [comfyui]
+model video_vae_decode=~/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors [comfyui]
+model audio_vae=~/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors [comfyui]
+schedule source=--steps + --shift steps=8 shift=12/3 s0=(1.0000,1.0000) s1=(0.9882,0.9545)
+  . : = +###   sfumato - tela v0.5.18  ready in 4.9 s
+   : = +####   gpu        RTX 3090 (sm_86, 25.3 GB) | int8.base.mma_int8.mma_int8
+  . : = +###   weights    minimax_h3_ref2va_pruned_int8_convrot | 21.0 GB resident (50/50)
+   : = +####   LoRAs      none
+  . : = +###   attention  Spark fidelity | top-k 20 % | 2 dense steps
+               memory     21.0 GB of 25.3 GB in use | arena 0.0 GB
+text_encoder prefix=miss
+[tela:perf] event=text_nvfp4_bf16_fallback reason=non_blackwell_sm_86 impact=dequant_nvfp4_to_bf16
+text_nvfp4 layout=comfy_awq mode=cache_hit host=pageable gb=14.91 slot_mb=261.6 pre_scale=yes load_s=5.32 cache=qwen3vl_32b_minimax_h3_nvfp4_awq_nvfp4_v1_15687142551_13795288084710348116_vis_pre.bin
+cache prompt=miss sheet=miss guide=miss sound=miss
+codecs evicted text_encoder after encode
+video_vae loaded ViT3DDecoder file=minimax_h3_video_vae_int8_convrot.safetensors prec=int8
+decode video_vae: minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+stages prompt_ms=6910.1 sheet_ms=88.5 keyframe_ms=0.0 guide_ms=0.0 sound_ms=0.0 pack_ms=171.1 restore_ms=20.9 sample_ms=114448.2 decode_ms=10241.5
+render · render · 5.2 s at 0.98 MP · 132.4 s (DiT 114.3 · encode 7.1 · decode 10.2 · other 0.7) · 25.6 s per output second · vae minimax_h3_video_vae_int8_convrot.safetensors (ViT3DDecoder int8)
+[tela:perf] qkv_chunk=ON quant_norm=ON attn_gate=ON swiglu_quant=ON mlp_gate=ON cuda_graph=OFF(disabled) ref_cache=OFF text_evictions=1 heap_parks=0 streamed_blocks=0/50 overlap_encode=OFF enc=7.06s dit=114.34s vae=10.24s total=132.38s vram_plan=resident=50/50,ring=none,qkv_chunk=4096,head_groups=1,branch_stream=off,peak_mib=22688
+[tela:perf:warn] text_evictions=1 (text_encoder evicted after encode_prompt); text_nvfp4_bf16_fallback(x1: non_blackwell_bf16_dequant)
+clip i=1/1 guide=none out=~/the-load-test/ep01/bench_results/clips/batch10_clip10_seed110.mp4 hit=0 encode_ms=7057.213546 sample_ms=114448.233625 decode_ms=10241.456352 s=132.971338
+WALL=138.23 MAXRSS=16046884
+70c35618aebe1c126d3d41b214f9452caccaee868e0470a79cad6c26cddbc994  ~/the-load-test/ep01/bench_results/clips/batch10_clip10_seed110.mp4
+=== EXTRACT SIDE-BY-SIDE COMPARISON FRAMES ===
+38a1ff83118d6c3a6ac190fcca3d8009d918e1022b438338ed56769fb88e8092  ~/ComfyUI/output/ep01_v048/comfy048_spark_15s_seed46_00001_.mp4
+15e1a892755c991123b7ba4574a995144038db960dba75086821fa3b62b0a704  ~/ComfyUI/output/ep01_v048/comfy048_spark_15s_seed47_00001_.mp4
+bb693e8a5cc9b75a5be9321c561454bfb8e65c4395ced15389fa8d8eb108b0ea  ~/ComfyUI/output/ep01_v048/comfy048_spark_15s_seed48_00001_.mp4
+015ab85cdf526158639fdabb0e1a99dec2b5972e5ec975bb21a772211bbf2749  ~/ComfyUI/output/ep01_v048/comfy048_spark_5s_seed53_00001_.mp4
+6ed69571e02a9fabf9b1eb3b44ce12d6b92e702798dd552d31fbe7513ead82a9  ~/ComfyUI/output/ep01_v048/comfy048_spark_5s_seed54_00001_.mp4
+e4abda0237441c87f9b016cdda91c31618003bd9d9b81af7b5025f255775cad4  ~/ComfyUI/output/ep01_v048/comfy048_spark_5s_seed55_00001_.mp4
+ALL_PHASES_DONE 2026-12-10T06:26:56+08:00

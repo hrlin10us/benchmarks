@@ -1,0 +1,5 @@
+[GPU 0] RUN -> m3a_window_480p_60s_pin.mp4
+[GPU 0] DONE m3a_window_480p_60s_pin.mp4: rc=0 wall=1079.84s metrics={'file': 'm3a_window_480p_60s_pin.mp4', 'exit_code': 0, 'wall_s': 1079.84, 'encode_s': 27.58, 'dit_s': 996.55, 'vae_s': 41.62, 'total_s': 1066.32, 'peak_mib': 22775}
+[GPU 0] RUN -> m3c_window_768p_20s_pin.mp4
+[GPU 0] DONE m3c_window_768p_20s_pin.mp4: rc=0 wall=1015.78s metrics={'file': 'm3c_window_768p_20s_pin.mp4', 'exit_code': 0, 'wall_s': 1015.78, 'encode_s': 6.7, 'dit_s': 963.65, 'vae_s': 39.64, 'total_s': 1010.39, 'peak_mib': 22521}
+=== ROLE s3090-gpu0 ALL DONE (2 jobs) ===

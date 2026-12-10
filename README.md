@@ -10,6 +10,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP02** | 15s → 60s Video Stitching on a Single RTX 3090 (4 Methods, 9 Configs) | Single RTX 3090 (24GB, `sm_86`) | [`ep02-60s-stitching-rtx3090/`](./ep02-60s-stitching-rtx3090/) | [Watch EP02 (4K · Premieres 2026-12-15)](https://youtu.be/OfT08heoLU0) |
 
 ## Verification Policy
-- Every main benchmark reports **3-run medians** across separate seeds (never cherry-picked single runs).
-- Failures, timeouts, and artifacts stay in the logs.
-- Every raw benchmark MP4 is hashed with SHA256 for independent reproducibility.
+- **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).
+- **Full-length storyboard tests (e.g., EP02 60s stitching)** report complete end-to-end runs with frame-by-frame Python quantization.
+- Failures, aborts, timeouts, and visual artifacts stay in the logs.
+- Every episode directory publishes **both** the summary CSV, **raw logs & 1Hz GPU telemetry (`raw_logs/`)**, and **SHA256 output checksums (`SHA256SUMS.txt`)**.

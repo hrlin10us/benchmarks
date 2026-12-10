@@ -1,0 +1,21 @@
+[GPU 0] RUN -> m1a_hardcut_768p_s01.mp4
+[GPU 0] DONE m1a_hardcut_768p_s01.mp4: rc=0 wall=197.93s metrics={'file': 'm1a_hardcut_768p_s01.mp4', 'exit_code': 0, 'wall_s': 197.93, 'encode_s': 6.78, 'dit_s': 161.87, 'vae_s': 10.59, 'total_s': 179.91, 'peak_mib': 22518}
+[GPU 0] RUN -> m1a_hardcut_768p_s02.mp4
+[GPU 0] DONE m1a_hardcut_768p_s02.mp4: rc=0 wall=189.73s metrics={'file': 'm1a_hardcut_768p_s02.mp4', 'exit_code': 0, 'wall_s': 189.73, 'encode_s': 6.31, 'dit_s': 162.52, 'vae_s': 10.61, 'total_s': 180.09, 'peak_mib': 22517}
+[GPU 0] RUN -> m1a_hardcut_768p_s03.mp4
+[GPU 0] DONE m1a_hardcut_768p_s03.mp4: rc=0 wall=196.66s metrics={'file': 'm1a_hardcut_768p_s03.mp4', 'exit_code': 0, 'wall_s': 196.66, 'encode_s': 6.53, 'dit_s': 163.19, 'vae_s': 10.65, 'total_s': 181.16, 'peak_mib': 22518}
+[GPU 0] RUN -> m1a_hardcut_768p_s04.mp4
+[GPU 0] DONE m1a_hardcut_768p_s04.mp4: rc=0 wall=193.18s metrics={'file': 'm1a_hardcut_768p_s04.mp4', 'exit_code': 0, 'wall_s': 193.18, 'encode_s': 6.74, 'dit_s': 162.27, 'vae_s': 10.63, 'total_s': 180.29, 'peak_mib': 22517}
+[GPU 0] RUN -> m1a_hardcut_768p_s05.mp4
+[GPU 0] DONE m1a_hardcut_768p_s05.mp4: rc=0 wall=191.46s metrics={'file': 'm1a_hardcut_768p_s05.mp4', 'exit_code': 0, 'wall_s': 191.46, 'encode_s': 6.65, 'dit_s': 162.74, 'vae_s': 10.62, 'total_s': 180.65, 'peak_mib': 22517}
+[GPU 0] RUN -> m1a_hardcut_768p_s06.mp4
+[GPU 0] DONE m1a_hardcut_768p_s06.mp4: rc=0 wall=191.09s metrics={'file': 'm1a_hardcut_768p_s06.mp4', 'exit_code': 0, 'wall_s': 191.09, 'encode_s': 6.56, 'dit_s': 162.51, 'vae_s': 10.64, 'total_s': 180.36, 'peak_mib': 22518}
+[GPU 0] RUN -> m1b_hardcut_480p_s01.mp4
+[GPU 0] DONE m1b_hardcut_480p_s01.mp4: rc=0 wall=232.28s metrics={'file': 'm1b_hardcut_480p_s01.mp4', 'exit_code': 0, 'wall_s': 232.28, 'encode_s': 6.58, 'dit_s': 202.41, 'vae_s': 10.65, 'total_s': 220.31, 'peak_mib': 23304}
+[GPU 0] RUN -> m1b_hardcut_480p_s02.mp4
+[GPU 0] DONE m1b_hardcut_480p_s02.mp4: rc=0 wall=232.04s metrics={'file': 'm1b_hardcut_480p_s02.mp4', 'exit_code': 0, 'wall_s': 232.04, 'encode_s': 6.6, 'dit_s': 201.89, 'vae_s': 10.84, 'total_s': 219.99, 'peak_mib': 23304}
+[GPU 0] RUN -> m1b_hardcut_480p_s03.mp4
+[GPU 0] DONE m1b_hardcut_480p_s03.mp4: rc=0 wall=240.69s metrics={'file': 'm1b_hardcut_480p_s03.mp4', 'exit_code': 0, 'wall_s': 240.69, 'encode_s': 9.67, 'dit_s': 202.12, 'vae_s': 10.67, 'total_s': 223.16, 'peak_mib': 23304}
+[GPU 0] RUN -> m1b_hardcut_480p_s04.mp4
+[GPU 0] DONE m1b_hardcut_480p_s04.mp4: rc=0 wall=231.09s metrics={'file': 'm1b_hardcut_480p_s04.mp4', 'exit_code': 0, 'wall_s': 231.09, 'encode_s': 6.44, 'dit_s': 202.22, 'vae_s': 10.65, 'total_s': 219.98, 'peak_mib': 23304}
+=== ROLE stark2-gpu0 ALL DONE (10 jobs) ===

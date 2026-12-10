@@ -1,0 +1,122 @@
+[
+  {
+    "method": "2A_chain_480p",
+    "shot": 1,
+    "file": "m2a_chain_480p_s01.mp4",
+    "exit_code": 0,
+    "wall_s": 281.58,
+    "encode_s": 6.01,
+    "dit_s": 242.49,
+    "vae_s": 13.3,
+    "total_s": 262.48,
+    "peak_mib": 23304
+  },
+  {
+    "method": "2A_chain_480p",
+    "shot": 2,
+    "file": "m2a_chain_480p_s02.mp4",
+    "exit_code": 0,
+    "wall_s": 287.38,
+    "encode_s": 6.93,
+    "dit_s": 254.33,
+    "vae_s": 13.35,
+    "total_s": 275.38,
+    "peak_mib": 23304
+  },
+  {
+    "method": "2A_chain_480p",
+    "shot": 3,
+    "file": "m2a_chain_480p_s03.mp4",
+    "exit_code": 0,
+    "wall_s": 289.85,
+    "encode_s": 8.63,
+    "dit_s": 254.92,
+    "vae_s": 13.32,
+    "total_s": 277.7,
+    "peak_mib": 23304
+  },
+  {
+    "method": "2A_chain_480p",
+    "shot": 4,
+    "file": "m2a_chain_480p_s04.mp4",
+    "exit_code": 0,
+    "wall_s": 284.74,
+    "encode_s": 6.8,
+    "dit_s": 252.01,
+    "vae_s": 13.33,
+    "total_s": 272.93,
+    "peak_mib": 23304
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 1,
+    "file": "m2b_chain_768p_s01.mp4",
+    "exit_code": 0,
+    "wall_s": 231.83,
+    "encode_s": 6.66,
+    "dit_s": 199.17,
+    "vae_s": 13.52,
+    "total_s": 220.07,
+    "peak_mib": 22518
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 2,
+    "file": "m2b_chain_768p_s02.mp4",
+    "exit_code": 0,
+    "wall_s": 250.56,
+    "encode_s": 7.09,
+    "dit_s": 217.65,
+    "vae_s": 13.56,
+    "total_s": 239.19,
+    "peak_mib": 22624
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 3,
+    "file": "m2b_chain_768p_s03.mp4",
+    "exit_code": 0,
+    "wall_s": 256.65,
+    "encode_s": 5.08,
+    "dit_s": 217.86,
+    "vae_s": 13.55,
+    "total_s": 237.33,
+    "peak_mib": 22624
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 4,
+    "file": "m2b_chain_768p_s04.mp4",
+    "exit_code": 0,
+    "wall_s": 249.73,
+    "encode_s": 6.97,
+    "dit_s": 217.09,
+    "vae_s": 13.45,
+    "total_s": 238.31,
+    "peak_mib": 22624
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 5,
+    "file": "m2b_chain_768p_s05.mp4",
+    "exit_code": 0,
+    "wall_s": 250.01,
+    "encode_s": 7.54,
+    "dit_s": 216.67,
+    "vae_s": 13.4,
+    "total_s": 238.43,
+    "peak_mib": 22624
+  },
+  {
+    "method": "2B_chain_768p",
+    "shot": 6,
+    "file": "m2b_chain_768p_s06.mp4",
+    "exit_code": 0,
+    "wall_s": 245.64,
+    "encode_s": 6.96,
+    "dit_s": 216.38,
+    "vae_s": 13.47,
+    "total_s": 237.59,
+    "peak_mib": 22624
+  }
+]

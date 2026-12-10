@@ -67,6 +67,7 @@ ffmpeg -i m1b_hardcut_480p_s01.mp4 \
 
 ## Files in This Verification Bundle
 
-- `EP02-BENCHMARK-SUMMARY.csv` — Master ledger across all 9 methods (wall time, GPU-s/output-s, Peak VRAM, kWh, US/EU cost, ΔE, sharpness retention, seam SSIM, optical-flow jerk).
+- `EP02-BENCHMARK-SUMMARY.csv` — Master ledger across all 9 methods (wall time, GPU-s/output-s, Peak VRAM in MiB, kWh, US/EU cost, ΔE, sharpness retention, seam SSIM, optical-flow jerk). *(Note: `22,775 MiB` = `22.24 GiB` binary / `23.88 GB` decimal.)*
 - `EP02-QUANT-SUMMARY.csv` — Frame-by-frame objective OpenCV + scikit-image metrics.
 - `SHA256SUMS.txt` — SHA256 hashes for all 29 raw rendered clips and 6 stitched outputs.
+- [`raw_logs/`](./raw_logs/) — Complete sanitized worker logs (`runner_*.log`), per-run JSON outputs (`results_*.json`, `m4_timings.json`, `ep02_quant_report.json`), and all 8,953 rows of 1Hz `nvidia-smi` GPU power telemetry (`telemetry_*.csv`).

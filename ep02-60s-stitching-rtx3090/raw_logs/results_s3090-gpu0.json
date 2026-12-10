@@ -1,0 +1,26 @@
+[
+  {
+    "method": "3A_window_480p_60s_pin",
+    "shot": 1,
+    "file": "m3a_window_480p_60s_pin.mp4",
+    "exit_code": 0,
+    "wall_s": 1079.84,
+    "encode_s": 27.58,
+    "dit_s": 996.55,
+    "vae_s": 41.62,
+    "total_s": 1066.32,
+    "peak_mib": 22775
+  },
+  {
+    "method": "3C_window_768p_20s_pin",
+    "shot": 1,
+    "file": "m3c_window_768p_20s_pin.mp4",
+    "exit_code": 0,
+    "wall_s": 1015.78,
+    "encode_s": 6.7,
+    "dit_s": 963.65,
+    "vae_s": 39.64,
+    "total_s": 1010.39,
+    "peak_mib": 22521
+  }
+]
