@@ -1,0 +1,76 @@
+[
+  {
+    "method": "0A_Lanczos_15s_2x",
+    "file": "ep03_lanczos_15s_2x.mp4",
+    "skipped": true
+  },
+  {
+    "method": "0B_Lanczos_15s_4x",
+    "file": "ep03_lanczos_15s_4x.mp4",
+    "skipped": true
+  },
+  {
+    "method": "0C_Lanczos_60s_2x",
+    "file": "ep03_lanczos_60s_2x.mp4",
+    "skipped": true
+  },
+  {
+    "method": "1A_RealESRGAN_15s_2x",
+    "file": "ep03_realesrgan_15s_2x.mp4",
+    "skipped": true
+  },
+  {
+    "method": "1B_RealESRGAN_15s_4x",
+    "file": "ep03_realesrgan_15s_4x.mp4",
+    "resolution": "3328x1920",
+    "frames": 362,
+    "fps_throughput": 1.83,
+    "wall_s": 197.95,
+    "peak_mib": 3156
+  },
+  {
+    "method": "1C_RealESRGAN_60s_2x",
+    "file": "ep03_realesrgan_60s_2x.mp4",
+    "resolution": "1664x960",
+    "frames": 1450,
+    "fps_throughput": 1.9,
+    "wall_s": 762.15,
+    "peak_mib": 3156
+  },
+  {
+    "method": "1D_RealESRGAN_60s_4x",
+    "file": "ep03_realesrgan_60s_4x.mp4",
+    "resolution": "3328x1920",
+    "frames": 1450,
+    "fps_throughput": 1.81,
+    "wall_s": 801.51,
+    "peak_mib": 3156
+  },
+  {
+    "method": "2A_4xUltraSharp_15s_2x",
+    "file": "ep03_ultrasharp_15s_2x.mp4",
+    "resolution": "1664x960",
+    "frames": 362,
+    "fps_throughput": 1.88,
+    "wall_s": 193.06,
+    "peak_mib": 3156
+  },
+  {
+    "method": "2B_4xUltraSharp_15s_4x",
+    "file": "ep03_ultrasharp_15s_4x.mp4",
+    "resolution": "3328x1920",
+    "frames": 362,
+    "fps_throughput": 1.8,
+    "wall_s": 201.49,
+    "peak_mib": 3156
+  },
+  {
+    "method": "2C_4xUltraSharp_60s_2x",
+    "file": "ep03_ultrasharp_60s_2x.mp4",
+    "resolution": "1664x960",
+    "frames": 1450,
+    "fps_throughput": 1.89,
+    "wall_s": 767.18,
+    "peak_mib": 3156
+  }
+]

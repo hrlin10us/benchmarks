@@ -1,0 +1,8 @@
+[GPU 1] RUN 4A2_FlashVSR11_15s_2x_tiny_tiled -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m1b_hardcut_480p_s01.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny -s 2 --tiled-dit --tiled-vae --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4A2_FlashVSR11_15s_2x_tiny_tiled
+[GPU 1] DONE 4A2_FlashVSR11_15s_2x_tiny_tiled: {'method': '4A2_FlashVSR11_15s_2x_tiny_tiled', 'file': 'ep03_flashvsr11_15s_2x_tiny_tiled.mp4', 'exit_code': 0, 'wall_s': 139.03, 'width': 1664, 'height': 960, 'duration_s': 15.08}
+[GPU 1] RUN 4D_FlashVSR11_60s_2x_tinylong -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m3b_window_480p_60s_avg.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny-long -s 2 --tiled-dit --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4D_FlashVSR11_60s_2x_tinylong
+[GPU 1] DONE 4D_FlashVSR11_60s_2x_tinylong: {'method': '4D_FlashVSR11_60s_2x_tinylong', 'file': 'ep03_flashvsr11_60s_2x_tinylong.mp4', 'exit_code': 0, 'wall_s': 921.93, 'width': 1664, 'height': 960, 'duration_s': 60.54}
+[GPU 1] RUN 4E_FlashVSR11_60s_4x_tinylong -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m3b_window_480p_60s_avg.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny-long -s 4 --tiled-dit --tiled-vae --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4E_FlashVSR11_60s_4x_tinylong
+[GPU 1] DONE 4E_FlashVSR11_60s_4x_tinylong: {'method': '4E_FlashVSR11_60s_4x_tinylong', 'file': 'ep03_flashvsr11_60s_4x_tinylong.mp4', 'exit_code': 0, 'wall_s': 2377.59, 'width': 3328, 'height': 1920, 'duration_s': 60.54}
+=== ROLE s3090-gpu1 ALL DONE ===
+BOTH_S3090_DONE -> AUTO-RESTORING sglang.service!

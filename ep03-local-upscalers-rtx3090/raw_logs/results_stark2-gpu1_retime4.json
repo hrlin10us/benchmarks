@@ -1,0 +1,29 @@
+[
+  {
+    "method": "0A_Lanczos_15s_2x",
+    "file": "ep03_lanczos_15s_2x.mp4",
+    "resolution": "1664x960",
+    "wall_s": 1.55
+  },
+  {
+    "method": "0B_Lanczos_15s_4x",
+    "file": "ep03_lanczos_15s_4x.mp4",
+    "resolution": "3328x1920",
+    "wall_s": 5.43
+  },
+  {
+    "method": "0C_Lanczos_60s_2x",
+    "file": "ep03_lanczos_60s_2x.mp4",
+    "resolution": "1664x960",
+    "wall_s": 5.98
+  },
+  {
+    "method": "1A_RealESRGAN_15s_2x",
+    "file": "1A_RealESRGAN_15s_2x.mp4",
+    "resolution": "1664x960",
+    "frames": 362,
+    "fps_throughput": 1.9,
+    "wall_s": 190.14,
+    "peak_mib": 3156
+  }
+]

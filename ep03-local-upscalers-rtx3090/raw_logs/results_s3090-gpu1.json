@@ -1,0 +1,29 @@
+[
+  {
+    "method": "4A2_FlashVSR11_15s_2x_tiny_tiled",
+    "file": "ep03_flashvsr11_15s_2x_tiny_tiled.mp4",
+    "exit_code": 0,
+    "wall_s": 139.03,
+    "width": 1664,
+    "height": 960,
+    "duration_s": 15.08
+  },
+  {
+    "method": "4D_FlashVSR11_60s_2x_tinylong",
+    "file": "ep03_flashvsr11_60s_2x_tinylong.mp4",
+    "exit_code": 0,
+    "wall_s": 921.93,
+    "width": 1664,
+    "height": 960,
+    "duration_s": 60.54
+  },
+  {
+    "method": "4E_FlashVSR11_60s_4x_tinylong",
+    "file": "ep03_flashvsr11_60s_4x_tinylong.mp4",
+    "exit_code": 0,
+    "wall_s": 2377.59,
+    "width": 3328,
+    "height": 1920,
+    "duration_s": 60.54
+  }
+]

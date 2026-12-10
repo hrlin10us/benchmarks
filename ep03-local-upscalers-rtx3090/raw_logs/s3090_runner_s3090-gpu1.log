@@ -1,0 +1,41 @@
+[GPU 1] RUN 4D_FlashVSR11_60s_2x_tinylong -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m3b_window_480p_60s_avg.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny-long -s 2 --tiled-dit --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4D_FlashVSR11_60s_2x_tinylong
+[GPU 1] FAIL 4D_FlashVSR11_60s_2x_tinylong: rc=1 wall=48.08s
+guments (positionally) in the future. (Deprecated NumPy 2.0)
+  frame.astype(np.float32) / 255.0
+
+[FlashVSR] Stitching Chunks: 100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+[FlashVSR] Stitching Chunks: 100%|██████████| 1/1 [00:01<00:00,  1.16s/it]
+Closing all tile reader instances...
+Cleaning up temporary tile files...
+Traceback (most recent call last):
+  File "/home/<user>/the-load-test/ep03/FlashVSR_plus_gpu1/run.py", line 649, in <module>
+    result, fps = main(args.input, args.version, args.mode, args.scale, args.color_fix, args.tiled_vae, args.tiled_dit,args.tile_size,
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        args.overlap, args.unload_dit, dtype, seed=args.seed, device=args.device, quality=args.quality, output=final)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/the-load-test/ep03/FlashVSR_plus_gpu1/run.py", line 626, in main
+    return final_output[:frame_count, :, :, :], fps
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'bool' object is not subscriptable
+
+[GPU 1] RUN 4E_FlashVSR11_60s_4x_tinylong -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m3b_window_480p_60s_avg.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny-long -s 4 --tiled-dit --tiled-vae --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4E_FlashVSR11_60s_4x_tinylong
+[GPU 1] FAIL 4E_FlashVSR11_60s_4x_tinylong: rc=1 wall=63.19s
+guments (positionally) in the future. (Deprecated NumPy 2.0)
+  frame.astype(np.float32) / 255.0
+
+[FlashVSR] Stitching Chunks: 100%|██████████| 1/1 [00:05<00:00,  5.99s/it]
+[FlashVSR] Stitching Chunks: 100%|██████████| 1/1 [00:05<00:00,  5.99s/it]
+Closing all tile reader instances...
+Cleaning up temporary tile files...
+Traceback (most recent call last):
+  File "/home/<user>/the-load-test/ep03/FlashVSR_plus_gpu1/run.py", line 649, in <module>
+    result, fps = main(args.input, args.version, args.mode, args.scale, args.color_fix, args.tiled_vae, args.tiled_dit,args.tile_size,
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        args.overlap, args.unload_dit, dtype, seed=args.seed, device=args.device, quality=args.quality, output=final)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/the-load-test/ep03/FlashVSR_plus_gpu1/run.py", line 626, in main
+    return final_output[:frame_count, :, :, :], fps
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'bool' object is not subscriptable
+
+=== ROLE s3090-gpu1 ALL DONE ===

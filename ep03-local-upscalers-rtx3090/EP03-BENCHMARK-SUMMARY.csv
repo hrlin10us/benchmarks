@@ -1,0 +1,23 @@
+method_id,family,rig,input_clip,scale,output_res,status,upscale_wall_s,upscale_wall_min,throughput_fps,e2e_60s_min_with_480p_base,vs_native_768p_hardcut_pct,vs_native_768p_sw_pct,peak_vram_mib,est_kwh_e2e_60s,est_usd_us_018,est_usd_eu_035,laplacian_1344x768,tenengrad_edge_1344x768,fidelity_ssim_vs_480p,delta_e_vs_480p,adj_warp_flicker_mad,adj_hf_flicker_mad,notes
+0A_Lanczos_15s_2x,CPU_Baseline,stark-2-gpu1,15.1s (362f),2x,1664x960,OK,1.55,0.03,233.55,,,,0,,,,21.8,22.5,0.995,0.98,1.934,1.084,
+0B_Lanczos_15s_4x,CPU_Baseline,stark-2-gpu1,15.1s (362f),2x,3328x1920,OK,5.43,0.09,66.67,,,,0,,,,20.6,22.78,0.9969,0.66,1.972,1.125,
+0C_Lanczos_60s_2x,CPU_Baseline,stark-2-gpu1,60.4s (1450f),2x,1664x960,OK,5.98,0.1,242.47,17.23,-52.7,-66.0,0,0.123,0.0221,0.043,10.8,16.51,0.9954,0.92,3.696,1.031,
+1A_RealESRGAN_15s_2x,GAN_RealESRGAN,stark-2-gpu1,15.1s (362f),2x,1664x960,OK,190.14,3.17,1.9,,,,3156,,,,150.5,24.52,0.9778,2.34,2.247,1.42,
+1B_RealESRGAN_15s_4x,GAN_RealESRGAN,stark-2-gpu1,15.1s (362f),2x,3328x1920,OK,197.95,3.3,1.83,,,,3156,,,,235.8,25.74,0.9794,2.33,2.374,1.553,
+1C_RealESRGAN_60s_2x,GAN_RealESRGAN,stark-2-gpu1,60.4s (1450f),2x,1664x960,OK,762.15,12.7,1.9,29.83,-18.1,-41.2,3156,0.2135,0.0384,0.0747,46.2,18.32,0.9756,2.34,4.06,1.357,
+1D_RealESRGAN_60s_4x,GAN_RealESRGAN,stark-2-gpu1,60.4s (1450f),2x,3328x1920,OK,801.51,13.36,1.81,30.49,-16.3,-39.9,3156,0.2182,0.0393,0.0764,67.5,19.22,0.9766,2.33,4.142,1.462,
+2A_4xUltraSharp_15s_2x,GAN_4xUltraSharp,stark-2-gpu1,15.1s (362f),2x,1664x960,OK,193.06,3.22,1.88,,,,3156,,,,103.3,23.93,0.9884,1.91,2.115,1.275,
+2B_4xUltraSharp_15s_4x,GAN_4xUltraSharp,stark-2-gpu1,15.1s (362f),2x,3328x1920,OK,201.49,3.36,1.8,,,,3156,,,,165.7,24.99,0.9899,1.88,2.234,1.397,
+2C_4xUltraSharp_60s_2x,GAN_4xUltraSharp,stark-2-gpu1,60.4s (1450f),2x,1664x960,OK,767.18,12.79,1.89,29.92,-17.9,-41.0,3156,0.2141,0.0385,0.0749,23.4,16.61,0.9899,1.83,3.738,0.997,
+3A_SeedVR2_15s_2x_lab,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,15.1s (362f),2x,1664x960,OK,426.04,7.1,0.85,,,,16044,,,,240.1,35.56,0.9286,3.08,2.641,1.737,Single-shot 15s (362f) native ComfyUI v0.48.0 SeedVR2 3B INT8
+3B_SeedVR2_15s_2x_nofix,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,15.1s (362f),2x,1664x960,OK,14.62,0.24,,,,,16044,,,,245.8,36.12,0.9174,4.13,2.84,1.764,Color-fix ablation only (reused cached decoded latents from 3A; wall_s is post-process+encode only)
+3C_SeedVR2_15s_4x_lab_singleshot,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,15.1s (362f),4x,3328x1920,FAIL,35.33,0.59,,,,,16044,,,,,,,,,,Single-shot 15s 4x exceeded 60 GiB host RAM; falling back to 3x5s chunked
+3C_SeedVR2_15s_4x_lab_3x5s_chunked,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,15.1s (362f),4x,3328x1920,FAIL,567.27,9.45,,,,,,,,,,,,,,,Even 5s 4x chunk exceeded 60 GiB host RAM in ComfyUI float32 buffer
+3D_SeedVR2_60s_2x_lab_singleshot,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,60.4s (1450f),2x,1664x960,FAIL,42.31,0.71,,,,,16044,,,,,,,,,,Single-shot 60.4s (1450f) 2x exceeded 60 GiB host RAM; falling back to 4x15s chunked
+3D_SeedVR2_60s_2x_lab,Diffusion_SeedVR2_3B_INT8,stark-2-gpu0,60.4s (1450f),2x,1664x960,OK,1682.37,28.04,0.86,45.17,24.0,-10.9,16044,0.3231,0.0582,0.1131,86.1,25.41,0.9256,2.72,4.532,1.648,4x15s chunked lossless concat (single-shot 60s exceeded 60 GiB host RAM)
+4A_FlashVSR11_15s_2x_tiny,Diffusion_FlashVSR_v1.1,stark-3090-gpu0,15.1s (362f),2x,1664x960,FAIL,78.79,1.31,,,,,23600,,,,,,,,,,CUDA OOM without --tiled-dit --tiled-vae (183 MiB short of 24GB)
+4B_FlashVSR11_15s_4x_tiny,Diffusion_FlashVSR_v1.1,stark-3090-gpu0,15.1s (362f),4x,3328x1920,OK,416.88,6.95,0.87,,,,14448,,,,352.3,33.3,0.9411,2.95,2.54,1.733,
+4C_FlashVSR11_15s_4x_full,Diffusion_FlashVSR_v1.1,stark-3090-gpu0,15.1s (362f),4x,3328x1920,OK,1675.56,27.93,0.22,,,,22538,,,,403.5,34.56,0.9376,3.06,2.585,1.781,
+4A2_FlashVSR11_15s_2x_tiny_tiled,Diffusion_FlashVSR_v1.1,stark-3090-gpu1,15.1s (362f),2x,1664x960,OK,139.03,2.32,2.6,,,,6555,,,,412.0,36.06,0.906,3.32,2.663,1.842,Same 15s 2x tiny with --tiled-dit --tiled-vae enabled
+4D_FlashVSR11_60s_2x_tinylong,Diffusion_FlashVSR_v1.1,stark-3090-gpu1,60.4s (1450f),2x,1664x960,OK,921.93,15.37,1.57,32.5,-10.8,-35.9,6555,0.2325,0.0418,0.0814,255.4,28.48,0.8823,3.66,4.981,2.233,Patched tiny-long streaming 8 tiles + CPU feather stitch
+4E_FlashVSR11_60s_4x_tinylong,Diffusion_FlashVSR_v1.1,stark-3090-gpu1,60.4s (1450f),4x,3328x1920,OK,2377.59,39.63,0.61,56.76,55.8,12.0,13943,0.4059,0.0731,0.1421,165.6,25.56,0.9298,3.28,4.349,1.764,Patched tiny-long streaming 8 tiles 4x + CPU feather stitch

@@ -1,0 +1,1165 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m Adding extra search path checkpoints /home/<user>/comfyui/models/checkpoints
+[32m[INFO][0m Adding extra search path unet /home/<user>/comfyui/models/unet
+[32m[INFO][0m Adding extra search path diffusion_models /home/<user>/comfyui/models/diffusion_models
+[32m[INFO][0m Adding extra search path vae /home/<user>/comfyui/models/vae
+[32m[INFO][0m Adding extra search path text_encoders /home/<user>/comfyui/models/text_encoders
+[32m[INFO][0m Adding extra search path clip /home/<user>/comfyui/models/clip
+[START] Security scan
+[DONE] Security scan
+## ComfyUI-Manager: installing dependencies.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Attempting to reinstall dependencies using an alternative method.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Failed to install required packages in the correct Python environment. Please install requirements.txt manually in the appropriate environment. (You can seek help at https://app.element.io/#/room/%23comfyui_space%3Amatrix.org)
+## ComfyUI-Manager: installing dependencies done.
+** ComfyUI startup time: 2026-12-10 17:36:15.181
+** Platform: Linux
+** Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+** Python executable: /usr/bin/python3
+** ComfyUI Path: /home/<user>/ComfyUI
+** ComfyUI Base Folder Path: /home/<user>/ComfyUI
+** User directory: /home/<user>/ComfyUI/user
+** ComfyUI-Manager config path: /home/<user>/ComfyUI/user/__manager/config.ini
+** Log path: /home/<user>/ComfyUI/user/comfyui.log
+[32m[INFO][0m 
+Prestartup times for custom nodes:
+[32m[INFO][0m    1.7 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m 
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear', 'weight_decompose', 'weight_decompose_backward']}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'oft_apply']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 3090 (VRAM: 24145 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+[32m[INFO][0m ComfyUI version: 0.48.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[1m[33m[WARNING][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m [Prompt Server] web root: /home/<user>/.local/lib/python3.14/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+/home/<user>/ComfyUI/models/echo_mimic
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:438: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:449: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:526: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:587: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:598: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:675: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+FFmpeg is installed at: /usr/bin/ffmpeg
+Adding FFMPEG_PATH to PATH
+Set TORCH_CUDA_ARCH_LIST to 8.6
+[Raylight] Removing backend:cudaMallocAsync from Ray worker PYTORCH_CUDA_ALLOC_CONF. Set RAYLIGHT_KEEP_CUDA_MALLOC_ASYNC=1 to keep it.
+/home/<user>/ComfyUI/custom_nodes/raylight/../ComfyUI-GGUF
+/home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[32m[INFO][0m ### Loading: ComfyUI-Manager (V3.43.2)
+[32m[INFO][0m [ComfyUI-Manager] network_mode: public
+[32m[INFO][0m [ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+[32m[INFO][0m ### ComfyUI Version: pre-update-20261210-6-g8fd1b37b0 | Released on '2026-12-10'
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[36m[ComfyUI-RMBG][0m v[93m3.3.0[0m | [37m49 nodes[0m [92mLoaded[0m
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[32m[INFO][0m [MultiGPU Core Patching] Patching mm.soft_empty_cache for Comprehensive Memory Management (VRAM + CPU + Store Pruning)
+[MultiGPU Core Patching] Patching mm.get_torch_device, mm.text_encoder_device, mm.unet_offload_device
+[MultiGPU DEBUG] Initial current_device: cuda:0
+[MultiGPU DEBUG] Initial current_text_encoder_device: cuda:0
+[MultiGPU DEBUG] Initial current_unet_offload_device: cpu
+[MultiGPU] Patched comfy.model_management.current_stream to honor CUDA device arguments
+[MultiGPU] Patched comfy.sample.sample with runtime device guard
+[MultiGPU] Patched comfy.sample.sample_custom with runtime device guard
+[MultiGPU] Applied comfy_kitchen CUDA DLPack device guard patch (P2P-aware)
+[MultiGPU] comfy_aimdo already initialized for CUDA devices [0]
+[MultiGPU] Initiating custom_node Registration. . .
+-----------------------------------------------
+custom_node                   Found     Nodes
+-----------------------------------------------
+ComfyUI-LTXVideo                  Y         1
+ComfyUI-Florence2                 N         0
+ComfyUI_bitsandbytes_NF4          N         0
+x-flux-comfyui                    N         0
+ComfyUI-MMAudio                   N         0
+ComfyUI-GGUF                      Y        18
+PuLID_ComfyUI                     N         0
+ComfyUI-WanVideoWrapper           N         0
+-----------------------------------------------
+[MultiGPU] Registration complete. Final mappings: CheckpointLoaderAdvancedMultiGPU, CheckpointLoaderAdvancedDisTorch2MultiGPU, DeviceSelectorMultiGPU, UNetLoaderLP, UNETLoaderMultiGPU, VAELoaderMultiGPU, CLIPLoaderMultiGPU, DualCLIPLoaderMultiGPU, TripleCLIPLoaderMultiGPU, QuadrupleCLIPLoaderMultiGPU, CLIPVisionLoaderMultiGPU, CheckpointLoaderSimpleMultiGPU, ControlNetLoaderMultiGPU, DiffusersLoaderMultiGPU, DiffControlNetLoaderMultiGPU, UNETLoaderDisTorch2MultiGPU, VAELoaderDisTorch2MultiGPU, CLIPLoaderDisTorch2MultiGPU, DualCLIPLoaderDisTorch2MultiGPU, TripleCLIPLoaderDisTorch2MultiGPU, QuadrupleCLIPLoaderDisTorch2MultiGPU, CLIPVisionLoaderDisTorch2MultiGPU, CheckpointLoaderSimpleDisTorch2MultiGPU, ControlNetLoaderDisTorch2MultiGPU, DiffusersLoaderDisTorch2MultiGPU, DiffControlNetLoaderDisTorch2MultiGPU, LTXVLoaderMultiGPU, UnetLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFAdvancedDisTorchMultiGPU, CLIPLoaderGGUFDisTorchMultiGPU, DualCLIPLoaderGGUFDisTorchMultiGPU, TripleCLIPLoaderGGUFDisTorchMultiGPU, QuadrupleCLIPLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFAdvancedDisTorch2MultiGPU, CLIPLoaderGGUFDisTorch2MultiGPU, DualCLIPLoaderGGUFDisTorch2MultiGPU, TripleCLIPLoaderGGUFDisTorch2MultiGPU, QuadrupleCLIPLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFMultiGPU, UnetLoaderGGUFAdvancedMultiGPU, CLIPLoaderGGUFMultiGPU, DualCLIPLoaderGGUFMultiGPU, TripleCLIPLoaderGGUFMultiGPU, QuadrupleCLIPLoaderGGUFMultiGPU
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[1m[MINIMAL][0m xFormers not available
+[1m[MINIMAL][0m xFormers not available
+xFormers not available
+xFormers not available
+[32m[INFO][0m ComfyUI core already includes Bernini support; skipping patches.
+[32m[INFO][0m Automatically register web folder web for bfsnodes
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+/home/<user>/.local/lib/python3.14/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Please 'pip install xformers'
+Nvidia APEX normalization not installed, using PyTorch LayerNorm
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMax-H3-PDD-Acc
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_bnb_nf4_fp4_Loaders
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-YCNodes-MiniMax-H3
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-SelfLift
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-endo-utils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-mesh
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Flux2-INT8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-minimax-h3-blockcache-T8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Video-Depth-Anything
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMaxH3Mod
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Frame-Interpolation
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/10S-Comfy-nodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MultiGPU
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-IC-Light
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/Veda-on-ComfyUI
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_SamplingUtils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-BFSNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m    0.1 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-LTXVideo
+[32m[INFO][0m    0.1 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-RMBG
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-PuLID-Flux-Chroma
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/raylight
+[32m[INFO][0m    2.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic
+[32m[INFO][0m 
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8191
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/vae/seedvr2_ema_vae_fp16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 1
+[32m[INFO][0m SeedVR2TemporalChunk auto: free=22.49GiB, 6.39Mpx -> frames_per_chunk=9 (t_pixel=121).
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: int8_tensorwise, w5a8_int8, asym_w4a8_int8, convrot_w4a4, w6a8_int8, w3a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/diffusion_models/seedvr2_3b_int8_convrot.safetensors']
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Requested to load SeedVR2
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.44s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.44s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.51s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.51s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.49s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.49s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.51s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.51s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.50s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.49s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.49s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:01<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:01<00:00,  1.21s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:01<00:00,  1.21s/it,  Model Initialization complete!  ]
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+FETCH ComfyRegistry Data [DONE]
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[32m[INFO][0m [ComfyUI-Manager] All startup tasks have been completed.
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-1145788-tk0g843e'}
+  warnings.warn(
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m Adding extra search path checkpoints /home/<user>/comfyui/models/checkpoints
+[32m[INFO][0m Adding extra search path unet /home/<user>/comfyui/models/unet
+[32m[INFO][0m Adding extra search path diffusion_models /home/<user>/comfyui/models/diffusion_models
+[32m[INFO][0m Adding extra search path vae /home/<user>/comfyui/models/vae
+[32m[INFO][0m Adding extra search path text_encoders /home/<user>/comfyui/models/text_encoders
+[32m[INFO][0m Adding extra search path clip /home/<user>/comfyui/models/clip
+[START] Security scan
+[DONE] Security scan
+## ComfyUI-Manager: installing dependencies.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Attempting to reinstall dependencies using an alternative method.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Failed to install required packages in the correct Python environment. Please install requirements.txt manually in the appropriate environment. (You can seek help at https://app.element.io/#/room/%23comfyui_space%3Amatrix.org)
+## ComfyUI-Manager: installing dependencies done.
+** ComfyUI startup time: 2026-12-10 17:45:54.667
+** Platform: Linux
+** Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+** Python executable: /usr/bin/python3
+** ComfyUI Path: /home/<user>/ComfyUI
+** ComfyUI Base Folder Path: /home/<user>/ComfyUI
+** User directory: /home/<user>/ComfyUI/user
+** ComfyUI-Manager config path: /home/<user>/ComfyUI/user/__manager/config.ini
+** Log path: /home/<user>/ComfyUI/user/comfyui.log
+[32m[INFO][0m 
+Prestartup times for custom nodes:
+[32m[INFO][0m    1.8 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m 
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear', 'weight_decompose', 'weight_decompose_backward']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'oft_apply']}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 3090 (VRAM: 24145 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+[32m[INFO][0m ComfyUI version: 0.48.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[1m[33m[WARNING][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m [Prompt Server] web root: /home/<user>/.local/lib/python3.14/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+/home/<user>/ComfyUI/models/echo_mimic
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:438: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:449: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:526: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:587: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:598: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:675: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+FFmpeg is installed at: /usr/bin/ffmpeg
+Adding FFMPEG_PATH to PATH
+Set TORCH_CUDA_ARCH_LIST to 8.6
+[Raylight] Removing backend:cudaMallocAsync from Ray worker PYTORCH_CUDA_ALLOC_CONF. Set RAYLIGHT_KEEP_CUDA_MALLOC_ASYNC=1 to keep it.
+/home/<user>/ComfyUI/custom_nodes/raylight/../ComfyUI-GGUF
+/home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[32m[INFO][0m ### Loading: ComfyUI-Manager (V3.43.2)
+[32m[INFO][0m [ComfyUI-Manager] network_mode: public
+[32m[INFO][0m [ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+[32m[INFO][0m ### ComfyUI Version: pre-update-20261210-6-g8fd1b37b0 | Released on '2026-12-10'
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[36m[ComfyUI-RMBG][0m v[93m3.3.0[0m | [37m49 nodes[0m [92mLoaded[0m
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[32m[INFO][0m [MultiGPU Core Patching] Patching mm.soft_empty_cache for Comprehensive Memory Management (VRAM + CPU + Store Pruning)
+[MultiGPU Core Patching] Patching mm.get_torch_device, mm.text_encoder_device, mm.unet_offload_device
+[MultiGPU DEBUG] Initial current_device: cuda:0
+[MultiGPU DEBUG] Initial current_text_encoder_device: cuda:0
+[MultiGPU DEBUG] Initial current_unet_offload_device: cpu
+[MultiGPU] Patched comfy.model_management.current_stream to honor CUDA device arguments
+[MultiGPU] Patched comfy.sample.sample with runtime device guard
+[MultiGPU] Patched comfy.sample.sample_custom with runtime device guard
+[MultiGPU] Applied comfy_kitchen CUDA DLPack device guard patch (P2P-aware)
+[MultiGPU] comfy_aimdo already initialized for CUDA devices [0]
+[MultiGPU] Initiating custom_node Registration. . .
+-----------------------------------------------
+custom_node                   Found     Nodes
+-----------------------------------------------
+ComfyUI-LTXVideo                  Y         1
+ComfyUI-Florence2                 N         0
+ComfyUI_bitsandbytes_NF4          N         0
+x-flux-comfyui                    N         0
+ComfyUI-MMAudio                   N         0
+ComfyUI-GGUF                      Y        18
+PuLID_ComfyUI                     N         0
+ComfyUI-WanVideoWrapper           N         0
+-----------------------------------------------
+[MultiGPU] Registration complete. Final mappings: CheckpointLoaderAdvancedMultiGPU, CheckpointLoaderAdvancedDisTorch2MultiGPU, DeviceSelectorMultiGPU, UNetLoaderLP, UNETLoaderMultiGPU, VAELoaderMultiGPU, CLIPLoaderMultiGPU, DualCLIPLoaderMultiGPU, TripleCLIPLoaderMultiGPU, QuadrupleCLIPLoaderMultiGPU, CLIPVisionLoaderMultiGPU, CheckpointLoaderSimpleMultiGPU, ControlNetLoaderMultiGPU, DiffusersLoaderMultiGPU, DiffControlNetLoaderMultiGPU, UNETLoaderDisTorch2MultiGPU, VAELoaderDisTorch2MultiGPU, CLIPLoaderDisTorch2MultiGPU, DualCLIPLoaderDisTorch2MultiGPU, TripleCLIPLoaderDisTorch2MultiGPU, QuadrupleCLIPLoaderDisTorch2MultiGPU, CLIPVisionLoaderDisTorch2MultiGPU, CheckpointLoaderSimpleDisTorch2MultiGPU, ControlNetLoaderDisTorch2MultiGPU, DiffusersLoaderDisTorch2MultiGPU, DiffControlNetLoaderDisTorch2MultiGPU, LTXVLoaderMultiGPU, UnetLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFAdvancedDisTorchMultiGPU, CLIPLoaderGGUFDisTorchMultiGPU, DualCLIPLoaderGGUFDisTorchMultiGPU, TripleCLIPLoaderGGUFDisTorchMultiGPU, QuadrupleCLIPLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFAdvancedDisTorch2MultiGPU, CLIPLoaderGGUFDisTorch2MultiGPU, DualCLIPLoaderGGUFDisTorch2MultiGPU, TripleCLIPLoaderGGUFDisTorch2MultiGPU, QuadrupleCLIPLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFMultiGPU, UnetLoaderGGUFAdvancedMultiGPU, CLIPLoaderGGUFMultiGPU, DualCLIPLoaderGGUFMultiGPU, TripleCLIPLoaderGGUFMultiGPU, QuadrupleCLIPLoaderGGUFMultiGPU
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[1m[MINIMAL][0m xFormers not available
+[1m[MINIMAL][0m xFormers not available
+xFormers not available
+xFormers not available
+[32m[INFO][0m ComfyUI core already includes Bernini support; skipping patches.
+[32m[INFO][0m Automatically register web folder web for bfsnodes
+/home/<user>/.local/lib/python3.14/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Please 'pip install xformers'
+Nvidia APEX normalization not installed, using PyTorch LayerNorm
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_bnb_nf4_fp4_Loaders
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-endo-utils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMax-H3-PDD-Acc
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-SelfLift
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-YCNodes-MiniMax-H3
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-minimax-h3-blockcache-T8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-mesh
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Flux2-INT8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMaxH3Mod
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-IC-Light
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Video-Depth-Anything
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/10S-Comfy-nodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MultiGPU
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Frame-Interpolation
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/Veda-on-ComfyUI
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-BFSNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_SamplingUtils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-PuLID-Flux-Chroma
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-RMBG
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-LTXVideo
+[32m[INFO][0m    0.6 seconds: /home/<user>/ComfyUI/custom_nodes/raylight
+[32m[INFO][0m    2.1 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic
+[32m[INFO][0m 
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Another ComfyUI is already using this install's asset database:
+  /home/<user>/ComfyUI/user/comfyui.db
+This ComfyUI doesn't have the assets system on, so it doesn't use that database and will start anyway.
+________________________________________________________________________
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Another ComfyUI is already using this install's asset database:
+  /home/<user>/ComfyUI/user/comfyui.db
+This ComfyUI doesn't have the assets system on, so it doesn't use that database and will start anyway.
+________________________________________________________________________
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8191
+[32m[INFO][0m got prompt
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m Adding extra search path checkpoints /home/<user>/comfyui/models/checkpoints
+[32m[INFO][0m Adding extra search path unet /home/<user>/comfyui/models/unet
+[32m[INFO][0m Adding extra search path diffusion_models /home/<user>/comfyui/models/diffusion_models
+[32m[INFO][0m Adding extra search path vae /home/<user>/comfyui/models/vae
+[32m[INFO][0m Adding extra search path text_encoders /home/<user>/comfyui/models/text_encoders
+[32m[INFO][0m Adding extra search path clip /home/<user>/comfyui/models/clip
+[START] Security scan
+[DONE] Security scan
+## ComfyUI-Manager: installing dependencies.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Attempting to reinstall dependencies using an alternative method.
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.14/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+## [ERROR] ComfyUI-Manager: Failed to install required packages in the correct Python environment. Please install requirements.txt manually in the appropriate environment. (You can seek help at https://app.element.io/#/room/%23comfyui_space%3Amatrix.org)
+## ComfyUI-Manager: installing dependencies done.
+** ComfyUI startup time: 2026-12-10 17:46:49.028
+** Platform: Linux
+** Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+** Python executable: /usr/bin/python3
+** ComfyUI Path: /home/<user>/ComfyUI
+** ComfyUI Base Folder Path: /home/<user>/ComfyUI
+** User directory: /home/<user>/ComfyUI/user
+** ComfyUI-Manager config path: /home/<user>/ComfyUI/user/__manager/config.ini
+** Log path: /home/<user>/ComfyUI/user/comfyui.log
+[32m[INFO][0m 
+Prestartup times for custom nodes:
+[32m[INFO][0m    1.8 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m 
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'weight_decompose', 'weight_decompose_backward', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'channel_scale', 'channel_scale_backward', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lokr_merge', 'lokr_merge_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'na3d', 'oft_apply', 'oft_apply_backward', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear', 'weight_decompose', 'weight_decompose_backward']}
+[32m[INFO][0m Found comfy_kitchen backend tilelang: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['loha_bypass', 'loha_bypass_backward', 'loha_merge', 'loha_merge_backward', 'lokr_bypass', 'lokr_bypass_backward', 'lora_bypass', 'lora_bypass_backward', 'lora_merge', 'lora_merge_backward', 'oft_apply']}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'vsa2_attn', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GeForce RTX 3090 (VRAM: 24145 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]
+[32m[INFO][0m ComfyUI version: 0.48.0
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[32m[INFO][0m comfy-aimdo version: 0.6.2
+[32m[INFO][0m comfy-kitchen version: 0.2.43
+[1m[33m[WARNING][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[32m[INFO][0m [Prompt Server] web root: /home/<user>/.local/lib/python3.14/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+/home/<user>/ComfyUI/models/echo_mimic
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:438: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:449: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio.py:526: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:587: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:598: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+/home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic/echomimic_v3/src/wan_transformer3d_audio_2512.py:675: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  @amp.autocast(enabled=False)
+FFmpeg is installed at: /usr/bin/ffmpeg
+Adding FFMPEG_PATH to PATH
+Set TORCH_CUDA_ARCH_LIST to 8.6
+[Raylight] Removing backend:cudaMallocAsync from Ray worker PYTORCH_CUDA_ALLOC_CONF. Set RAYLIGHT_KEEP_CUDA_MALLOC_ASYNC=1 to keep it.
+/home/<user>/ComfyUI/custom_nodes/raylight/../ComfyUI-GGUF
+/home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[32m[INFO][0m ### Loading: ComfyUI-Manager (V3.43.2)
+[32m[INFO][0m [ComfyUI-Manager] network_mode: public
+[32m[INFO][0m [ComfyUI-Manager] ComfyUI per-queue preview override detected (PR #11261). Manager's preview method feature is disabled. Use ComfyUI's --preview-method CLI option or 'Settings > Execution > Live preview method'.
+[32m[INFO][0m ### ComfyUI Version: pre-update-20261210-6-g8fd1b37b0 | Released on '2026-12-10'
+[32m[INFO][0m Total VRAM 24145 MB, total RAM 62276 MB
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GeForce RTX 3090 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 54084
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[36m[ComfyUI-RMBG][0m v[93m3.3.0[0m | [37m49 nodes[0m [92mLoaded[0m
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[32m[INFO][0m [MultiGPU Core Patching] Patching mm.soft_empty_cache for Comprehensive Memory Management (VRAM + CPU + Store Pruning)
+[MultiGPU Core Patching] Patching mm.get_torch_device, mm.text_encoder_device, mm.unet_offload_device
+[MultiGPU DEBUG] Initial current_device: cuda:0
+[MultiGPU DEBUG] Initial current_text_encoder_device: cuda:0
+[MultiGPU DEBUG] Initial current_unet_offload_device: cpu
+[MultiGPU] Patched comfy.model_management.current_stream to honor CUDA device arguments
+[MultiGPU] Patched comfy.sample.sample with runtime device guard
+[MultiGPU] Patched comfy.sample.sample_custom with runtime device guard
+[MultiGPU] Applied comfy_kitchen CUDA DLPack device guard patch (P2P-aware)
+[MultiGPU] comfy_aimdo already initialized for CUDA devices [0]
+[MultiGPU] Initiating custom_node Registration. . .
+-----------------------------------------------
+custom_node                   Found     Nodes
+-----------------------------------------------
+ComfyUI-LTXVideo                  Y         1
+ComfyUI-Florence2                 N         0
+ComfyUI_bitsandbytes_NF4          N         0
+x-flux-comfyui                    N         0
+ComfyUI-MMAudio                   N         0
+ComfyUI-GGUF                      Y        18
+PuLID_ComfyUI                     N         0
+ComfyUI-WanVideoWrapper           N         0
+-----------------------------------------------
+[MultiGPU] Registration complete. Final mappings: CheckpointLoaderAdvancedMultiGPU, CheckpointLoaderAdvancedDisTorch2MultiGPU, DeviceSelectorMultiGPU, UNetLoaderLP, UNETLoaderMultiGPU, VAELoaderMultiGPU, CLIPLoaderMultiGPU, DualCLIPLoaderMultiGPU, TripleCLIPLoaderMultiGPU, QuadrupleCLIPLoaderMultiGPU, CLIPVisionLoaderMultiGPU, CheckpointLoaderSimpleMultiGPU, ControlNetLoaderMultiGPU, DiffusersLoaderMultiGPU, DiffControlNetLoaderMultiGPU, UNETLoaderDisTorch2MultiGPU, VAELoaderDisTorch2MultiGPU, CLIPLoaderDisTorch2MultiGPU, DualCLIPLoaderDisTorch2MultiGPU, TripleCLIPLoaderDisTorch2MultiGPU, QuadrupleCLIPLoaderDisTorch2MultiGPU, CLIPVisionLoaderDisTorch2MultiGPU, CheckpointLoaderSimpleDisTorch2MultiGPU, ControlNetLoaderDisTorch2MultiGPU, DiffusersLoaderDisTorch2MultiGPU, DiffControlNetLoaderDisTorch2MultiGPU, LTXVLoaderMultiGPU, UnetLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFAdvancedDisTorchMultiGPU, CLIPLoaderGGUFDisTorchMultiGPU, DualCLIPLoaderGGUFDisTorchMultiGPU, TripleCLIPLoaderGGUFDisTorchMultiGPU, QuadrupleCLIPLoaderGGUFDisTorchMultiGPU, UnetLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFAdvancedDisTorch2MultiGPU, CLIPLoaderGGUFDisTorch2MultiGPU, DualCLIPLoaderGGUFDisTorch2MultiGPU, TripleCLIPLoaderGGUFDisTorch2MultiGPU, QuadrupleCLIPLoaderGGUFDisTorch2MultiGPU, UnetLoaderGGUFMultiGPU, UnetLoaderGGUFAdvancedMultiGPU, CLIPLoaderGGUFMultiGPU, DualCLIPLoaderGGUFMultiGPU, TripleCLIPLoaderGGUFMultiGPU, QuadrupleCLIPLoaderGGUFMultiGPU
+[32m[INFO][0m ComfyUI-GGUF: Allowing full torch compile
+[1m[MINIMAL][0m xFormers not available
+[1m[MINIMAL][0m xFormers not available
+xFormers not available
+xFormers not available
+[32m[INFO][0m ComfyUI core already includes Bernini support; skipping patches.
+[32m[INFO][0m Automatically register web folder web for bfsnodes
+/home/<user>/.local/lib/python3.14/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Please 'pip install xformers'
+Nvidia APEX normalization not installed, using PyTorch LayerNorm
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-endo-utils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_bnb_nf4_fp4_Loaders
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMax-H3-PDD-Acc
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-YCNodes-MiniMax-H3
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-mesh
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-SelfLift
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-GGUF
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Flux2-INT8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/comfyui-minimax-h3-blockcache-T8
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MiniMaxH3Mod
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-IC-Light
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-MultiGPU
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Video-Depth-Anything
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/Veda-on-ComfyUI
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/10S-Comfy-nodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Frame-Interpolation
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-BFSNodes
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_SamplingUtils
+[32m[INFO][0m    0.0 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[32m[INFO][0m    0.1 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-Manager
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-PuLID-Flux-Chroma
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-RMBG
+[32m[INFO][0m    0.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI-LTXVideo
+[32m[INFO][0m    0.6 seconds: /home/<user>/ComfyUI/custom_nodes/raylight
+[32m[INFO][0m    2.2 seconds: /home/<user>/ComfyUI/custom_nodes/ComfyUI_EchoMimic
+[32m[INFO][0m 
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Another ComfyUI is already using this install's asset database:
+  /home/<user>/ComfyUI/user/comfyui.db
+This ComfyUI doesn't have the assets system on, so it doesn't use that database and will start anyway.
+________________________________________________________________________
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Installed comfyui-frontend-package version 1.61.13 is lower than the recommended version 1.61.17.
+Installed comfyui-workflow-templates version 0.11.128 is lower than the recommended version 0.11.131.
+Installed comfyui-embedded-docs version 0.5.18 is lower than the recommended version 0.5.19.
+
+Please install the updated requirements.txt file by running:
+/usr/bin/python3 -m pip install -r /home/<user>/ComfyUI/requirements.txt
+If you are on the portable package you can run: update\update_comfyui.bat to solve this problem.
+________________________________________________________________________
+[1m[MINIMAL][0m ________________________________________________________________________
+WARNING WARNING WARNING WARNING WARNING
+
+Another ComfyUI is already using this install's asset database:
+  /home/<user>/ComfyUI/user/comfyui.db
+This ComfyUI doesn't have the assets system on, so it doesn't use that database and will start anyway.
+________________________________________________________________________
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8191
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/vae/seedvr2_ema_vae_fp16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 1
+[32m[INFO][0m SeedVR2TemporalChunk auto: free=22.49GiB, 1.60Mpx -> frames_per_chunk=49 (t_pixel=365).
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: w5a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w6a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/diffusion_models/seedvr2_3b_int8_convrot.safetensors']
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Requested to load SeedVR2
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.40s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.40s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:03<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.96s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:03<00:00,  3.96s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:00<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.03it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.02it/s,  Model Initialization complete!  ]
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+FETCH ComfyRegistry Data [DONE]
+[32m[INFO][0m [ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[32m[INFO][0m [ComfyUI-Manager] All startup tasks have been completed.
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 419.78 seconds[0m
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/vae/seedvr2_ema_vae_fp16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m SeedVR2TemporalChunk auto: free=22.23GiB, 1.60Mpx -> frames_per_chunk=49 (t_pixel=365).
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: w5a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w6a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/diffusion_models/seedvr2_3b_int8_convrot.safetensors']
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Requested to load SeedVR2
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.24s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.24s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:00<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.19it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.19it/s,  Model Initialization complete!  ]
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 418.92 seconds[0m
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/vae/seedvr2_ema_vae_fp16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m SeedVR2TemporalChunk auto: free=22.48GiB, 1.60Mpx -> frames_per_chunk=49 (t_pixel=365).
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: w5a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w6a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/diffusion_models/seedvr2_3b_int8_convrot.safetensors']
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Requested to load SeedVR2
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.04s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.04s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.02s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.03s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:00<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.18it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.18it/s,  Model Initialization complete!  ]
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 418.48 seconds[0m
+[32m[INFO][0m Disabling intermediate node cache.
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/vae/seedvr2_ema_vae_fp16.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m SeedVR2TemporalChunk auto: free=22.48GiB, 1.60Mpx -> frames_per_chunk=49 (t_pixel=365).
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: w5a8_int8, int8_tensorwise, convrot_w4a4, w3a8_int8, asym_w4a8_int8, w6a8_int8 , emulated ops: mxfp8, float8_e5m2, float8_e4m3fn, nvfp4
+[32m[INFO][0m model weight dtype torch.bfloat16, manual cast: torch.bfloat16
+[32m[INFO][0m model_type FLOW
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/home/<user>/ComfyUI/models/diffusion_models/seedvr2_3b_int8_convrot.safetensors']
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Requested to load SeedVR2
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.16s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.16s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:04<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:04<00:00,  4.01s/it,  Model Initialization complete!  ]
+[MultiGPU Runtime] Using runtime device cuda:0 (comfy.sample.sample:ModelPatcherDynamic)
+[32m[INFO][0m Model SeedVR2 prepared for dynamic VRAM loading. 3295MB Staged. 0 patches attached. Force pre-loaded 339 weights: 2522 KB.
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+  0%|          | 0/1 [00:00<?, ?it/s,   Model Initializing ...  ]
+  0%|          | 0/1 [00:00<?, ?it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.23it/s,  Model Initialization complete!  ]
+100%|██████████| 1/1 [00:00<00:00,  3.23it/s,  Model Initialization complete!  ]
+[32m[INFO][0m Requested to load VideoAutoencoderKLWrapper
+[32m[INFO][0m loaded completely;  478.07 MB loaded, full load: True
+[32m[INFO][0m Comfy model compiler graph breaks: 0, rogues: 0
+[32m[INFO][0m [32mPrompt executed in 411.29 seconds[0m
+[32m[INFO][0m Disabling intermediate node cache.
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-1175547-hizs8msi'}
+  warnings.warn(

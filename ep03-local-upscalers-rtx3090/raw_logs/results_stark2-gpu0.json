@@ -1,0 +1,61 @@
+[
+  {
+    "method": "3A_SeedVR2_15s_2x_lab",
+    "file": "ep03_seedvr2_15s_2x_lab.mp4",
+    "resolution": "1664x960",
+    "color_fix": "lab",
+    "wall_s": 426.04,
+    "error": null,
+    "note": "Single-shot 15s (362f) native ComfyUI v0.48.0 SeedVR2 3B INT8"
+  },
+  {
+    "method": "3B_SeedVR2_15s_2x_nofix",
+    "file": "ep03_seedvr2_15s_2x_nofix.mp4",
+    "resolution": "1664x960",
+    "color_fix": "none",
+    "wall_s": 14.62,
+    "error": null,
+    "note": "Color-fix ablation only (reused cached decoded latents from 3A; wall_s is post-process+encode only)"
+  },
+  {
+    "method": "3C_SeedVR2_15s_4x_lab_singleshot",
+    "file": null,
+    "resolution": "3328x1920",
+    "color_fix": "lab",
+    "wall_s": 35.33,
+    "error": "NO_OUTPUT_FILE_FOUND",
+    "note": "Single-shot 15s 4x exceeded 60 GiB host RAM; falling back to 3x5s chunked"
+  },
+  {
+    "method": "3C_SeedVR2_15s_4x_lab",
+    "file": "ep03_seedvr2_15s_4x_lab.mp4",
+    "resolution": "3328x1920",
+    "chunks": 3,
+    "wall_s": 567.27,
+    "error": "chunk 0: NO_OUTPUT_FILE_FOUND"
+  },
+  {
+    "method": "3D_SeedVR2_60s_2x_lab_singleshot",
+    "file": null,
+    "resolution": "1664x960",
+    "color_fix": "lab",
+    "wall_s": 42.31,
+    "error": "NO_OUTPUT_FILE_FOUND",
+    "note": "Single-shot 60.4s (1450f) 2x exceeded 60 GiB host RAM; falling back to 4x15s chunked"
+  },
+  {
+    "method": "3D_SeedVR2_60s_2x_lab",
+    "file": "ep03_seedvr2_60s_2x_lab.mp4",
+    "resolution": "1664x960",
+    "color_fix": "lab",
+    "chunks": 4,
+    "chunk_walls_s": [
+      420.27,
+      419.37,
+      418.94,
+      411.71
+    ],
+    "wall_s": 1682.37,
+    "error": null
+  }
+]

@@ -1,0 +1,20 @@
+[GPU 0 SeedVR2 3C_SeedVR2_15s_4x_lab] queued prompt_id=9adde89a-249d-4eb7-84c0-5871531cf399
+[GPU 0] Restarting ComfyUI 8191 (--cache-none)...
+[GPU 0] ComfyUI 8191 is UP.
+[GPU 0 SeedVR2 3C_SeedVR2_15s_4x_lab_c00] queued prompt_id=7907612b-1154-49a3-a1bb-c5c3942894e8
+[GPU 0 SeedVR2 3C DONE] {'method': '3C_SeedVR2_15s_4x_lab', 'file': 'ep03_seedvr2_15s_4x_lab.mp4', 'resolution': '3328x1920', 'chunks': 3, 'wall_s': 567.27, 'error': 'chunk 0: NO_OUTPUT_FILE_FOUND'}
+[GPU 0] Restarting ComfyUI 8191 (--cache-none)...
+[GPU 0] ComfyUI 8191 is UP.
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab] queued prompt_id=31d4997d-30af-45f8-b802-5fa9b088076a
+[GPU 0] Restarting ComfyUI 8191 (--cache-none)...
+[GPU 0] ComfyUI 8191 is UP.
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab_c00] queued prompt_id=bf15c7fe-05ed-497e-8262-d640dc07bf80
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab] chunk 1/4 done in 420.27s
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab_c01] queued prompt_id=0f97b662-54aa-4c15-80df-cedacf6c354e
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab] chunk 2/4 done in 419.37s
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab_c02] queued prompt_id=92894241-8cdc-424b-9a7c-988ebcba52c4
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab] chunk 3/4 done in 418.94s
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab_c03] queued prompt_id=79c8ceb9-4ad9-46c5-a5d2-83c3a9dc5888
+[GPU 0 SeedVR2 3D_SeedVR2_60s_2x_lab] chunk 4/4 done in 411.71s
+[GPU 0 SeedVR2 3D DONE] {'method': '3D_SeedVR2_60s_2x_lab', 'file': 'ep03_seedvr2_60s_2x_lab.mp4', 'resolution': '1664x960', 'color_fix': 'lab', 'chunks': 4, 'chunk_walls_s': [420.27, 419.37, 418.94, 411.71], 'wall_s': 1682.37, 'error': None}
+ALL_SEEDVR2_GPU0_DONE

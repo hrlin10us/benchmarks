@@ -1,0 +1,19 @@
+[GPU 0] RUN 4A_FlashVSR11_15s_2x_tiny -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m1b_hardcut_480p_s01.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny -s 2 --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4A_FlashVSR11_15s_2x_tiny
+[GPU 0] FAIL 4A_FlashVSR11_15s_2x_tiny: rc=1 wall=78.79s
+ight/.local/lib/python3.14/site-packages/torch/nn/modules/conv.py", line 553, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/.local/lib/python3.14/site-packages/torch/nn/modules/conv.py", line 548, in _conv_forward
+    return F.conv2d(
+           ~~~~~~~~^
+        input, weight, bias, self.stride, self.padding, self.dilation, self.groups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 364.00 MiB. GPU 0 has a total capacity of 23.58 GiB of which 183.19 MiB is free. Process 3278 has 260.00 MiB memory in use. Including non-PyTorch memory, this process has 23.05 GiB memory in use. Of the allocated memory 21.69 GiB is allocated by PyTorch, and 1.04 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+
+[GPU 0] RUN 4B_FlashVSR11_15s_4x_tiny -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m1b_hardcut_480p_s01.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m tiny -s 4 --tiled-dit --tiled-vae --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4B_FlashVSR11_15s_4x_tiny
+[GPU 0] DONE 4B_FlashVSR11_15s_4x_tiny: {'method': '4B_FlashVSR11_15s_4x_tiny', 'file': 'ep03_flashvsr11_15s_4x_tiny.mp4', 'exit_code': 0, 'wall_s': 416.88, 'width': 3328, 'height': 1920, 'duration_s': 15.08}
+[GPU 0] RUN 4C_FlashVSR11_15s_4x_full -> python3 -u run.py -i /home/<user>/the-load-test/ep02/bench/clips/m1b_hardcut_480p_s01.mp4 -v 11 -t bf16 -d cuda:0 -q 8 -m full -s 4 --tiled-dit --tiled-vae --color-fix /home/<user>/the-load-test/ep03/bench/tmp_fvsr_4C_FlashVSR11_15s_4x_full
+[GPU 0] DONE 4C_FlashVSR11_15s_4x_full: {'method': '4C_FlashVSR11_15s_4x_full', 'file': 'ep03_flashvsr11_15s_4x_full.mp4', 'exit_code': 0, 'wall_s': 1675.56, 'width': 3328, 'height': 1920, 'duration_s': 15.08}
+=== ROLE s3090-gpu0 ALL DONE ===
