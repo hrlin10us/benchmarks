@@ -1,0 +1,10 @@
+method_id,resolution,description,clips,output_s,total_wall_s,total_gpu_s,peak_vram_mib,gpu_s_per_out_s,wall_min_per_60s,est_kwh_per_60s,est_usd_us_018,est_usd_eu_035,delta_e_end,delta_e_max,y_drift_pct,sharpness_ret_pct,mean_seam_ssim,min_seam_ssim,flow_jerk
+1A_HardCut_768p_12x5s,1344x768,12x 5.17s independent renders (hard cuts),12,62.0,2259.15,2145.11,22518,34.6,36.44,0.2611,0.047,0.0914,3.74,14.51,-3.14,93.2,0.2375,0.1736,1.148
+1B_HardCut_480p_4x15s,832x480,4x 15.08s independent renders (hard cuts),4,60.33,936.1,883.44,23304,14.64,15.52,0.1112,0.02,0.0389,15.07,18.89,-4.09,76.5,0.2287,0.1976,1.229
+2A_FirstFrameChain_480p_4x15s,832x480,4x 15.08s FL2VA --first-frame pixel chain,4,60.33,1143.55,1088.49,23304,18.04,18.95,0.1358,0.0244,0.0475,11.72,13.64,-6.35,69.0,0.8176,0.7923,0.295
+2B_FirstFrameChain_768p_6x5s,1344x768,6x 5.17s FL2VA --first-frame pixel chain,6,31.0,1484.42,1410.92,22624,45.51,47.88,0.3431,0.0618,0.1201,12.44,15.8,22.89,46.6,0.8963,0.8457,0.272
+3A_SlidingWindow_480p_60s_Pin,832x480,1x 60.42s (1450f) native MultiDiffusion pin,1,60.42,1079.84,1066.32,22775,17.65,17.87,0.128,0.023,0.0448,7.27,10.47,-18.01,522.1,0.731,0.6521,0.309
+3B_SlidingWindow_480p_60s_Average,832x480,1x 60.42s (1450f) native MultiDiffusion average,1,60.42,1034.77,1028.54,22758,17.02,17.13,0.1227,0.0221,0.0429,7.87,14.28,18.96,296.8,0.656,0.6208,0.766
+3C_SlidingWindow_768p_20s_Pin,1344x768,1x 20.04s (481f) native MultiDiffusion pin,1,20.04,1015.78,1010.39,22521,50.42,50.69,0.3632,0.0654,0.1271,12.54,13.06,-31.23,116.8,0.6427,0.5004,0.295
+4A_MotionInterp_480p_2x_30s,832x480,1x 15.08s render + ffmpeg MCI/AOBMC 2x stretch (30s),1,30.04,262.66,220.31,23304,7.33,8.74,0.0578,0.0104,0.0202,4.22,4.51,3.88,80.9,,,0.334
+4B_MotionInterp_480p_4x_60s,832x480,1x 15.08s render + ffmpeg MCI/AOBMC 4x stretch (60s),1,60.04,304.11,220.31,23304,3.67,5.07,0.0305,0.0055,0.0107,4.25,4.56,4.88,82.1,,,0.168
