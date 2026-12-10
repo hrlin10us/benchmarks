@@ -72,4 +72,4 @@ Objective single-GPU benchmark comparing **5 local video upscaling pipelines** a
 - `SHA256SUMS.txt` — Cryptographic SHA-256 checksums for all 18 rendered video clips.
 - `raw_logs/` — Sanitized worker logs, ComfyUI logs, JSON outputs, 4× 1Hz `nvidia-smi` telemetry CSVs (`n = 11,584` rows), and `flashvsr_plus_pytorch211_3090.patch`.
 
-*Video link will be added here immediately upon YouTube publication (`The Load Test · @theloadtest`).*
+**Video:** [Watch EP03 in 4K on YouTube (Premieres 2026-12-16 12:00 PM EST)](https://youtu.be/lvCGeD2Ggn8) (`The Load Test · @theloadtest`)
