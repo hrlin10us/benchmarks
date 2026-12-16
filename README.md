@@ -10,7 +10,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP02** | 15s → 60s Video Stitching on a Single RTX 3090 (4 Methods, 9 Configs) | Single RTX 3090 (24GB, `sm_86`) | [`ep02-60s-stitching-rtx3090/`](./ep02-60s-stitching-rtx3090/) | [Watch EP02 (4K · Premieres 2026-12-13)](https://youtu.be/OfT08heoLU0) |
 | **EP03** | 480p 60s + Local AI Upscaler vs Native 768p (SeedVR2 vs FlashVSR+ vs Real-ESRGAN) | Single RTX 3090 (24GB, `sm_86`) | [`ep03-local-upscalers-rtx3090/`](./ep03-local-upscalers-rtx3090/) | [Watch EP03 (4K)](https://youtu.be/lvCGeD2Ggn8) |
 | **EP04** | MiniMax H3 + pi-H3 1.5 on RTX 3090: 72 Clips, DWD vs VAE & 54.9s INT8 Sol-Attn | Single RTX 3090 (24GB, `sm_86`) | [`ep04-pi-h3-rtx3090/`](./ep04-pi-h3-rtx3090/) | [Watch EP04 (4K · Premieres 2026-12-19)](https://youtu.be/KTyrbi0HRQM) |
-| **EP05** | Qwen4-35B-A3B on RTX 3090: 211 tok/s, 256K Context & Why SGLang Broke (69 Real Tests) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep05-qwen4-35b-a3b-rtx3090/`](./ep05-qwen4-35b-a3b-rtx3090/) | *(Premieres 2026-12-21 · URL pending upload)* |
+| **EP05** | Qwen4-35B-A3B on RTX 3090: 211 tok/s, 256K Context & Why SGLang Broke (69 Real Tests) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep05-qwen4-35b-a3b-rtx3090/`](./ep05-qwen4-35b-a3b-rtx3090/) | [Watch EP05 (4K · Premieres 2026-12-21)](https://youtu.be/EF4X2RIiwqA) |
 
 ## Verification Policy
 - **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).

@@ -1,7 +1,7 @@
 # EP05: Qwen4-35B-A3B on 1x vs 2x RTX 3090 (NVLink + NCCL) — 69 Isolated Tests & SGLang SM86 Audit
 
 > **Companion benchmark repository for The Load Test (EP05)**
-> Video: *(YouTube URL will be backfilled immediately upon upload)*
+> Video: [Watch EP05 in 4K (Premieres 2026-12-21)](https://youtu.be/EF4X2RIiwqA)
 > Channel: [@theloadtest](https://www.youtube.com/@theloadtest)
 
 ## Test Hardware & Software Stack (`stark-3090`)
