@@ -1,0 +1,514 @@
+{
+  "model_id": "twolven-Qwen3.8-27B-abliterated-AWQ-MTP",
+  "extract_elapsed_s": 1.44,
+  "vlm_elapsed_s": 13.45,
+  "workers": 4,
+  "clips": {
+    "m5_pi_2step_dwd_b01_portrait_dialogue_s101": {
+      "ok": true,
+      "elapsed_s": 2.89,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 804,
+        "completion_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The generated video demonstrates excellent temporal consistency and anatomical accuracy, with the subject's face and hand holding the brass object remaining stable and undistorted across all three frames."
+      }
+    },
+    "m5_pi_2step_dwd_b02_hands_espresso_s101": {
+      "ok": true,
+      "elapsed_s": 2.77,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 796,
+        "completion_tokens": 53,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The 3 frames show a clean, temporally consistent espresso extraction with no hand distortion, garbled text, or physics breaks."
+      }
+    },
+    "m5_pi_2step_dwd_b03_neon_sign_text_s101": {
+      "ok": true,
+      "elapsed_s": 2.66,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 799,
+        "completion_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The neon sign text 'OPEN 24H' is perfectly legible and stable across all frames, with consistent lighting and no temporal artifacts."
+      }
+    },
+    "m5_pi_2step_dwd_b04_animal_fox_snow_s101": {
+      "ok": true,
+      "elapsed_s": 2.63,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 794,
+        "completion_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The fox's anatomy and gait are consistent across all three frames, with no visible artifacts or physics breaks."
+      }
+    },
+    "m5_pi_2step_dwd_b05_liquid_whisky_ice_s101": {
+      "ok": true,
+      "elapsed_s": 2.66,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 793,
+        "completion_tokens": 48,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The video demonstrates excellent temporal consistency and high-quality rendering of the liquid and ice textures without any visible artifacts."
+      }
+    },
+    "m5_pi_2step_dwd_b06_mechanical_gpu_fan_s101": {
+      "ok": true,
+      "elapsed_s": 2.78,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 819,
+        "completion_tokens": 74,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "slight waxy over-smoothing on fan blades",
+          "minor temporal flicker in background PCB details"
+        ],
+        "summary": "The GPU fan rotation is temporally consistent, but the plastic-like texture and slight background flicker prevent it from being a clean pass."
+      }
+    },
+    "m5_pi_2step_dwd_b07_fast_pan_bicycle_s101": {
+      "ok": true,
+      "elapsed_s": 2.4,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 790,
+        "completion_tokens": 47,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 8,
+        "temporal_ok": true,
+        "defects": [
+          "slight motion blur on background"
+        ],
+        "summary": "The cyclist maintains consistent anatomy and pose across frames with smooth temporal progression."
+      }
+    },
+    "m5_pi_2step_dwd_b08_backlit_fire_forge_s101": {
+      "ok": true,
+      "elapsed_s": 2.66,
+      "usage": {
+        "prompt_tokens": 744,
+        "total_tokens": 814,
+        "completion_tokens": 70,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "hands appear soft and slightly waxy",
+          "hammer position is ambiguous in the start frame"
+        ],
+        "summary": "The forge scene is coherent with good temporal flow, but the hands show a soft, plastic-like quality that prevents a clean pass."
+      }
+    },
+    "m5_pi_2step_dwd_b09_architecture_drone_s101": {
+      "ok": true,
+      "elapsed_s": 2.67,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 795,
+        "completion_tokens": 52,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The 3 frames show a clean, consistent drone shot of a lighthouse with no anatomy, text, or temporal artifacts."
+      }
+    },
+    "m5_pi_2step_dwd_b10_kitchen_wok_flame_s101": {
+      "ok": true,
+      "elapsed_s": 3.1,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 825,
+        "completion_tokens": 80,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "vegetable ingredients melt and disappear by end frame",
+          "hand holding cloth is blurry and slightly deformed"
+        ],
+        "summary": "The clip shows a wok stir-fry with consistent flame and hand motion, but the vegetables visibly melt and vanish across frames and the hand is soft and slightly distorted."
+      }
+    },
+    "m5_pi_4step_dwd_b01_portrait_dialogue_s101": {
+      "ok": true,
+      "elapsed_s": 2.63,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 794,
+        "completion_tokens": 51,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The generated video clip shows a woman holding a small object, with consistent anatomy and no visible artifacts across the three frames."
+      }
+    },
+    "m5_pi_4step_dwd_b02_hands_espresso_s101": {
+      "ok": true,
+      "elapsed_s": 2.56,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 811,
+        "completion_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "hand anatomy distortion in mid frame",
+          "waxy over-smoothing on skin"
+        ],
+        "summary": "The espresso pour is temporally consistent, but the hand gripping the portafilter shows noticeable anatomical distortion and waxy texture."
+      }
+    },
+    "m5_pi_4step_dwd_b03_neon_sign_text_s101": {
+      "ok": true,
+      "elapsed_s": 2.57,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 799,
+        "completion_tokens": 56,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The neon sign text 'OPEN 24H' remains perfectly legible and stable across all frames, with consistent lighting and no temporal artifacts."
+      }
+    },
+    "m5_pi_4step_dwd_b04_animal_fox_snow_s101": {
+      "ok": true,
+      "elapsed_s": 2.37,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 794,
+        "completion_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The fox's anatomy and gait are consistent across all three frames, with no visible artifacts or physics breaks."
+      }
+    },
+    "m5_pi_4step_dwd_b05_liquid_whisky_ice_s101": {
+      "ok": true,
+      "elapsed_s": 2.6,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 821,
+        "completion_tokens": 76,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "garbled text on bottle label",
+          "ice sphere texture looks like a dandelion puff rather than solid ice"
+        ],
+        "summary": "The pouring action and liquid physics are consistent, but the bottle label is unreadable gibberish and the ice texture is slightly surreal."
+      }
+    },
+    "m5_pi_4step_dwd_b06_mechanical_gpu_fan_s101": {
+      "ok": true,
+      "elapsed_s": 2.33,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 816,
+        "completion_tokens": 71,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "garbled text on GPU shroud",
+          "waxy over-smoothing on metal surfaces"
+        ],
+        "summary": "The clip maintains temporal consistency and structural integrity, but the text on the graphics card is illegible and the surfaces appear slightly waxy."
+      }
+    },
+    "m5_pi_4step_dwd_b07_fast_pan_bicycle_s101": {
+      "ok": true,
+      "elapsed_s": 2.53,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 790,
+        "completion_tokens": 47,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 8,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The cyclist maintains consistent anatomy and posture across the fast pan, with no visible artifacts or physics breaks."
+      }
+    },
+    "m5_pi_4step_dwd_b08_backlit_fire_forge_s101": {
+      "ok": true,
+      "elapsed_s": 2.98,
+      "usage": {
+        "prompt_tokens": 744,
+        "total_tokens": 827,
+        "completion_tokens": 83,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "hands appear waxy and over-smoothed",
+          "slight flickering of the glowing metal between frames"
+        ],
+        "summary": "The clip shows a consistent blacksmithing action with good temporal flow, but the hands exhibit a plastic-like texture that prevents it from being a clean pass for a hero shot."
+      }
+    },
+    "m5_pi_4step_dwd_b09_architecture_drone_s101": {
+      "ok": true,
+      "elapsed_s": 2.24,
+      "usage": {
+        "prompt_tokens": 743,
+        "total_tokens": 785,
+        "completion_tokens": 42,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "pass",
+        "score_10": 9,
+        "temporal_ok": true,
+        "defects": [],
+        "summary": "The architecture drone shot is visually pristine with consistent temporal flow and no artifacts."
+      }
+    },
+    "m5_pi_4step_dwd_b10_kitchen_wok_flame_s101": {
+      "ok": true,
+      "elapsed_s": 2.53,
+      "usage": {
+        "prompt_tokens": 745,
+        "total_tokens": 806,
+        "completion_tokens": 61,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 450
+        },
+        "reasoning_tokens": 0,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "audit": {
+        "verdict": "borderline",
+        "score_10": 6,
+        "temporal_ok": true,
+        "defects": [
+          "hand anatomy distortion in start frame",
+          "vegetable geometry inconsistency between frames"
+        ],
+        "summary": "The clip shows a coherent wok-frying action but suffers from hand deformation and minor object consistency issues."
+      }
+    }
+  }
+}
