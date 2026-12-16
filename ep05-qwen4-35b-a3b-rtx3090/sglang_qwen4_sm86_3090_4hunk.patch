@@ -1,0 +1,115 @@
+--- /home/starryskyknight/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py	2026-12-16 17:46:40.374587787 +0800
++++ /home/starryskyknight/the-load-test/ep05/sglang_patch_py/sglang/srt/layers/moe/fused_moe_triton/layer.py	2026-12-17 04:22:53.535457569 +0800
+@@ -1486,7 +1486,7 @@
+                     "CompressedTensorsWNA16DeepGemmMoE",
+                 ]
+             )
+-            and "zero" not in weight_name
++            # EP05 fix 1: compressed-tensors asymmetric WNA16 MoE stores weight_zero_point as [N/8, K/g]
+             else loaded_weight
+         )
+ 
+--- /home/starryskyknight/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py	2026-12-10 17:19:34.961917569 +0800
++++ /home/starryskyknight/the-load-test/ep05/sglang_patch_py/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_wNa16_moe.py	2026-12-17 04:22:53.535596431 +0800
+@@ -23,9 +23,9 @@
+ from sglang.srt.layers.quantization.marlin_utils import (
+     marlin_make_workspace,
+     marlin_moe_permute_scales,
+-    moe_awq_to_marlin_zero_points,
++    marlin_zero_points,
+ )
+-from sglang.srt.layers.quantization.utils import replace_parameter
++from sglang.srt.layers.quantization.utils import replace_parameter, unpack_cols
+ from sglang.srt.layers.utils.common import set_weight_attrs
+ from sglang.srt.utils.aiter import use_aiter
+ 
+@@ -387,10 +387,11 @@
+             self.num_bits,
+         )
+         replace_tensor("w2_weight_packed", marlin_w2_qweight)
+-        # Repack scales
++        # Repack scales (EP05 fix 2a: use true w13 size_k, not post-repack w13_weight_packed.shape[2])
+         marlin_w13_scales = marlin_moe_permute_scales(
+             layer.w13_weight_scale,
+-            layer.w13_weight_packed.shape[2],
++            layer.w13_weight_scale.shape[1]
++            * (self.group_size if self.group_size != -1 else self.packed_factor),
+             layer.w13_weight_scale.shape[2],
+             self.group_size,
+         )
+@@ -405,9 +406,20 @@
+         )
+         replace_tensor("w2_weight_scale", marlin_w2_scales)
+ 
+-        # Repack zero
++        # Repack zero (EP05 fix 2b: compressed-tensors packs zero_point sequentially, NOT AWQ-interleaved!)
+         if not self.sym:
+-            marlin_w13_zp = moe_awq_to_marlin_zero_points(
++            def _moe_ct_to_marlin_zp(q_zp_packed, size_k, size_n, num_bits):
++                out = torch.empty_like(q_zp_packed)
++                for e in range(q_zp_packed.shape[0]):
++                    out[e] = marlin_zero_points(
++                        unpack_cols(q_zp_packed[e], num_bits, size_k, size_n),
++                        size_k=size_k,
++                        size_n=size_n,
++                        num_bits=num_bits,
++                    )
++                return out
++
++            marlin_w13_zp = _moe_ct_to_marlin_zp(
+                 layer.w13_weight_zero_point,
+                 size_k=layer.w13_weight_zero_point.shape[1],
+                 size_n=layer.w13_weight_zero_point.shape[2] * self.packed_factor,
+@@ -415,7 +427,7 @@
+             )
+             replace_tensor("w13_weight_zero_point", marlin_w13_zp)
+ 
+-            marlin_w2_zp = moe_awq_to_marlin_zero_points(
++            marlin_w2_zp = _moe_ct_to_marlin_zp(
+                 layer.w2_weight_zero_point,
+                 size_k=layer.w2_weight_zero_point.shape[1],
+                 size_n=layer.w2_weight_zero_point.shape[2] * self.packed_factor,
+--- /home/starryskyknight/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/models/qwen4_exp.py	2026-12-16 17:46:40.397588094 +0800
++++ /home/starryskyknight/the-load-test/ep05/sglang_patch_py/sglang/srt/models/qwen4_exp.py	2026-12-17 04:22:53.535788300 +0800
+@@ -982,14 +982,24 @@
+     offsets = tl.arange(0, BLOCK_D)
+     mask = offsets < embedding_dim
+     if is_fp8:
+-        weight_ptr = weight_ptr.to(tl.int64).to(tl.pointer_type(tl.float8e4nv))
++        # EP05 fix 3 (SM86 Ampere): bit-exact FP8 E4M3FN uint8 -> FP32 -> BF16 without Hopper tl.float8e4nv
++        u_ptr = weight_ptr.to(tl.int64).to(tl.pointer_type(tl.uint8))
++        u = tl.load(u_ptr + local_idx * embedding_dim + offsets, mask=mask, other=0).to(tl.uint32)
++        sign = (u >> 7) & 1
++        exp = (u >> 3) & 15
++        mant = u & 7
++        fp32_bits = (sign << 31) | ((exp + 120) << 23) | (mant << 20)
++        norm_val = fp32_bits.to(tl.float32, bitcast=True)
++        sub_abs = mant.to(tl.float32) * (1.0 / 512.0)
++        sub_val = tl.where(sign != 0, -sub_abs, sub_abs)
++        values = tl.where(exp == 0, sub_val, norm_val).to(tl.bfloat16)
+     else:
+         weight_ptr = weight_ptr.to(tl.int64).to(tl.pointer_type(tl.bfloat16))
+-    values = tl.load(
+-        weight_ptr + local_idx * embedding_dim + offsets,
+-        mask=mask,
+-        other=0.0,
+-    ).to(tl.bfloat16)
++        values = tl.load(
++            weight_ptr + local_idx * embedding_dim + offsets,
++            mask=mask,
++            other=0.0,
++        ).to(tl.bfloat16)
+     tl.store(
+         output_ptr + row_id * embedding_dim + offsets,
+         tl.where(in_range, values, 0.0),
+--- /home/starryskyknight/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/attention/qwen_sparse_attn_backend.py	2026-12-16 17:46:40.372587761 +0800
++++ /home/starryskyknight/the-load-test/ep05/sglang_patch_py/sglang/srt/layers/attention/qwen_sparse_attn_backend.py	2026-12-17 04:22:53.535946950 +0800
+@@ -2653,7 +2653,7 @@
+             k_scales=None if kv_scales is None else kv_scales[0],
+             v_scales=None if kv_scales is None else kv_scales[1],
+         )
+-        if is_hip():
++        if True:  # EP05 fix 4 (SM86 Ampere): use built-in Triton packed QSA decode instead of CuTe FA4 MLIR
+             relative_indices = torch.arange(
+                 topk, dtype=torch.int32, device=q.device
+             ).expand(batch, -1)

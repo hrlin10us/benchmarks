@@ -1,0 +1,74 @@
+[2026-12-17T03:57:44+08:00] === Phase C v3: 3-Hunk SM86 Ampere SGLang Patch (WNA16 ZP + FP8-PLE Bit-Exact + QSA Triton Decode) ===
+FP8_E4M3FN_BIT_EXACT_VERIFIED: 254/254 max_err=0.0
+ALL_3_HUNKS_PATCHED_OK
+[2026-12-17T03:57:45+08:00] Pausing king-router + King A/B...
+[2026-12-17T03:57:55+08:00] Launching SGLang (qwen4_35b_sglang_dflash2_hicache_hrrn) on :8199...
+[2026-12-17T04:01:29+08:00] [SUCCESS] SGLang (qwen4_35b_sglang_dflash2_hicache_hrrn) HEALTHY in 210s!
+0, 23213 MiB, 125.05 W
+1, 22562 MiB, 122.92 W
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p1_python_lru: 400 tok in 5.025s (79.6 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p2_sql_window: 400 tok in 4.816s (83.06 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p3_cuda_explain: 400 tok in 4.89s (81.8 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p4_bash_systemd: 400 tok in 4.823s (82.94 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p5_math_proof: 400 tok in 4.838s (82.68 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn single] p6_json_refactor: 400 tok in 4.819s (83.0 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_hicache_hrrn_single6 median=82.94 tok/s
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_hicache_hrrn_conc4 total=1600 tok in 10.691s -> AGG=149.66 tok/s!
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c01_merge_intervals: FAIL (82.45 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c02_lru_cache: FAIL (82.2 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c03_rpn_eval: FAIL (82.32 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c04_top_k_freq: FAIL (82.28 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c05_valid_parens: FAIL (82.14 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c06_dijkstra: FAIL (81.88 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c07_longest_sub: FAIL (82.02 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c08_coin_change: FAIL (81.92 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c09_word_break: FAIL (82.01 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c10_spiral_matrix: FAIL (82.14 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c11_topo_sort: FAIL (81.94 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c12_median_sorted: FAIL (81.91 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c13_edit_dist: FAIL (81.8 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c14_trie: FAIL (81.79 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c15_max_subarray: FAIL (81.75 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c16_min_window: FAIL (81.61 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c17_serialize_bst: FAIL (76.2 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c18_cron_parse: FAIL (81.73 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c19_rate_limiter: FAIL (81.66 tok/s)
+  [qwen4_35b_sglang_dflash2_hicache_hrrn code] c20_regex_match: FAIL (81.59 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_hicache_hrrn_coding20: 0/20 (0.0%) | med=81.92 tok/s
+[2026-12-17T04:05:11+08:00] Launching SGLang (qwen4_35b_sglang_nodraft_hicache_hrrn) on :8199...
+[2026-12-17T04:06:00+08:00] [SUCCESS] SGLang (qwen4_35b_sglang_nodraft_hicache_hrrn) HEALTHY in 50s!
+0, 21643 MiB, 132.28 W
+1, 20992 MiB, 135.98 W
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p1_python_lru: 400 tok in 2.83s (141.34 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p2_sql_window: 400 tok in 2.823s (141.69 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p3_cuda_explain: 400 tok in 2.851s (140.3 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p4_bash_systemd: 400 tok in 2.82s (141.84 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p5_math_proof: 400 tok in 2.831s (141.29 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn single] p6_json_refactor: 400 tok in 2.821s (141.79 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_hicache_hrrn_single6 median=141.69 tok/s
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_hicache_hrrn_conc4 total=1600 tok in 3.125s -> AGG=512.0 tok/s!
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c01_merge_intervals: FAIL (144.27 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c02_lru_cache: FAIL (144.12 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c03_rpn_eval: FAIL (143.97 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c04_top_k_freq: FAIL (144.15 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c05_valid_parens: FAIL (144.09 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c06_dijkstra: FAIL (143.88 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c07_longest_sub: FAIL (143.88 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c08_coin_change: FAIL (144.12 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c09_word_break: FAIL (144.21 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c10_spiral_matrix: FAIL (144.21 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c11_topo_sort: FAIL (144.0 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c12_median_sorted: FAIL (143.88 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c13_edit_dist: FAIL (143.74 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c14_trie: FAIL (143.59 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c15_max_subarray: FAIL (143.68 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c16_min_window: FAIL (143.53 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c17_serialize_bst: FAIL (143.0 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c18_cron_parse: FAIL (143.53 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c19_rate_limiter: FAIL (143.47 tok/s)
+  [qwen4_35b_sglang_nodraft_hicache_hrrn code] c20_regex_match: FAIL (143.53 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_hicache_hrrn_coding20: 0/20 (0.0%) | med=143.88 tok/s
+[2026-12-17T04:08:11+08:00] === PHASE C V3 COMPLETE ===
+[2026-12-17T04:08:11+08:00] [Cleanup] Restoring king-router.service and King A (sglang.service)...
+{"ok": true, "detail": "switched", "king": "a"}
+[2026-12-17T04:10:38+08:00] [Cleanup] King A restored.

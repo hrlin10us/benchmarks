@@ -1,0 +1,438 @@
+[2026-12-17T02:46:08+08:00] [stark-3090] Waiting for llama-server (NCCL build) + MODELS_DONE.flag...
+[2026-12-17T03:03:38+08:00] [stark-3090] Both binary & models READY! Verifying symlinks...
+[2026-12-17T03:03:38+08:00] [stark-3090] Pausing king-router + King A/B for clean 100% exclusive 2x RTX 3090 (450W+450W NV4) benchmark...
+index, memory.used [MiB], power.max_limit [W]
+0, 359 MiB, 450.00 W
+1, 14 MiB, 450.00 W
+[2026-12-17T03:03:48+08:00] [stark-3090] Launching ep05_bench.py --suite all (with NCCL + NV4 NVLink)...
+Traceback (most recent call last):
+  File "/home/bench/the-load-test/ep05/ep05_bench.py", line 22, in <module>
+    import urllib.erro
+ModuleNotFoundError: No module named 'urllib.erro'
+[2026-12-17T03:03:48+08:00] [stark-3090] Restoring king-router.service and King A (sglang.service)...
+{"ok": true, "detail": "switched", "king": "a"}
+[2026-12-17T03:04:21+08:00] [stark-3090] King A restored.
+[2026-12-17T03:06:45+08:00] === EP05 MASTER RUNNER (M1-M6 + GATE 15) ON STARK-3090 ===
+[2026-12-17T03:06:46+08:00] [Phase A] Capturing live King A (Qwen3.8-27B AWQ + DFlash2) same-suite baseline...
+  [king_a_qwen38_27b single] p1_python_lru: 400 tok in 1.538s (260.08 tok/s)
+  [king_a_qwen38_27b single] p2_sql_window: 400 tok in 1.925s (207.79 tok/s)
+  [king_a_qwen38_27b single] p3_cuda_explain: 400 tok in 2.797s (143.01 tok/s)
+  [king_a_qwen38_27b single] p4_bash_systemd: 400 tok in 2.347s (170.43 tok/s)
+  [king_a_qwen38_27b single] p5_math_proof: 400 tok in 1.439s (277.97 tok/s)
+  [king_a_qwen38_27b single] p6_json_refactor: 400 tok in 1.734s (230.68 tok/s)
+[DONE] m6_sglang_king_a_qwen38_27b_single6 median=230.68 tok/s
+[DONE] m6_sglang_king_a_qwen38_27b_conc4 total=1600 tok in 3.845s -> AGG=416.12 tok/s!
+  [king_a_qwen38_27b code] c01_merge_intervals: PASS (352.81 tok/s)
+  [king_a_qwen38_27b code] c02_lru_cache: FAIL (289.02 tok/s)
+  [king_a_qwen38_27b code] c03_rpn_eval: PASS (463.41 tok/s)
+  [king_a_qwen38_27b code] c04_top_k_freq: PASS (322.81 tok/s)
+  [king_a_qwen38_27b code] c05_valid_parens: PASS (409.84 tok/s)
+  [king_a_qwen38_27b code] c06_dijkstra: PASS (432.53 tok/s)
+  [king_a_qwen38_27b code] c07_longest_sub: PASS (371.02 tok/s)
+  [king_a_qwen38_27b code] c08_coin_change: PASS (447.71 tok/s)
+  [king_a_qwen38_27b code] c09_word_break: PASS (434.62 tok/s)
+  [king_a_qwen38_27b code] c10_spiral_matrix: PASS (443.85 tok/s)
+  [king_a_qwen38_27b code] c11_topo_sort: PASS (423.24 tok/s)
+  [king_a_qwen38_27b code] c12_median_sorted: PASS (302.78 tok/s)
+  [king_a_qwen38_27b code] c13_edit_dist: PASS (500.0 tok/s)
+  [king_a_qwen38_27b code] c14_trie: PASS (368.32 tok/s)
+  [king_a_qwen38_27b code] c15_max_subarray: PASS (301.89 tok/s)
+  [king_a_qwen38_27b code] c16_min_window: PASS (346.97 tok/s)
+  [king_a_qwen38_27b code] c17_serialize_bst: PASS (381.63 tok/s)
+  [king_a_qwen38_27b code] c18_cron_parse: PASS (288.32 tok/s)
+  [king_a_qwen38_27b code] c19_rate_limiter: PASS (321.79 tok/s)
+  [king_a_qwen38_27b code] c20_regex_match: PASS (369.37 tok/s)
+[DONE] m6_sglang_king_a_qwen38_27b_coding20: 19/20 (95.0%) | med=371.02 tok/s
+[2026-12-17T03:07:14+08:00] [Phase B] Pausing king-router + King A/B for clean 2x RTX 3090 benchmark...
+index, memory.used [MiB], power.max_limit [W]
+0, 359 MiB, 450.00 W
+1, 14 MiB, 450.00 W
+[2026-12-17T03:07:24+08:00] [Phase B] Running ep05_bench.py --suite all (llama.cpp v1.2.0 + NCCL + NV4)...
+[BENCH] m1_1x3090_ista_q3_k | GPUs=0 | -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=3547.98 +/- 29.17 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4160.36 +/- 3.04 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=122.68 +/- 0.17 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=121.80 +/- 0.18 tok/s
+[BENCH] m1_1x3090_unsloth_iq4xs | GPUs=0 | -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=3604.16 +/- 25.77 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4270.89 +/- 7.76 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=129.27 +/- 0.22 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=128.42 +/- 0.24 tok/s
+[BENCH] m1_1x3090_ista_q4_k_s | GPUs=0 | -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=3617.79 +/- 20.41 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4311.64 +/- 6.73 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=125.04 +/- 0.28 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=124.32 +/- 0.14 tok/s
+[BENCH] m1_1x3090_unsloth_q4km | GPUs=0 | -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=3593.46 +/- 18.93 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4243.40 +/- 12.09 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=125.00 +/- 0.31 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=124.16 +/- 0.19 tok/s
+[BENCH] m1_1x3090_iq4xs_lazy_off | GPUs=0 | -lzm off -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=1749.14 +/- 19.17 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=2031.34 +/- 65.93 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=114.80 +/- 0.20 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=114.00 +/- 0.33 tok/s
+[BENCH] m1_1x3090_iq4xs_lazy_on | GPUs=0 | -lzm on -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4170.97 +/- 72.10 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4339.53 +/- 2.01 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=132.30 +/- 0.28 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=131.40 +/- 0.24 tok/s
+[BENCH] m1_1x3090_iq4xs_depth | GPUs=0 | -p 512 -n 128 -d 0,4096,16384,32768 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4083.52 +/- 22.94 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=130.41 +/- 0.26 tok/s
+  -> pp=512 tg=0 d=4096 | avg_ts=3920.81 +/- 146.88 tok/s
+  -> pp=0 tg=128 d=4096 | avg_ts=123.61 +/- 0.94 tok/s
+  -> pp=512 tg=0 d=16384 | avg_ts=3677.94 +/- 74.15 tok/s
+  -> pp=0 tg=128 d=16384 | avg_ts=120.19 +/- 0.25 tok/s
+  -> pp=512 tg=0 d=32768 | avg_ts=3488.54 +/- 165.67 tok/s
+  -> pp=0 tg=128 d=32768 | avg_ts=118.70 +/- 0.04 tok/s
+[BENCH] m3_2x3090_layer_unsloth_iq4xs | GPUs=0,1 | -sm layer -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4179.41 +/- 25.40 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=5498.42 +/- 44.91 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=134.50 +/- 0.22 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=133.72 +/- 0.18 tok/s
+[BENCH] m3_2x3090_row_unsloth_iq4xs | GPUs=0,1 | -sm row -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> FAIL rc=1: odel_load_from_file_impl: failed to load model
+llama_bench: error: failed to load model '/home/bench/the-load-test/ep05/models/unsloth/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf'
+
+[BENCH] m3_2x3090_tensor_unsloth_iq4xs | GPUs=0,1 | -sm tensor -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4822.20 +/- 102.93 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4906.59 +/- 6.70 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=131.25 +/- 0.41 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=131.71 +/- 0.24 tok/s
+[BENCH] m3_2x3090_layer_unsloth_q4km | GPUs=0,1 | -sm layer -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4251.84 +/- 158.21 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=5484.39 +/- 88.98 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=129.89 +/- 0.19 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=129.11 +/- 0.21 tok/s
+[BENCH] m3_2x3090_row_unsloth_q4km | GPUs=0,1 | -sm row -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> FAIL rc=1: odel_load_from_file_impl: failed to load model
+llama_bench: error: failed to load model '/home/bench/the-load-test/ep05/models/unsloth/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+
+[BENCH] m3_2x3090_tensor_unsloth_q4km | GPUs=0,1 | -sm tensor -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4864.15 +/- 106.41 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4886.43 +/- 13.21 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=129.88 +/- 0.43 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=130.06 +/- 0.24 tok/s
+[BENCH] m3_2x3090_layer_unsloth_q8_0 | GPUs=0,1 | -sm layer -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=3366.24 +/- 185.02 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4394.75 +/- 24.16 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=124.33 +/- 0.13 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=123.49 +/- 0.13 tok/s
+[BENCH] m3_2x3090_row_unsloth_q8_0 | GPUs=0,1 | -sm row -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> FAIL rc=1: rs
+llama_model_load_from_file_impl: failed to load model
+llama_bench: error: failed to load model '/home/bench/the-load-test/ep05/models/unsloth/Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf'
+
+[BENCH] m3_2x3090_tensor_unsloth_q8_0 | GPUs=0,1 | -sm tensor -p 512,4096 -n 128,512 -ctk q8_0 -ctv q8_0
+  -> pp=512 tg=0 d=0 | avg_ts=4765.07 +/- 62.76 tok/s
+  -> pp=4096 tg=0 d=0 | avg_ts=4769.85 +/- 9.52 tok/s
+  -> pp=0 tg=128 d=0 | avg_ts=130.28 +/- 0.42 tok/s
+  -> pp=0 tg=512 d=0 | avg_ts=130.57 +/- 0.26 tok/s
+[M2 MTP] Running m2_iq4xs_nomtp on GPU=0...
+  [m2_iq4xs_nomtp] p1_python_lru: pp=223.64 | tg=123.26 tok/s | draft=None/None
+  [m2_iq4xs_nomtp] p2_sql_window: pp=591.17 | tg=124.03 tok/s | draft=None/None
+  [m2_iq4xs_nomtp] p3_cuda_explain: pp=622.23 | tg=123.55 tok/s | draft=None/None
+  [m2_iq4xs_nomtp] p4_bash_systemd: pp=554.55 | tg=123.85 tok/s | draft=None/None
+  [m2_iq4xs_nomtp] p5_math_proof: pp=812.25 | tg=124.01 tok/s | draft=None/None
+  [m2_iq4xs_nomtp] p6_json_refactor: pp=509.86 | tg=124.07 tok/s | draft=None/None
+[M2 MTP] Running m2_iq4xs_builtin_m2 on GPU=0...
+  [m2_iq4xs_builtin_m2] p1_python_lru: pp=204.5 | tg=195.5 tok/s | draft=247/303
+  [m2_iq4xs_builtin_m2] p2_sql_window: pp=511.08 | tg=198.44 tok/s | draft=247/302
+  [m2_iq4xs_builtin_m2] p3_cuda_explain: pp=582.1 | tg=170.91 tok/s | draft=221/356
+  [m2_iq4xs_builtin_m2] p4_bash_systemd: pp=557.08 | tg=193.26 tok/s | draft=243/311
+  [m2_iq4xs_builtin_m2] p5_math_proof: pp=889.99 | tg=207.71 tok/s | draft=254/288
+  [m2_iq4xs_builtin_m2] p6_json_refactor: pp=476.66 | tg=202.28 tok/s | draft=251/294
+[M2 MTP] Running m2_iq4xs_builtin_m3 on GPU=0...
+  [m2_iq4xs_builtin_m3] p1_python_lru: pp=206.73 | tg=207.54 tok/s | draft=275/369
+  [m2_iq4xs_builtin_m3] p2_sql_window: pp=518.96 | tg=214.97 tok/s | draft=279/358
+  [m2_iq4xs_builtin_m3] p3_cuda_explain: pp=575.88 | tg=160.24 tok/s | draft=237/484
+  [m2_iq4xs_builtin_m3] p4_bash_systemd: pp=554.12 | tg=192.35 tok/s | draft=264/405
+  [m2_iq4xs_builtin_m3] p5_math_proof: pp=891.56 | tg=223.83 tok/s | draft=284/341
+  [m2_iq4xs_builtin_m3] p6_json_refactor: pp=474.55 | tg=185.59 tok/s | draft=259/415
+[M2 MTP] Running m2_iq4xs_sep_q8_m3 on GPU=0...
+  [m2_iq4xs_sep_q8_m3] p1_python_lru: pp=207.74 | tg=202.12 tok/s | draft=277/363
+  [m2_iq4xs_sep_q8_m3] p2_sql_window: pp=534.73 | tg=203.62 tok/s | draft=278/361
+  [m2_iq4xs_sep_q8_m3] p3_cuda_explain: pp=565.64 | tg=154.59 tok/s | draft=237/484
+  [m2_iq4xs_sep_q8_m3] p4_bash_systemd: pp=551.64 | tg=185.32 tok/s | draft=263/405
+  [m2_iq4xs_sep_q8_m3] p5_math_proof: pp=882.78 | tg=218.98 tok/s | draft=286/337
+  [m2_iq4xs_sep_q8_m3] p6_json_refactor: pp=474.83 | tg=179.94 tok/s | draft=259/415
+[M2 MTP] Running m2_iq4xs_dflash_q8 on GPU=0...
+  [m2_iq4xs_dflash_q8] p1_python_lru: pp=215.2 | tg=179.65 tok/s | draft=246/458
+  [m2_iq4xs_dflash_q8] p2_sql_window: pp=544.75 | tg=170.92 tok/s | draft=235/489
+  [m2_iq4xs_dflash_q8] p3_cuda_explain: pp=578.41 | tg=129.14 tok/s | draft=181/649
+  [m2_iq4xs_dflash_q8] p4_bash_systemd: pp=556.86 | tg=163.5 tok/s | draft=228/512
+  [m2_iq4xs_dflash_q8] p5_math_proof: pp=891.96 | tg=184.61 tok/s | draft=248/447
+  [m2_iq4xs_dflash_q8] p6_json_refactor: pp=479.43 | tg=154.39 tok/s | draft=217/543
+[M2 MTP] Running m2_iq4xs_dflash2_q8 on GPU=0...
+  [m2_iq4xs_dflash2_q8] p1_python_lru: pp=215.74 | tg=183.26 tok/s | draft=246/458
+  [m2_iq4xs_dflash2_q8] p2_sql_window: pp=551.51 | tg=171.54 tok/s | draft=235/489
+  [m2_iq4xs_dflash2_q8] p3_cuda_explain: pp=578.8 | tg=131.33 tok/s | draft=181/649
+  [m2_iq4xs_dflash2_q8] p4_bash_systemd: pp=557.17 | tg=165.53 tok/s | draft=228/512
+  [m2_iq4xs_dflash2_q8] p5_math_proof: pp=873.6 | tg=185.84 tok/s | draft=248/447
+  [m2_iq4xs_dflash2_q8] p6_json_refactor: pp=476.39 | tg=156.15 tok/s | draft=217/543
+[M2 MTP] Running m2_ista_q3k_nomtp on GPU=0...
+  [m2_ista_q3k_nomtp] p1_python_lru: pp=197.45 | tg=115.32 tok/s | draft=None/None
+  [m2_ista_q3k_nomtp] p2_sql_window: pp=557.08 | tg=117.03 tok/s | draft=None/None
+  [m2_ista_q3k_nomtp] p3_cuda_explain: pp=614.94 | tg=114.96 tok/s | draft=None/None
+  [m2_ista_q3k_nomtp] p4_bash_systemd: pp=588.95 | tg=116.68 tok/s | draft=None/None
+  [m2_ista_q3k_nomtp] p5_math_proof: pp=915.82 | tg=116.64 tok/s | draft=None/None
+  [m2_ista_q3k_nomtp] p6_json_refactor: pp=507.87 | tg=116.32 tok/s | draft=None/None
+[M2 MTP] Running m2_ista_q3k_m3 on GPU=0...
+  [m2_ista_q3k_m3] p1_python_lru: pp=187.27 | tg=204.43 tok/s | draft=275/370
+  [m2_ista_q3k_m3] p2_sql_window: pp=535.18 | tg=211.1 tok/s | draft=278/361
+  [m2_ista_q3k_m3] p3_cuda_explain: pp=566.83 | tg=169.31 tok/s | draft=247/452
+  [m2_ista_q3k_m3] p4_bash_systemd: pp=543.81 | tg=194.51 tok/s | draft=266/396
+  [m2_ista_q3k_m3] p5_math_proof: pp=891.9 | tg=216.33 tok/s | draft=281/352
+  [m2_ista_q3k_m3] p6_json_refactor: pp=466.84 | tg=211.2 tok/s | draft=278/362
+[M2 MTP] Running m2_ista_q3k_dflash_q8 on GPU=0...
+  [m2_ista_q3k_dflash_q8] p1_python_lru: pp=212.91 | tg=185.35 tok/s | draft=251/440
+  [m2_ista_q3k_dflash_q8] p2_sql_window: pp=550.92 | tg=160.94 tok/s | draft=226/517
+  [m2_ista_q3k_dflash_q8] p3_cuda_explain: pp=576.26 | tg=135.02 tok/s | draft=192/617
+  [m2_ista_q3k_dflash_q8] p4_bash_systemd: pp=553.85 | tg=151.99 tok/s | draft=215/547
+  [m2_ista_q3k_dflash_q8] p5_math_proof: pp=885.15 | tg=186.13 tok/s | draft=249/447
+  [m2_ista_q3k_dflash_q8] p6_json_refactor: pp=452.6 | tg=179.66 tok/s | draft=243/467
+[M2 MTP] Running m2_q8_2x3090_nomtp on GPU=0,1...
+  [m2_q8_2x3090_nomtp] p1_python_lru: pp=230.31 | tg=118.6 tok/s | draft=None/None
+  [m2_q8_2x3090_nomtp] p2_sql_window: pp=492.39 | tg=119.61 tok/s | draft=None/None
+  [m2_q8_2x3090_nomtp] p3_cuda_explain: pp=495.51 | tg=119.42 tok/s | draft=None/None
+  [m2_q8_2x3090_nomtp] p4_bash_systemd: pp=492.41 | tg=119.86 tok/s | draft=None/None
+  [m2_q8_2x3090_nomtp] p5_math_proof: pp=800.53 | tg=119.41 tok/s | draft=None/None
+  [m2_q8_2x3090_nomtp] p6_json_refactor: pp=424.65 | tg=119.26 tok/s | draft=None/None
+[M2 MTP] Running m2_q8_2x3090_m3 on GPU=0,1...
+  [m2_q8_2x3090_m3] p1_python_lru: pp=189.34 | tg=172.19 tok/s | draft=272/379
+  [m2_q8_2x3090_m3] p2_sql_window: pp=486.64 | tg=165.1 tok/s | draft=266/398
+  [m2_q8_2x3090_m3] p3_cuda_explain: pp=505.29 | tg=132.36 tok/s | draft=231/503
+  [m2_q8_2x3090_m3] p4_bash_systemd: pp=484.66 | tg=162.59 tok/s | draft=262/410
+  [m2_q8_2x3090_m3] p5_math_proof: pp=786.14 | tg=189.14 tok/s | draft=285/340
+  [m2_q8_2x3090_m3] p6_json_refactor: pp=411.22 | tg=165.16 tok/s | draft=265/398
+[M2 MTP] Running m2_q8_2x3090_dflash on GPU=0,1...
+  [m2_q8_2x3090_dflash] p1_python_lru: pp=201.83 | tg=162.15 tok/s | draft=244/463
+  [m2_q8_2x3090_dflash] p2_sql_window: pp=460.7 | tg=137.88 tok/s | draft=217/545
+  [m2_q8_2x3090_dflash] p3_cuda_explain: pp=475.52 | tg=106.21 tok/s | draft=176/665
+  [m2_q8_2x3090_dflash] p4_bash_systemd: pp=477.67 | tg=137.53 tok/s | draft=215/548
+  [m2_q8_2x3090_dflash] p5_math_proof: pp=792.42 | tg=164.86 tok/s | draft=247/456
+  [m2_q8_2x3090_dflash] p6_json_refactor: pp=399.01 | tg=145.4 tok/s | draft=227/511
+[M4 CTX] m4_1x_iq4xs_kvf16_ctx4k | ctx=4096 | GPUs=0
+  -> OK ctx=4096 (prompt_n=2648): pp=3174.78 | tg=117.78 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvf16_ctx16k | ctx=16384 | GPUs=0
+  -> OK ctx=16384 (prompt_n=10468): pp=4041.64 | tg=118.48 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvf16_ctx32k | ctx=32768 | GPUs=0
+  -> OK ctx=32768 (prompt_n=20910): pp=4164.11 | tg=114.47 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvf16_ctx64k | ctx=65536 | GPUs=0
+  -> OK ctx=65536 (prompt_n=41794): pp=4139.36 | tg=111.7 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq8_ctx4k | ctx=4096 | GPUs=0
+  -> OK ctx=4096 (prompt_n=2648): pp=3206.32 | tg=117.51 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq8_ctx16k | ctx=16384 | GPUs=0
+  -> OK ctx=16384 (prompt_n=10468): pp=3990.2 | tg=116.17 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq8_ctx32k | ctx=32768 | GPUs=0
+  -> OK ctx=32768 (prompt_n=20910): pp=4115.69 | tg=113.68 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq8_ctx64k | ctx=65536 | GPUs=0
+  -> OK ctx=65536 (prompt_n=41794): pp=4089.34 | tg=111.54 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq8_ctx128k | ctx=131072 | GPUs=0
+  -> OK ctx=131072 (prompt_n=83516): pp=3929.21 | tg=107.53 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq4_ctx32k | ctx=32768 | GPUs=0
+  -> OK ctx=32768 (prompt_n=20910): pp=4106.34 | tg=113.14 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq4_ctx64k | ctx=65536 | GPUs=0
+  -> OK ctx=65536 (prompt_n=41794): pp=4088.69 | tg=110.64 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq4_ctx128k | ctx=131072 | GPUs=0
+  -> OK ctx=131072 (prompt_n=83516): pp=3935.27 | tg=107.17 tok/s | needle=True
+[M4 CTX] m4_1x_iq4xs_kvq4_ctx256k | ctx=262144 | GPUs=0
+  -> OK ctx=262144 (prompt_n=141568): pp=3715.48 | tg=102.79 tok/s | needle=True
+[M4 CTX] m4_1x_istaq3k_kvq8_ctx16k | ctx=16384 | GPUs=0
+  -> OK ctx=16384 (prompt_n=10468): pp=3826.26 | tg=109.5 tok/s | needle=True
+[M4 CTX] m4_1x_istaq3k_kvq8_ctx64k | ctx=65536 | GPUs=0
+  -> OK ctx=65536 (prompt_n=41794): pp=3971.03 | tg=106.64 tok/s | needle=True
+[M4 CTX] m4_1x_istaq3k_kvq8_ctx128k | ctx=131072 | GPUs=0
+  -> OK ctx=131072 (prompt_n=83516): pp=3823.62 | tg=101.98 tok/s | needle=True
+[M4 CTX] m4_1x_istaq3k_kvq8_ctx256k | ctx=262144 | GPUs=0
+  -> OK ctx=262144 (prompt_n=141568): pp=3615.39 | tg=97.75 tok/s | needle=True
+[M4 CTX] m4_2x_q8_kvq8_ctx16k | ctx=16384 | GPUs=0,1
+  -> OK ctx=16384 (prompt_n=10468): pp=5110.34 | tg=110.46 tok/s | needle=True
+[M4 CTX] m4_2x_q8_kvq8_ctx64k | ctx=65536 | GPUs=0,1
+  -> OK ctx=65536 (prompt_n=41794): pp=5604.28 | tg=107.82 tok/s | needle=True
+[M4 CTX] m4_2x_q8_kvq8_ctx128k | ctx=131072 | GPUs=0,1
+  -> OK ctx=131072 (prompt_n=83516): pp=5454.07 | tg=103.61 tok/s | needle=True
+[M4 CTX] m4_2x_q8_kvq8_ctx256k | ctx=262144 | GPUs=0,1
+  -> OK ctx=262144 (prompt_n=141568): pp=5183.44 | tg=99.31 tok/s | needle=True
+[M5 CODING] Starting m5_coding_ista_q3_k_q8engram (Qwen4-35B-A3B-GSQ-RCO-Q3_K-00001-of-00002.gguf)...
+  [ista_q3_k_q8engram] c01_merge_intervals: PASS (118.21 tok/s)
+  [ista_q3_k_q8engram] c02_lru_cache: PASS (117.93 tok/s)
+  [ista_q3_k_q8engram] c03_rpn_eval: PASS (118.39 tok/s)
+  [ista_q3_k_q8engram] c04_top_k_freq: PASS (117.29 tok/s)
+  [ista_q3_k_q8engram] c05_valid_parens: PASS (118.68 tok/s)
+  [ista_q3_k_q8engram] c06_dijkstra: PASS (117.66 tok/s)
+  [ista_q3_k_q8engram] c07_longest_sub: PASS (118.6 tok/s)
+  [ista_q3_k_q8engram] c08_coin_change: PASS (117.5 tok/s)
+  [ista_q3_k_q8engram] c09_word_break: PASS (118.7 tok/s)
+  [ista_q3_k_q8engram] c10_spiral_matrix: PASS (118.45 tok/s)
+  [ista_q3_k_q8engram] c11_topo_sort: PASS (118.85 tok/s)
+  [ista_q3_k_q8engram] c12_median_sorted: PASS (118.1 tok/s)
+  [ista_q3_k_q8engram] c13_edit_dist: PASS (119.28 tok/s)
+  [ista_q3_k_q8engram] c14_trie: PASS (119.54 tok/s)
+  [ista_q3_k_q8engram] c15_max_subarray: PASS (118.9 tok/s)
+  [ista_q3_k_q8engram] c16_min_window: PASS (118.36 tok/s)
+  [ista_q3_k_q8engram] c17_serialize_bst: PASS (118.18 tok/s)
+  [ista_q3_k_q8engram] c18_cron_parse: PASS (118.71 tok/s)
+  [ista_q3_k_q8engram] c19_rate_limiter: PASS (118.84 tok/s)
+  [ista_q3_k_q8engram] c20_regex_match: PASS (119.14 tok/s)
+[M5 DONE] m5_coding_ista_q3_k_q8engram: 20/20 (100.0%) | med=118.6 tok/s
+[M5 CODING] Starting m5_coding_unsloth_iq4xs_iq4engram (Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf)...
+  [unsloth_iq4xs_iq4engram] c01_merge_intervals: PASS (123.7 tok/s)
+  [unsloth_iq4xs_iq4engram] c02_lru_cache: PASS (123.58 tok/s)
+  [unsloth_iq4xs_iq4engram] c03_rpn_eval: PASS (125.08 tok/s)
+  [unsloth_iq4xs_iq4engram] c04_top_k_freq: PASS (124.49 tok/s)
+  [unsloth_iq4xs_iq4engram] c05_valid_parens: PASS (124.76 tok/s)
+  [unsloth_iq4xs_iq4engram] c06_dijkstra: PASS (124.26 tok/s)
+  [unsloth_iq4xs_iq4engram] c07_longest_sub: PASS (124.66 tok/s)
+  [unsloth_iq4xs_iq4engram] c08_coin_change: PASS (124.68 tok/s)
+  [unsloth_iq4xs_iq4engram] c09_word_break: PASS (124.86 tok/s)
+  [unsloth_iq4xs_iq4engram] c10_spiral_matrix: PASS (124.56 tok/s)
+  [unsloth_iq4xs_iq4engram] c11_topo_sort: PASS (125.13 tok/s)
+  [unsloth_iq4xs_iq4engram] c12_median_sorted: PASS (124.95 tok/s)
+  [unsloth_iq4xs_iq4engram] c13_edit_dist: PASS (124.97 tok/s)
+  [unsloth_iq4xs_iq4engram] c14_trie: PASS (124.24 tok/s)
+  [unsloth_iq4xs_iq4engram] c15_max_subarray: PASS (124.95 tok/s)
+  [unsloth_iq4xs_iq4engram] c16_min_window: PASS (123.93 tok/s)
+  [unsloth_iq4xs_iq4engram] c17_serialize_bst: PASS (124.84 tok/s)
+  [unsloth_iq4xs_iq4engram] c18_cron_parse: PASS (123.99 tok/s)
+  [unsloth_iq4xs_iq4engram] c19_rate_limiter: PASS (124.68 tok/s)
+  [unsloth_iq4xs_iq4engram] c20_regex_match: PASS (124.81 tok/s)
+[M5 DONE] m5_coding_unsloth_iq4xs_iq4engram: 20/20 (100.0%) | med=124.68 tok/s
+[M5 CODING] Starting m5_coding_unsloth_iq4xs_q8engram (Qwen4-35B-A3B-Mix-IQ4XS-Q8Engram-00001-of-00002.gguf)...
+  [unsloth_iq4xs_q8engram] c01_merge_intervals: PASS (126.34 tok/s)
+  [unsloth_iq4xs_q8engram] c02_lru_cache: PASS (123.25 tok/s)
+  [unsloth_iq4xs_q8engram] c03_rpn_eval: PASS (122.97 tok/s)
+  [unsloth_iq4xs_q8engram] c04_top_k_freq: PASS (122.8 tok/s)
+  [unsloth_iq4xs_q8engram] c05_valid_parens: PASS (121.94 tok/s)
+  [unsloth_iq4xs_q8engram] c06_dijkstra: PASS (124.56 tok/s)
+  [unsloth_iq4xs_q8engram] c07_longest_sub: PASS (124.26 tok/s)
+  [unsloth_iq4xs_q8engram] c08_coin_change: PASS (124.76 tok/s)
+  [unsloth_iq4xs_q8engram] c09_word_break: PASS (126.95 tok/s)
+  [unsloth_iq4xs_q8engram] c10_spiral_matrix: PASS (126.61 tok/s)
+  [unsloth_iq4xs_q8engram] c11_topo_sort: PASS (123.86 tok/s)
+  [unsloth_iq4xs_q8engram] c12_median_sorted: PASS (124.03 tok/s)
+  [unsloth_iq4xs_q8engram] c13_edit_dist: PASS (123.72 tok/s)
+  [unsloth_iq4xs_q8engram] c14_trie: PASS (124.56 tok/s)
+  [unsloth_iq4xs_q8engram] c15_max_subarray: PASS (125.14 tok/s)
+  [unsloth_iq4xs_q8engram] c16_min_window: PASS (124.39 tok/s)
+  [unsloth_iq4xs_q8engram] c17_serialize_bst: PASS (123.65 tok/s)
+  [unsloth_iq4xs_q8engram] c18_cron_parse: PASS (121.09 tok/s)
+  [unsloth_iq4xs_q8engram] c19_rate_limiter: PASS (126.71 tok/s)
+  [unsloth_iq4xs_q8engram] c20_regex_match: FAIL (124.81 tok/s)
+[M5 DONE] m5_coding_unsloth_iq4xs_q8engram: 19/20 (95.0%) | med=124.39 tok/s
+[M5 CODING] Starting m5_coding_ista_q4_k_s_q8engram (Qwen4-35B-A3B-GSQ-RCO-Q4_K_S-00001-of-00002.gguf)...
+  [ista_q4_k_s_q8engram] c01_merge_intervals: FAIL (120.26 tok/s)
+  [ista_q4_k_s_q8engram] c02_lru_cache: PASS (120.36 tok/s)
+  [ista_q4_k_s_q8engram] c03_rpn_eval: PASS (121.22 tok/s)
+  [ista_q4_k_s_q8engram] c04_top_k_freq: PASS (120.93 tok/s)
+  [ista_q4_k_s_q8engram] c05_valid_parens: PASS (120.49 tok/s)
+  [ista_q4_k_s_q8engram] c06_dijkstra: PASS (120.08 tok/s)
+  [ista_q4_k_s_q8engram] c07_longest_sub: PASS (120.97 tok/s)
+  [ista_q4_k_s_q8engram] c08_coin_change: PASS (121.7 tok/s)
+  [ista_q4_k_s_q8engram] c09_word_break: PASS (121.51 tok/s)
+  [ista_q4_k_s_q8engram] c10_spiral_matrix: PASS (121.03 tok/s)
+  [ista_q4_k_s_q8engram] c11_topo_sort: PASS (120.68 tok/s)
+  [ista_q4_k_s_q8engram] c12_median_sorted: PASS (120.71 tok/s)
+  [ista_q4_k_s_q8engram] c13_edit_dist: PASS (120.9 tok/s)
+  [ista_q4_k_s_q8engram] c14_trie: PASS (120.9 tok/s)
+  [ista_q4_k_s_q8engram] c15_max_subarray: PASS (121.19 tok/s)
+  [ista_q4_k_s_q8engram] c16_min_window: PASS (120.49 tok/s)
+  [ista_q4_k_s_q8engram] c17_serialize_bst: PASS (120.82 tok/s)
+  [ista_q4_k_s_q8engram] c18_cron_parse: PASS (120.11 tok/s)
+  [ista_q4_k_s_q8engram] c19_rate_limiter: PASS (121.21 tok/s)
+  [ista_q4_k_s_q8engram] c20_regex_match: PASS (121.33 tok/s)
+[M5 DONE] m5_coding_ista_q4_k_s_q8engram: 19/20 (95.0%) | med=120.9 tok/s
+[M5 CODING] Starting m5_coding_unsloth_q8_0_2x3090 (Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf)...
+  [unsloth_q8_0_2x3090] c01_merge_intervals: PASS (118.43 tok/s)
+  [unsloth_q8_0_2x3090] c02_lru_cache: PASS (119.41 tok/s)
+  [unsloth_q8_0_2x3090] c03_rpn_eval: PASS (120.27 tok/s)
+  [unsloth_q8_0_2x3090] c04_top_k_freq: PASS (119.48 tok/s)
+  [unsloth_q8_0_2x3090] c05_valid_parens: FAIL (120.3 tok/s)
+  [unsloth_q8_0_2x3090] c06_dijkstra: PASS (119.37 tok/s)
+  [unsloth_q8_0_2x3090] c07_longest_sub: PASS (120.35 tok/s)
+  [unsloth_q8_0_2x3090] c08_coin_change: PASS (120.34 tok/s)
+  [unsloth_q8_0_2x3090] c09_word_break: PASS (120.46 tok/s)
+  [unsloth_q8_0_2x3090] c10_spiral_matrix: PASS (119.77 tok/s)
+  [unsloth_q8_0_2x3090] c11_topo_sort: PASS (119.52 tok/s)
+  [unsloth_q8_0_2x3090] c12_median_sorted: PASS (119.88 tok/s)
+  [unsloth_q8_0_2x3090] c13_edit_dist: PASS (120.73 tok/s)
+  [unsloth_q8_0_2x3090] c14_trie: PASS (119.46 tok/s)
+  [unsloth_q8_0_2x3090] c15_max_subarray: PASS (120.11 tok/s)
+  [unsloth_q8_0_2x3090] c16_min_window: PASS (119.63 tok/s)
+  [unsloth_q8_0_2x3090] c17_serialize_bst: PASS (119.81 tok/s)
+  [unsloth_q8_0_2x3090] c18_cron_parse: PASS (118.39 tok/s)
+  [unsloth_q8_0_2x3090] c19_rate_limiter: PASS (120.02 tok/s)
+  [unsloth_q8_0_2x3090] c20_regex_match: PASS (120.08 tok/s)
+[M5 DONE] m5_coding_unsloth_q8_0_2x3090: 19/20 (95.0%) | med=119.88 tok/s
+ALL_EP05_BENCHMARKS_COMPLETE
+[2026-12-17T03:27:55+08:00] [Phase C] Waiting for SGLANG_MODELS_DONE.flag (timeout 40m)...
+[2026-12-17T03:27:55+08:00] [Phase C] Launching SGLang (qwen4_35b_sglang_dflash2_hicache_hrrn) on :8199...
+[Phase C] SGLang (qwen4_35b_sglang_dflash2_hicache_hrrn) exited early! Tail:
+    self.load_model()
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_executor/model_runner.py", line 1689, in load_model
+    loaded = load_model_with_memory_saver(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_executor/model_runner_components/load_model_utils.py", line 457, in load_model_with_memory_saver
+    model = loader.load_model(
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1192, in load_model
+    return self.load_weights(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1170, in load_weights
+    self.load_weights_and_postprocess(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1198, in load_weights_and_postprocess
+    DefaultModelLoader.load_weights_only(model, weights, target_device)
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1239, in load_weights_only
+    model.load_weights(weights)
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/models/qwen4_exp.py", line 3054, in load_weights
+    weight_loader(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1328, in weight_loader
+    self._weight_loader_impl(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1630, in _weight_loader_impl
+    self._load_model_weight_or_group_weight_scale(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 870, in _load_model_weight_or_group_weight_scale
+    self._load_w2(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1084, in _load_w2
+    expert_data.copy_(loaded_weight)
+RuntimeError: The size of tensor a (256) must match the size of tensor b (16) at non-singleton dimension 1
+
+[2026-12-17 03:28:14] Received sigquit from a child process. It usually means the child failed.
+[2026-12-17 03:28:14] kill_process_tree called: parent_pid=1599496, include_parent=True, pid=1599496
+[2026-12-17T03:28:19+08:00] [Phase C] Launching SGLang (qwen4_35b_sglang_nodraft_hicache_hrrn) on :8199...
+[Phase C] SGLang (qwen4_35b_sglang_nodraft_hicache_hrrn) exited early! Tail:
+    self.load_model()
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_executor/model_runner.py", line 1689, in load_model
+    loaded = load_model_with_memory_saver(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_executor/model_runner_components/load_model_utils.py", line 457, in load_model_with_memory_saver
+    model = loader.load_model(
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1192, in load_model
+    return self.load_weights(
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1170, in load_weights
+    self.load_weights_and_postprocess(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1198, in load_weights_and_postprocess
+    DefaultModelLoader.load_weights_only(model, weights, target_device)
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/model_loader/loader.py", line 1239, in load_weights_only
+    model.load_weights(weights)
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/models/qwen4_exp.py", line 3054, in load_weights
+    weight_loader(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1328, in weight_loader
+    self._weight_loader_impl(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1630, in _weight_loader_impl
+    self._load_model_weight_or_group_weight_scale(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 870, in _load_model_weight_or_group_weight_scale
+    self._load_w2(
+  File "/home/bench/AI_Workspace/LLM_GPU1/sglang-latest-20261210/python/sglang/srt/layers/moe/fused_moe_triton/layer.py", line 1084, in _load_w2
+    expert_data.copy_(loaded_weight)
+RuntimeError: The size of tensor a (256) must match the size of tensor b (16) at non-singleton dimension 1
+
+[2026-12-17 03:28:35] Received sigquit from a child process. It usually means the child failed.
+[2026-12-17 03:28:35] kill_process_tree called: parent_pid=1600073, include_parent=True, pid=1600073
+[2026-12-17T03:28:39+08:00] === ALL_EP05_M1_TO_M6_COMPLETE ===
+[2026-12-17T03:28:39+08:00] [Cleanup] Restoring king-router.service and King A (sglang.service)...
+{"ok": true, "detail": "switched", "king": "a"}
+[2026-12-17T03:29:12+08:00] [Cleanup] King A restored.

@@ -1,0 +1,76 @@
+[2026-12-17T04:22:53+08:00] === Phase C v4: 4-Hunk SM86 Ampere SGLang Patch (WNA16 ZP + Sequential CT ZP + W13 Scale + FP8-PLE + QSA Triton) ===
+ALL_4_HUNKS_PATCHED_OK
+[2026-12-17T04:22:53+08:00] Pausing king-router + King A/B...
+[2026-12-17T04:23:03+08:00] Running single-expert numerical verification on GPU 0...
+/home/bench/AI_Workspace/LLM_GPU1/sglang_main_env/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+MARLIN_EXPERT_SELF_TEST: cos_sim=0.035590, max_diff=11.848145
+Proceeding to live SGLang v4 end-to-end 20-task coding verification!
+[2026-12-17T04:23:09+08:00] Launching SGLang (qwen4_35b_sglang_dflash2_v4) on :8199...
+[2026-12-17T04:25:57+08:00] [SUCCESS] SGLang (qwen4_35b_sglang_dflash2_v4) HEALTHY in 168s!
+0, 22957 MiB, 125.41 W
+1, 22306 MiB, 125.76 W
+  [qwen4_35b_sglang_dflash2_v4 single] p1_python_lru: 400 tok in 4.789s (83.52 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 single] p2_sql_window: 400 tok in 4.799s (83.35 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 single] p3_cuda_explain: 400 tok in 4.824s (82.92 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 single] p4_bash_systemd: 400 tok in 4.805s (83.25 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 single] p5_math_proof: 400 tok in 4.83s (82.82 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 single] p6_json_refactor: 400 tok in 4.813s (83.11 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_v4_single6 median=83.25 tok/s
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_v4_conc4 total=1600 tok in 7.292s -> AGG=219.42 tok/s!
+  [qwen4_35b_sglang_dflash2_v4 code] c01_merge_intervals: FAIL (82.59 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c02_lru_cache: FAIL (82.58 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c03_rpn_eval: FAIL (82.57 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c04_top_k_freq: FAIL (82.4 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c05_valid_parens: FAIL (82.28 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c06_dijkstra: FAIL (82.12 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c07_longest_sub: FAIL (82.16 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c08_coin_change: FAIL (82.09 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c09_word_break: FAIL (82.1 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c10_spiral_matrix: FAIL (82.14 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c11_topo_sort: FAIL (82.07 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c12_median_sorted: FAIL (82.0 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c13_edit_dist: FAIL (82.02 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c14_trie: FAIL (81.93 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c15_max_subarray: FAIL (82.12 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c16_min_window: FAIL (81.93 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c17_serialize_bst: FAIL (81.75 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c18_cron_parse: FAIL (81.9 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c19_rate_limiter: FAIL (81.78 tok/s)
+  [qwen4_35b_sglang_dflash2_v4 code] c20_regex_match: FAIL (81.78 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_dflash2_v4_coding20: 0/20 (0.0%) | med=82.1 tok/s
+[2026-12-17T04:29:36+08:00] Launching SGLang (qwen4_35b_sglang_nodraft_v4) on :8199...
+[2026-12-17T04:30:28+08:00] [SUCCESS] SGLang (qwen4_35b_sglang_nodraft_v4) HEALTHY in 52s!
+0, 21623 MiB, 132.25 W
+1, 20972 MiB, 135.63 W
+  [qwen4_35b_sglang_nodraft_v4 single] p1_python_lru: 400 tok in 2.835s (141.09 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 single] p2_sql_window: 400 tok in 2.833s (141.19 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 single] p3_cuda_explain: 400 tok in 2.838s (140.94 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 single] p4_bash_systemd: 400 tok in 2.825s (141.59 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 single] p5_math_proof: 400 tok in 2.852s (140.25 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 single] p6_json_refactor: 400 tok in 2.841s (140.8 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_v4_single6 median=141.09 tok/s
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_v4_conc4 total=1600 tok in 3.04s -> AGG=526.32 tok/s!
+  [qwen4_35b_sglang_nodraft_v4 code] c01_merge_intervals: FAIL (143.83 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c02_lru_cache: FAIL (143.68 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c03_rpn_eval: FAIL (143.68 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c04_top_k_freq: FAIL (143.35 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c05_valid_parens: FAIL (143.27 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c06_dijkstra: FAIL (143.56 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c07_longest_sub: FAIL (143.86 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c08_coin_change: FAIL (143.0 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c09_word_break: FAIL (143.38 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c10_spiral_matrix: FAIL (142.94 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c11_topo_sort: FAIL (143.0 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c12_median_sorted: FAIL (143.77 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c13_edit_dist: FAIL (143.35 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c14_trie: FAIL (143.21 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c15_max_subarray: FAIL (142.94 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c16_min_window: FAIL (142.97 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c17_serialize_bst: FAIL (142.62 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c18_cron_parse: FAIL (143.15 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c19_rate_limiter: FAIL (143.09 tok/s)
+  [qwen4_35b_sglang_nodraft_v4 code] c20_regex_match: FAIL (142.65 tok/s)
+[DONE] m6_sglang_qwen4_35b_sglang_nodraft_v4_coding20: 0/20 (0.0%) | med=143.27 tok/s
+[2026-12-17T04:32:38+08:00] === PHASE C V4 COMPLETE ===
+[2026-12-17T04:32:38+08:00] [Cleanup] Restoring king-router.service and King A (sglang.service)...
