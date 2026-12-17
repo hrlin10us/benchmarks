@@ -1,7 +1,7 @@
 # EP06 — Tela Dev Challenged Us After EP01: Retesting Tela v0.5.23 (`--spectral`, `pi-H3 1.5` DWD, Latent Upscaler) + Ideogram 4.6 Dev vs ComfyUI v0.49 on Isolated RTX 3090
 
 > **Channel**: [The Load Test (@theloadtest)](https://www.youtube.com/@theloadtest)  
-> **YouTube Episode**: *(URL added upon upload)*  
+> **YouTube Episode**: [Watch EP06 in 4K (Premieres 2026-12-23 02:00 JST / 12/22 12:00 EST)](https://youtu.be/TtIVp6qXhS4)  
 > **Test Date**: 2026-12-17 / 2026-12-18 (JST)  
 > **Hardware**: Isolated Single **NVIDIA GeForce RTX 3090 (24 GB)** locked at `330W` power cap (`CUDA_VISIBLE_DEVICES=0`, GPU 1 idle at `0%` / `14 MiB`) · 1Hz `nvidia-smi` telemetry
 
