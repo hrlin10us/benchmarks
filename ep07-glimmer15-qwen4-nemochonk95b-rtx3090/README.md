@@ -1,7 +1,7 @@
 # EP07 — Meta Muse-Glimmer-1.5-30B vs Qwen4-35B-A3B vs Mistral NemoChonk-Nano-95B on RTX 3090: Real 512K, 1M & 20-Task Coding/Tool Exam
 
 > **Channel**: [The Load Test (@theloadtest)](https://www.youtube.com/@theloadtest)  
-> **YouTube Episode**: *Scheduled 2026-12-25 02:00 JST / 2026-12-24 12:00 PM EST (URL linked immediately after upload)*  
+> **YouTube Episode**: [Watch EP07 in 4K (Premieres 2026-12-25 02:00 JST / 12/24 12:00 PM EST)](https://youtu.be/JIRxqKXp90E)  
 > **Test Date**: 2026-12-23 / 2026-12-24 (JST)  
 > **Hardware**: Dual **NVIDIA GeForce RTX 3090 (24 GB × 2 = 48 GB VRAM)** full `450W + 450W` with `NV4` 4-lane NVLink · Intel Core Ultra 7 270K Plus (24C) · `96 GB` DDR5 RAM · `1Hz nvidia-smi` telemetry on both GPUs  
 > **Engines**: `llama.cpp` compiled from source with `NCCL` + Meta PR `#35154` (Hybrid Sliding-Window KV Quantization) · `chonk.cpp v2.1.0` official CUDA release
