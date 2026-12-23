@@ -1,0 +1,36 @@
+case_id,module,contender,variant,gpu_count,target_ctx,status,pp_tps,tg_tps,draft_accept_rate,needle_pass,code_pass,tool_pass,total_pass,peak_vram_gpu0_mib,peak_vram_gpu1_mib,active_median_power_w,other_gpu_max_util_pct
+m1_qwen4_1x_nodraft,M1_speed,Qwen4-35B-A3B,GSQ-RCO-Q3_K (No Draft),1,,OK,658.84,122.18,,,,,,15439.0,,326.6,0.0
+m1_qwen4_1x_dflash,M1_speed,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash-Q8_0,1,,OK,550.33,134.71,0.2027,,,,,16347.0,,313.5,0.0
+m1_glimmer_1x_nodraft,M1_speed,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA (No Draft),1,,OK,508.02,47.08,,,,,,15232.0,,329.1,0.0
+m1_glimmer_1x_dflash,M1_speed,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash,1,,OK,491.94,133.29,0.2388,,,,,17657.0,,327.6,0.0
+m1_chonk95b_1x_nomtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk.cpp v2.1 (No MTP),1,,OK,58.52,65.47,,,,,,21322.0,,317.2,0.0
+m1_chonk95b_1x_mtp_std,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk.cpp v2.1 + MTP (Std),1,,OK,52.6,55.32,0.485,,,,,21468.0,,283.3,0.0
+m1_chonk95b_1x_mtp_hn_short,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk.cpp v2.1 + MTP (Short HN Check),1,,OK,36.88,54.6,0.4812,,,,,21382.0,,277.4,0.0
+m1_chonk95b_2x_mtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk.cpp v2.1 + MTP (2x 3090 48GB),2,,SERVER_START_FAIL,,,,,,,,22084.0,22096.0,245.9,0.0
+m2_qwen4_1x_dflash_ctx4096,M2_context_needle,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash + Q4_0 KV,1,4096,OK,2895.51,122.45,0.2095,True,,,,16300.0,,147.9,0.0
+m2_qwen4_1x_dflash_ctx32768,M2_context_needle,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash + Q4_0 KV,1,32768,OK,3689.49,103.37,0.1504,True,,,,16496.0,,327.4,0.0
+m2_qwen4_1x_dflash_ctx131072,M2_context_needle,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash + Q4_0 KV,1,131072,OK,3421.49,101.49,0.1654,True,,,,17172.0,,328.3,0.0
+m2_qwen4_1x_dflash_ctx262144,M2_context_needle,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash + Q4_0 KV,1,262144,OK,3073.47,110.75,0.2017,True,,,,18200.0,,328.3,0.0
+m3_qwen4_1x_dflash,M3_coding_tool,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash-Q8_0,1,,OK,,149.81,,,8,6,14,16867.0,,328.5,0.0
+m2_glimmer_1x_dflash_ctx4096,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (1x 3090),1,4096,OK,1455.31,255.52,0.5778,True,,,,17638.0,,318.2,0.0
+m2_glimmer_1x_dflash_ctx32768,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (1x 3090),1,32768,OK,1449.96,141.79,0.2875,True,,,,17753.0,,328.4,0.0
+m2_glimmer_1x_dflash_ctx131072,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (1x 3090),1,131072,OK,1215.8,166.42,0.4491,True,,,,18144.0,,328.7,0.0
+m2_glimmer_1x_dflash_ctx262144,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (1x 3090),1,262144,OK,1000.35,116.18,0.3484,True,,,,18826.0,,327.4,0.0
+m2_glimmer_1x_dflash_ctx524288,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (1x 3090),1,524288,OK,738.35,83.27,0.3231,True,,,,20878.0,,323.2,9.0
+m2_glimmer_2x_dflash_ctx524288,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (2x 3090 NVLink),2,524288,OK,1155.57,86.98,0.3041,True,,,,23390.0,23484.0,584.3,0.0
+m2_glimmer_2x_dflash_ctx1000000,M2_context_needle,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (2x 3090 NVLink),2,1000000,OK,785.19,75.67,0.3931,True,,,,24123.0,24140.0,621.4,0.0
+m3_glimmer_1x_dflash,M3_coding_tool,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash,1,,OK,,168.3,,,6,6,12,18175.0,,328.5,22.0
+m1_chonk95b_1x_ub512_nomtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 (No MTP),1,,OK,59.5,62.66,,,,,,21282.0,,282.8,0.0
+m1_chonk95b_1x_ub512_mtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP,1,,OK,53.77,52.08,0.485,,,,,21491.0,,254.6,9.0
+m1_chonk95b_1x_ub512_sniper_mtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + Sniper + MTP,1,,OK,53.85,52.24,0.485,,,,,21493.0,,238.7,0.0
+m1_chonk95b_1x_ub512_ludicrous_mtp,M1_speed,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + Ludicrous + MTP,1,,OK,66.41,78.06,0.5166,,,,,21374.0,,277.9,0.0
+m2_chonk95b_1x_ub512_mtp_ctx1024,M2_context_needle,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP (1x 3090),1,1024,OK,166.4,54.33,0.6667,True,,,,21282.0,,191.3,0.0
+m2_chonk95b_1x_ub512_mtp_ctx4096,M2_context_needle,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP (1x 3090),1,4096,OK,199.07,57.68,0.6923,True,,,,21285.0,,191.3,0.0
+m2_chonk95b_1x_ub512_mtp_ctx8192,M2_context_needle,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP (1x 3090),1,8192,OK,203.31,54.26,0.6538,True,,,,21282.0,,193.5,0.0
+m2_chonk95b_1x_ub512_mtp_ctx16384,M2_context_needle,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP (1x 3090),1,16384,OK,202.49,47.07,0.625,True,,,,21288.0,,195.9,0.0
+m2_chonk95b_1x_ub512_mtp_ctx32768,M2_context_needle,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP (1x 3090),1,32768,OK,205.53,43.57,0.5536,True,,,,21270.0,,196.5,0.0
+m3_chonk95b_1x_ub512_mtp,M3_coding_tool,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + MTP,1,,OK,,63.1,,,5,5,10,22987.0,,309.2,13.0
+m3_chonk95b_1x_ub512_ludicrous,M3_coding_tool,NemoChonk-Nano-95B-A7B,Q8_0-MXFP4 chonk v2.1 -ub 512 + Ludicrous + MTP,1,,OK,,88.43,,,6,5,11,23065.0,,324.6,12.0
+m3_qwen4_1x_dflash_rb1536,M3_coding_tool,Qwen4-35B-A3B,GSQ-RCO-Q3_K + DFlash (--reasoning-budget 1536),1,,OK,,154.37,,,8,6,14,16865.0,,328.4,6.0
+m3_glimmer_1x_dflash_rb1536,M3_coding_tool,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (--reasoning-budget 1536),1,,OK,,168.76,,,6,6,12,18175.0,,328.4,11.0
+m3_glimmer_1x_dflash_effort_low,M3_coding_tool,Muse-Glimmer-1.5-30B,INT4-Q4_K Hybrid SWA + DFlash (--reasoning-effort low),1,,OK,,226.84,,,12,5,17,17655.0,,327.9,0.0

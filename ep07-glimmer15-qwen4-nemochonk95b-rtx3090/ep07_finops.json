@@ -1,0 +1,986 @@
+{
+  "cloud_apis_dec2026": {
+    "DeepSeek-V4.1-Flash (Off-Peak)": {
+      "in_per_1m": 0.15,
+      "out_per_1m": 0.6,
+      "cache_hit_per_1m": 0.003
+    },
+    "DeepSeek-V4.1-Flash (Peak)": {
+      "in_per_1m": 0.3,
+      "out_per_1m": 1.2,
+      "cache_hit_per_1m": 0.006
+    },
+    "OpenAI GPT-5": {
+      "in_per_1m": 1.25,
+      "out_per_1m": 10.0,
+      "cache_hit_per_1m": 0.125
+    },
+    "Claude Sonnet 4.6": {
+      "in_per_1m": 3.0,
+      "out_per_1m": 15.0,
+      "cache_hit_per_1m": 0.3
+    }
+  },
+  "rates_kwh": {
+    "US_avg": 0.17,
+    "TW_JP": 0.13,
+    "DE_CA": 0.4
+  },
+  "models": [
+    {
+      "name": "Qwen4-35B-A3B + DFlash (1x 3090)",
+      "gpu_count": 1,
+      "measured_tg_tps": 134.71,
+      "measured_gpu_power_w": 313.5,
+      "total_wall_active_w": 398.5,
+      "kwh_per_1m_out_tokens": 0.8217,
+      "lens1_pure_electricity_usd_per_1m_out": {
+        "US_avg": 0.1397,
+        "TW_JP": 0.1068,
+        "DE_CA": 0.3287
+      },
+      "lens2_monthly_with_amort_and_idle_tax": [
+        {
+          "active_hours_per_day": 1,
+          "idle_pct": 95.8,
+          "monthly_out_m_tokens_at_100pct_decode": 14.55,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 2.03,
+              "elec_idle_tax_usd_mo": 5.28,
+              "total_usd_mo": 46.2,
+              "effective_usd_per_1m_out_30pct_duty": 10.585,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 77.0,
+                "DeepSeek-V4.1-Flash (Peak)": 38.5,
+                "OpenAI GPT-5": 4.62,
+                "Claude Sonnet 4.6": 3.08
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 1.55,
+              "elec_idle_tax_usd_mo": 4.04,
+              "total_usd_mo": 44.48,
+              "effective_usd_per_1m_out_30pct_duty": 10.191,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 74.13,
+                "DeepSeek-V4.1-Flash (Peak)": 37.07,
+                "OpenAI GPT-5": 4.45,
+                "Claude Sonnet 4.6": 2.97
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 4.78,
+              "elec_idle_tax_usd_mo": 12.42,
+              "total_usd_mo": 56.09,
+              "effective_usd_per_1m_out_30pct_duty": 12.851,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 93.48,
+                "DeepSeek-V4.1-Flash (Peak)": 46.74,
+                "OpenAI GPT-5": 5.61,
+                "Claude Sonnet 4.6": 3.74
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 4,
+          "idle_pct": 83.3,
+          "monthly_out_m_tokens_at_100pct_decode": 58.19,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 8.13,
+              "elec_idle_tax_usd_mo": 4.59,
+              "total_usd_mo": 51.61,
+              "effective_usd_per_1m_out_30pct_duty": 2.956,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 86.01,
+                "DeepSeek-V4.1-Flash (Peak)": 43.01,
+                "OpenAI GPT-5": 5.16,
+                "Claude Sonnet 4.6": 3.44
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 6.22,
+              "elec_idle_tax_usd_mo": 3.51,
+              "total_usd_mo": 48.62,
+              "effective_usd_per_1m_out_30pct_duty": 2.785,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 81.03,
+                "DeepSeek-V4.1-Flash (Peak)": 40.51,
+                "OpenAI GPT-5": 4.86,
+                "Claude Sonnet 4.6": 3.24
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 19.13,
+              "elec_idle_tax_usd_mo": 10.8,
+              "total_usd_mo": 68.82,
+              "effective_usd_per_1m_out_30pct_duty": 3.942,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 114.69,
+                "DeepSeek-V4.1-Flash (Peak)": 57.35,
+                "OpenAI GPT-5": 6.88,
+                "Claude Sonnet 4.6": 4.59
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 12,
+          "idle_pct": 50.0,
+          "monthly_out_m_tokens_at_100pct_decode": 174.58,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 24.39,
+              "elec_idle_tax_usd_mo": 2.75,
+              "total_usd_mo": 66.03,
+              "effective_usd_per_1m_out_30pct_duty": 1.261,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 110.05,
+                "DeepSeek-V4.1-Flash (Peak)": 55.03,
+                "OpenAI GPT-5": 6.6,
+                "Claude Sonnet 4.6": 4.4
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 18.65,
+              "elec_idle_tax_usd_mo": 2.11,
+              "total_usd_mo": 59.64,
+              "effective_usd_per_1m_out_30pct_duty": 1.139,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 99.41,
+                "DeepSeek-V4.1-Flash (Peak)": 49.7,
+                "OpenAI GPT-5": 5.96,
+                "Claude Sonnet 4.6": 3.98
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 57.38,
+              "elec_idle_tax_usd_mo": 6.48,
+              "total_usd_mo": 102.75,
+              "effective_usd_per_1m_out_30pct_duty": 1.962,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 171.25,
+                "DeepSeek-V4.1-Flash (Peak)": 85.63,
+                "OpenAI GPT-5": 10.28,
+                "Claude Sonnet 4.6": 6.85
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 24,
+          "idle_pct": 0.0,
+          "monthly_out_m_tokens_at_100pct_decode": 349.17,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 48.78,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 87.67,
+              "effective_usd_per_1m_out_30pct_duty": 0.837,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 146.11,
+                "DeepSeek-V4.1-Flash (Peak)": 73.05,
+                "OpenAI GPT-5": 8.77,
+                "Claude Sonnet 4.6": 5.84
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 37.3,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 76.19,
+              "effective_usd_per_1m_out_30pct_duty": 0.727,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 126.98,
+                "DeepSeek-V4.1-Flash (Peak)": 63.49,
+                "OpenAI GPT-5": 7.62,
+                "Claude Sonnet 4.6": 5.08
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 114.77,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 153.66,
+              "effective_usd_per_1m_out_30pct_duty": 1.467,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 256.09,
+                "DeepSeek-V4.1-Flash (Peak)": 128.05,
+                "OpenAI GPT-5": 15.37,
+                "Claude Sonnet 4.6": 10.24
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Muse-Glimmer-1.5-30B + DFlash (1x 3090)",
+      "gpu_count": 1,
+      "measured_tg_tps": 133.29,
+      "measured_gpu_power_w": 327.6,
+      "total_wall_active_w": 412.6,
+      "kwh_per_1m_out_tokens": 0.8599,
+      "lens1_pure_electricity_usd_per_1m_out": {
+        "US_avg": 0.1462,
+        "TW_JP": 0.1118,
+        "DE_CA": 0.3439
+      },
+      "lens2_monthly_with_amort_and_idle_tax": [
+        {
+          "active_hours_per_day": 1,
+          "idle_pct": 95.8,
+          "monthly_out_m_tokens_at_100pct_decode": 14.4,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 2.1,
+              "elec_idle_tax_usd_mo": 5.28,
+              "total_usd_mo": 46.27,
+              "effective_usd_per_1m_out_30pct_duty": 10.715,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 77.12,
+                "DeepSeek-V4.1-Flash (Peak)": 38.56,
+                "OpenAI GPT-5": 4.63,
+                "Claude Sonnet 4.6": 3.08
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 1.61,
+              "elec_idle_tax_usd_mo": 4.04,
+              "total_usd_mo": 44.53,
+              "effective_usd_per_1m_out_30pct_duty": 10.312,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 74.22,
+                "DeepSeek-V4.1-Flash (Peak)": 37.11,
+                "OpenAI GPT-5": 4.45,
+                "Claude Sonnet 4.6": 2.97
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 4.95,
+              "elec_idle_tax_usd_mo": 12.42,
+              "total_usd_mo": 56.26,
+              "effective_usd_per_1m_out_30pct_duty": 13.027,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 93.77,
+                "DeepSeek-V4.1-Flash (Peak)": 46.88,
+                "OpenAI GPT-5": 5.63,
+                "Claude Sonnet 4.6": 3.75
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 4,
+          "idle_pct": 83.3,
+          "monthly_out_m_tokens_at_100pct_decode": 57.58,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 8.42,
+              "elec_idle_tax_usd_mo": 4.59,
+              "total_usd_mo": 51.9,
+              "effective_usd_per_1m_out_30pct_duty": 3.004,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 86.49,
+                "DeepSeek-V4.1-Flash (Peak)": 43.25,
+                "OpenAI GPT-5": 5.19,
+                "Claude Sonnet 4.6": 3.46
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 6.44,
+              "elec_idle_tax_usd_mo": 3.51,
+              "total_usd_mo": 48.84,
+              "effective_usd_per_1m_out_30pct_duty": 2.827,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 81.39,
+                "DeepSeek-V4.1-Flash (Peak)": 40.7,
+                "OpenAI GPT-5": 4.88,
+                "Claude Sonnet 4.6": 3.26
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 19.8,
+              "elec_idle_tax_usd_mo": 10.8,
+              "total_usd_mo": 69.49,
+              "effective_usd_per_1m_out_30pct_duty": 4.023,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 115.82,
+                "DeepSeek-V4.1-Flash (Peak)": 57.91,
+                "OpenAI GPT-5": 6.95,
+                "Claude Sonnet 4.6": 4.63
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 12,
+          "idle_pct": 50.0,
+          "monthly_out_m_tokens_at_100pct_decode": 172.74,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 25.25,
+              "elec_idle_tax_usd_mo": 2.75,
+              "total_usd_mo": 66.89,
+              "effective_usd_per_1m_out_30pct_duty": 1.291,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 111.49,
+                "DeepSeek-V4.1-Flash (Peak)": 55.75,
+                "OpenAI GPT-5": 6.69,
+                "Claude Sonnet 4.6": 4.46
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 19.31,
+              "elec_idle_tax_usd_mo": 2.11,
+              "total_usd_mo": 60.3,
+              "effective_usd_per_1m_out_30pct_duty": 1.164,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 100.51,
+                "DeepSeek-V4.1-Flash (Peak)": 50.25,
+                "OpenAI GPT-5": 6.03,
+                "Claude Sonnet 4.6": 4.02
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 59.41,
+              "elec_idle_tax_usd_mo": 6.48,
+              "total_usd_mo": 104.78,
+              "effective_usd_per_1m_out_30pct_duty": 2.022,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 174.64,
+                "DeepSeek-V4.1-Flash (Peak)": 87.32,
+                "OpenAI GPT-5": 10.48,
+                "Claude Sonnet 4.6": 6.99
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 24,
+          "idle_pct": 0.0,
+          "monthly_out_m_tokens_at_100pct_decode": 345.49,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 50.5,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 89.39,
+              "effective_usd_per_1m_out_30pct_duty": 0.862,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 148.99,
+                "DeepSeek-V4.1-Flash (Peak)": 74.49,
+                "OpenAI GPT-5": 8.94,
+                "Claude Sonnet 4.6": 5.96
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 38.62,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 77.51,
+              "effective_usd_per_1m_out_30pct_duty": 0.748,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 129.18,
+                "DeepSeek-V4.1-Flash (Peak)": 64.59,
+                "OpenAI GPT-5": 7.75,
+                "Claude Sonnet 4.6": 5.17
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 118.83,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 157.72,
+              "effective_usd_per_1m_out_30pct_duty": 1.522,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 262.86,
+                "DeepSeek-V4.1-Flash (Peak)": 131.43,
+                "OpenAI GPT-5": 15.77,
+                "Claude Sonnet 4.6": 10.51
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "NemoChonk-95B-A7B -ub 512 + MTP (1x 3090)",
+      "gpu_count": 1,
+      "measured_tg_tps": 52.08,
+      "measured_gpu_power_w": 254.6,
+      "total_wall_active_w": 339.6,
+      "kwh_per_1m_out_tokens": 1.8113,
+      "lens1_pure_electricity_usd_per_1m_out": {
+        "US_avg": 0.3079,
+        "TW_JP": 0.2355,
+        "DE_CA": 0.7245
+      },
+      "lens2_monthly_with_amort_and_idle_tax": [
+        {
+          "active_hours_per_day": 1,
+          "idle_pct": 95.8,
+          "monthly_out_m_tokens_at_100pct_decode": 5.62,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 1.73,
+              "elec_idle_tax_usd_mo": 5.28,
+              "total_usd_mo": 45.9,
+              "effective_usd_per_1m_out_30pct_duty": 27.201,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 76.5,
+                "DeepSeek-V4.1-Flash (Peak)": 38.25,
+                "OpenAI GPT-5": 4.59,
+                "Claude Sonnet 4.6": 3.06
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 1.32,
+              "elec_idle_tax_usd_mo": 4.04,
+              "total_usd_mo": 44.25,
+              "effective_usd_per_1m_out_30pct_duty": 26.224,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 73.75,
+                "DeepSeek-V4.1-Flash (Peak)": 36.87,
+                "OpenAI GPT-5": 4.42,
+                "Claude Sonnet 4.6": 2.95
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 4.08,
+              "elec_idle_tax_usd_mo": 12.42,
+              "total_usd_mo": 55.38,
+              "effective_usd_per_1m_out_30pct_duty": 32.822,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 92.31,
+                "DeepSeek-V4.1-Flash (Peak)": 46.15,
+                "OpenAI GPT-5": 5.54,
+                "Claude Sonnet 4.6": 3.69
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 4,
+          "idle_pct": 83.3,
+          "monthly_out_m_tokens_at_100pct_decode": 22.5,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 6.93,
+              "elec_idle_tax_usd_mo": 4.59,
+              "total_usd_mo": 50.41,
+              "effective_usd_per_1m_out_30pct_duty": 7.468,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 84.01,
+                "DeepSeek-V4.1-Flash (Peak)": 42.01,
+                "OpenAI GPT-5": 5.04,
+                "Claude Sonnet 4.6": 3.36
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 5.3,
+              "elec_idle_tax_usd_mo": 3.51,
+              "total_usd_mo": 47.7,
+              "effective_usd_per_1m_out_30pct_duty": 7.067,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 79.49,
+                "DeepSeek-V4.1-Flash (Peak)": 39.75,
+                "OpenAI GPT-5": 4.77,
+                "Claude Sonnet 4.6": 3.18
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 16.3,
+              "elec_idle_tax_usd_mo": 10.8,
+              "total_usd_mo": 65.99,
+              "effective_usd_per_1m_out_30pct_duty": 9.777,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 109.98,
+                "DeepSeek-V4.1-Flash (Peak)": 54.99,
+                "OpenAI GPT-5": 6.6,
+                "Claude Sonnet 4.6": 4.4
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 12,
+          "idle_pct": 50.0,
+          "monthly_out_m_tokens_at_100pct_decode": 67.5,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 20.78,
+              "elec_idle_tax_usd_mo": 2.75,
+              "total_usd_mo": 62.43,
+              "effective_usd_per_1m_out_30pct_duty": 3.083,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 104.04,
+                "DeepSeek-V4.1-Flash (Peak)": 52.02,
+                "OpenAI GPT-5": 6.24,
+                "Claude Sonnet 4.6": 4.16
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 15.89,
+              "elec_idle_tax_usd_mo": 2.11,
+              "total_usd_mo": 56.89,
+              "effective_usd_per_1m_out_30pct_duty": 2.809,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 94.81,
+                "DeepSeek-V4.1-Flash (Peak)": 47.41,
+                "OpenAI GPT-5": 5.69,
+                "Claude Sonnet 4.6": 3.79
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 48.9,
+              "elec_idle_tax_usd_mo": 6.48,
+              "total_usd_mo": 94.27,
+              "effective_usd_per_1m_out_30pct_duty": 4.656,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 157.12,
+                "DeepSeek-V4.1-Flash (Peak)": 78.56,
+                "OpenAI GPT-5": 9.43,
+                "Claude Sonnet 4.6": 6.28
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 24,
+          "idle_pct": 0.0,
+          "monthly_out_m_tokens_at_100pct_decode": 134.99,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 41.57,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 80.46,
+              "effective_usd_per_1m_out_30pct_duty": 1.987,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 134.09,
+                "DeepSeek-V4.1-Flash (Peak)": 67.05,
+                "OpenAI GPT-5": 8.05,
+                "Claude Sonnet 4.6": 5.36
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 31.79,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 70.68,
+              "effective_usd_per_1m_out_30pct_duty": 1.745,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 117.79,
+                "DeepSeek-V4.1-Flash (Peak)": 58.9,
+                "OpenAI GPT-5": 7.07,
+                "Claude Sonnet 4.6": 4.71
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 97.8,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 136.69,
+              "effective_usd_per_1m_out_30pct_duty": 3.375,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 227.82,
+                "DeepSeek-V4.1-Flash (Peak)": 113.91,
+                "OpenAI GPT-5": 13.67,
+                "Claude Sonnet 4.6": 9.11
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "NemoChonk-95B-A7B -ub 512 + Ludicrous (1x 3090)",
+      "gpu_count": 1,
+      "measured_tg_tps": 78.06,
+      "measured_gpu_power_w": 277.9,
+      "total_wall_active_w": 362.9,
+      "kwh_per_1m_out_tokens": 1.2914,
+      "lens1_pure_electricity_usd_per_1m_out": {
+        "US_avg": 0.2195,
+        "TW_JP": 0.1679,
+        "DE_CA": 0.5166
+      },
+      "lens2_monthly_with_amort_and_idle_tax": [
+        {
+          "active_hours_per_day": 1,
+          "idle_pct": 95.8,
+          "monthly_out_m_tokens_at_100pct_decode": 8.43,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 1.85,
+              "elec_idle_tax_usd_mo": 5.28,
+              "total_usd_mo": 46.02,
+              "effective_usd_per_1m_out_30pct_duty": 18.195,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 76.7,
+                "DeepSeek-V4.1-Flash (Peak)": 38.35,
+                "OpenAI GPT-5": 4.6,
+                "Claude Sonnet 4.6": 3.07
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 1.42,
+              "elec_idle_tax_usd_mo": 4.04,
+              "total_usd_mo": 44.34,
+              "effective_usd_per_1m_out_30pct_duty": 17.532,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 73.9,
+                "DeepSeek-V4.1-Flash (Peak)": 36.95,
+                "OpenAI GPT-5": 4.43,
+                "Claude Sonnet 4.6": 2.96
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 4.35,
+              "elec_idle_tax_usd_mo": 12.42,
+              "total_usd_mo": 55.66,
+              "effective_usd_per_1m_out_30pct_duty": 22.009,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 92.77,
+                "DeepSeek-V4.1-Flash (Peak)": 46.39,
+                "OpenAI GPT-5": 5.57,
+                "Claude Sonnet 4.6": 3.71
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 4,
+          "idle_pct": 83.3,
+          "monthly_out_m_tokens_at_100pct_decode": 33.72,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 7.4,
+              "elec_idle_tax_usd_mo": 4.59,
+              "total_usd_mo": 50.88,
+              "effective_usd_per_1m_out_30pct_duty": 5.03,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 84.8,
+                "DeepSeek-V4.1-Flash (Peak)": 42.4,
+                "OpenAI GPT-5": 5.09,
+                "Claude Sonnet 4.6": 3.39
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 5.66,
+              "elec_idle_tax_usd_mo": 3.51,
+              "total_usd_mo": 48.06,
+              "effective_usd_per_1m_out_30pct_duty": 4.751,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 80.1,
+                "DeepSeek-V4.1-Flash (Peak)": 40.05,
+                "OpenAI GPT-5": 4.81,
+                "Claude Sonnet 4.6": 3.2
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 17.42,
+              "elec_idle_tax_usd_mo": 10.8,
+              "total_usd_mo": 67.11,
+              "effective_usd_per_1m_out_30pct_duty": 6.633,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 111.85,
+                "DeepSeek-V4.1-Flash (Peak)": 55.92,
+                "OpenAI GPT-5": 6.71,
+                "Claude Sonnet 4.6": 4.47
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 12,
+          "idle_pct": 50.0,
+          "monthly_out_m_tokens_at_100pct_decode": 101.17,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 22.21,
+              "elec_idle_tax_usd_mo": 2.75,
+              "total_usd_mo": 63.85,
+              "effective_usd_per_1m_out_30pct_duty": 2.104,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 106.42,
+                "DeepSeek-V4.1-Flash (Peak)": 53.21,
+                "OpenAI GPT-5": 6.39,
+                "Claude Sonnet 4.6": 4.26
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 16.98,
+              "elec_idle_tax_usd_mo": 2.11,
+              "total_usd_mo": 57.98,
+              "effective_usd_per_1m_out_30pct_duty": 1.91,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 96.63,
+                "DeepSeek-V4.1-Flash (Peak)": 48.32,
+                "OpenAI GPT-5": 5.8,
+                "Claude Sonnet 4.6": 3.87
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 52.26,
+              "elec_idle_tax_usd_mo": 6.48,
+              "total_usd_mo": 97.63,
+              "effective_usd_per_1m_out_30pct_duty": 3.217,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 162.71,
+                "DeepSeek-V4.1-Flash (Peak)": 81.36,
+                "OpenAI GPT-5": 9.76,
+                "Claude Sonnet 4.6": 6.51
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 24,
+          "idle_pct": 0.0,
+          "monthly_out_m_tokens_at_100pct_decode": 202.33,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 44.42,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 83.31,
+              "effective_usd_per_1m_out_30pct_duty": 1.372,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 138.85,
+                "DeepSeek-V4.1-Flash (Peak)": 69.42,
+                "OpenAI GPT-5": 8.33,
+                "Claude Sonnet 4.6": 5.55
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 33.97,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 72.86,
+              "effective_usd_per_1m_out_30pct_duty": 1.2,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 121.43,
+                "DeepSeek-V4.1-Flash (Peak)": 60.71,
+                "OpenAI GPT-5": 7.29,
+                "Claude Sonnet 4.6": 4.86
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 104.52,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 143.4,
+              "effective_usd_per_1m_out_30pct_duty": 2.363,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 239.01,
+                "DeepSeek-V4.1-Flash (Peak)": 119.5,
+                "OpenAI GPT-5": 14.34,
+                "Claude Sonnet 4.6": 9.56
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "NemoChonk-95B-A7B Default No-MTP (1x 3090)",
+      "gpu_count": 1,
+      "measured_tg_tps": 65.47,
+      "measured_gpu_power_w": 317.2,
+      "total_wall_active_w": 402.2,
+      "kwh_per_1m_out_tokens": 1.7065,
+      "lens1_pure_electricity_usd_per_1m_out": {
+        "US_avg": 0.2901,
+        "TW_JP": 0.2218,
+        "DE_CA": 0.6826
+      },
+      "lens2_monthly_with_amort_and_idle_tax": [
+        {
+          "active_hours_per_day": 1,
+          "idle_pct": 95.8,
+          "monthly_out_m_tokens_at_100pct_decode": 7.07,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 2.05,
+              "elec_idle_tax_usd_mo": 5.28,
+              "total_usd_mo": 46.22,
+              "effective_usd_per_1m_out_30pct_duty": 21.789,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 77.03,
+                "DeepSeek-V4.1-Flash (Peak)": 38.52,
+                "OpenAI GPT-5": 4.62,
+                "Claude Sonnet 4.6": 3.08
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 1.57,
+              "elec_idle_tax_usd_mo": 4.04,
+              "total_usd_mo": 44.49,
+              "effective_usd_per_1m_out_30pct_duty": 20.976,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 74.16,
+                "DeepSeek-V4.1-Flash (Peak)": 37.08,
+                "OpenAI GPT-5": 4.45,
+                "Claude Sonnet 4.6": 2.97
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 4.83,
+              "elec_idle_tax_usd_mo": 12.42,
+              "total_usd_mo": 56.14,
+              "effective_usd_per_1m_out_30pct_duty": 26.464,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 93.56,
+                "DeepSeek-V4.1-Flash (Peak)": 46.78,
+                "OpenAI GPT-5": 5.61,
+                "Claude Sonnet 4.6": 3.74
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 4,
+          "idle_pct": 83.3,
+          "monthly_out_m_tokens_at_100pct_decode": 28.28,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 8.2,
+              "elec_idle_tax_usd_mo": 4.59,
+              "total_usd_mo": 51.68,
+              "effective_usd_per_1m_out_30pct_duty": 6.091,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 86.14,
+                "DeepSeek-V4.1-Flash (Peak)": 43.07,
+                "OpenAI GPT-5": 5.17,
+                "Claude Sonnet 4.6": 3.45
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 6.27,
+              "elec_idle_tax_usd_mo": 3.51,
+              "total_usd_mo": 48.67,
+              "effective_usd_per_1m_out_30pct_duty": 5.736,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 81.12,
+                "DeepSeek-V4.1-Flash (Peak)": 40.56,
+                "OpenAI GPT-5": 4.87,
+                "Claude Sonnet 4.6": 3.24
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 19.31,
+              "elec_idle_tax_usd_mo": 10.8,
+              "total_usd_mo": 68.99,
+              "effective_usd_per_1m_out_30pct_duty": 8.131,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 114.99,
+                "DeepSeek-V4.1-Flash (Peak)": 57.5,
+                "OpenAI GPT-5": 6.9,
+                "Claude Sonnet 4.6": 4.6
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 12,
+          "idle_pct": 50.0,
+          "monthly_out_m_tokens_at_100pct_decode": 84.85,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 24.61,
+              "elec_idle_tax_usd_mo": 2.75,
+              "total_usd_mo": 66.26,
+              "effective_usd_per_1m_out_30pct_duty": 2.603,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 110.43,
+                "DeepSeek-V4.1-Flash (Peak)": 55.21,
+                "OpenAI GPT-5": 6.63,
+                "Claude Sonnet 4.6": 4.42
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 18.82,
+              "elec_idle_tax_usd_mo": 2.11,
+              "total_usd_mo": 59.82,
+              "effective_usd_per_1m_out_30pct_duty": 2.35,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 99.7,
+                "DeepSeek-V4.1-Flash (Peak)": 49.85,
+                "OpenAI GPT-5": 5.98,
+                "Claude Sonnet 4.6": 3.99
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 57.92,
+              "elec_idle_tax_usd_mo": 6.48,
+              "total_usd_mo": 103.29,
+              "effective_usd_per_1m_out_30pct_duty": 4.058,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 172.14,
+                "DeepSeek-V4.1-Flash (Peak)": 86.07,
+                "OpenAI GPT-5": 10.33,
+                "Claude Sonnet 4.6": 6.89
+              }
+            }
+          }
+        },
+        {
+          "active_hours_per_day": 24,
+          "idle_pct": 0.0,
+          "monthly_out_m_tokens_at_100pct_decode": 169.7,
+          "amort_usd_mo": 38.89,
+          "by_region": {
+            "US_avg": {
+              "elec_active_usd_mo": 49.23,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 88.12,
+              "effective_usd_per_1m_out_30pct_duty": 1.731,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 146.86,
+                "DeepSeek-V4.1-Flash (Peak)": 73.43,
+                "OpenAI GPT-5": 8.81,
+                "Claude Sonnet 4.6": 5.87
+              }
+            },
+            "TW_JP": {
+              "elec_active_usd_mo": 37.65,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 76.53,
+              "effective_usd_per_1m_out_30pct_duty": 1.503,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 127.56,
+                "DeepSeek-V4.1-Flash (Peak)": 63.78,
+                "OpenAI GPT-5": 7.65,
+                "Claude Sonnet 4.6": 5.1
+              }
+            },
+            "DE_CA": {
+              "elec_active_usd_mo": 115.83,
+              "elec_idle_tax_usd_mo": 0.0,
+              "total_usd_mo": 154.72,
+              "effective_usd_per_1m_out_30pct_duty": 3.039,
+              "breakeven_m_out_tokens_vs_api": {
+                "DeepSeek-V4.1-Flash (Off-Peak)": 257.87,
+                "DeepSeek-V4.1-Flash (Peak)": 128.94,
+                "OpenAI GPT-5": 15.47,
+                "Claude Sonnet 4.6": 10.31
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

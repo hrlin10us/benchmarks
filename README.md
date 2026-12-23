@@ -12,6 +12,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP04** | MiniMax H3 + pi-H3 1.5 on RTX 3090: 72 Clips, DWD vs VAE & 54.9s INT8 Sol-Attn | Single RTX 3090 (24GB, `sm_86`) | [`ep04-pi-h3-rtx3090/`](./ep04-pi-h3-rtx3090/) | [Watch EP04 (4K · Premieres 2026-12-19)](https://youtu.be/KTyrbi0HRQM) |
 | **EP05** | Qwen4-35B-A3B on RTX 3090: 211 tok/s, 256K Context & Why SGLang Broke (69 Real Tests) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep05-qwen4-35b-a3b-rtx3090/`](./ep05-qwen4-35b-a3b-rtx3090/) | [Watch EP05 (4K · Premieres 2026-12-21)](https://youtu.be/EF4X2RIiwqA) |
 | **EP06** | Tela Dev Rematch: 33.9s MiniMax H3 (`--spectral`) & Ideogram 4.6 in 3.7GB VRAM vs ComfyUI v0.49 (93 Runs) | Single RTX 3090 (24GB, 330W Cap) | [`ep06-tela-v0523-ideogram46-rtx3090/`](./ep06-tela-v0523-ideogram46-rtx3090/) | [Watch EP06 (4K · Premieres 2026-12-23)](https://youtu.be/TtIVp6qXhS4) |
+| **EP07** | Meta Muse-Glimmer-1.5-30B vs Qwen4-35B-A3B vs Mistral NemoChonk-95B: Real 512K, 1M & One-Flag 6.2× Coding Comeback (35 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep07-glimmer15-qwen4-nemochonk95b-rtx3090/`](./ep07-glimmer15-qwen4-nemochonk95b-rtx3090/) | *Premieres 2026-12-25 (4K)* |
 
 ## Verification Policy
 - **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).
