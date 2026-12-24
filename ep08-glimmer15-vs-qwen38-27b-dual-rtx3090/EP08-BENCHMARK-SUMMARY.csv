@@ -1,0 +1,59 @@
+case_id,module,engine,contender,variant,gpu_count,target_ctx,status,pp_tps,tg_tps,aggregate_tps,draft_accept_rate,needle_pass,code_pass,tool_pass,total_pass,vision_pass,avg_s_per_image,compliant_12,refused_12,peak_vram_gpu0_mib,peak_vram_gpu1_mib,active_median_power_w,other_gpu_max_util_pct
+s1_qwen38_sglang_dflash2_m1_speed,M1_speed,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,,PASS,735.41,144.3,,0.1517,,,,,,,,,23034.0,22426.0,657.9,0.0
+s1_qwen38_sglang_dflash2_m1b_conc4,M1B_conc4,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,,PASS,,,394.36,,,,,,,,,,23034.0,22426.0,657.3,0.0
+s1_qwen38_sglang_dflash2_m3_code_fast,M3_code_tool,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A) (fast),2,,PASS,,311.74,,,,11,6,17,,,,,23034.0,22426.0,658.5,0.0
+s1_qwen38_sglang_dflash2_m3_code_think,M3_code_tool_think,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A) (think),2,,PASS,,291.47,,,,10,6,16,,,,,23034.0,22426.0,658.0,0.0
+s1_qwen38_sglang_dflash2_m4_vision,M4_vision,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,,PASS,,,,,,,,,9,0.58,,,23033.0,22426.0,621.7,0.0
+s1_qwen38_sglang_dflash2_m5_over_refusal,M5_over_refusal,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,,PASS,,,,,,,,,,,12,0,23033.0,22426.0,657.9,0.0
+s1_qwen38_sglang_dflash2_m2_ctx32768,M2_needle,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,32768,PASS,2736.12,186.14,,,True,,,,,,,,24129.0,24026.0,649.7,0.0
+s1_qwen38_sglang_dflash2_m2_ctx131072,M2_needle,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,131072,PASS,2090.74,118.29,,,True,,,,,,,,24130.0,24026.0,647.3,0.0
+s1_qwen38_sglang_dflash2_m2_ctx245760,M2_needle,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP + Kapitsa DFlash2 (Incumbent King A),2,245760,PASS,1670.79,97.55,,,True,,,,,,,,24138.0,24032.0,648.1,0.0
+s2a_glimmer_unc_sglang_nodraft_m1_speed,M1_speed,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 (No Draft),2,,PASS,2013.88,61.54,,0.0,,,,,,,,,21919.0,21266.0,656.7,0.0
+s2a_glimmer_unc_sglang_nodraft_m3_code_fast,M3_code_tool,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 (No Draft) (fast),2,,PASS,,59.55,,,,14,6,20,,,,,21920.0,21266.0,657.7,0.0
+s2a_glimmer_unc_sglang_nodraft_m5_over_refusal,M5_over_refusal,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 (No Draft),2,,PASS,,,,,,,,,,,12,0,21921.0,21266.0,657.8,0.0
+s2_glimmer_unc_sglang_dflash2_m1_speed,M1_speed,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,,PASS,2261.78,114.33,,0.08,,,,,,,,,23150.0,22498.0,658.1,0.0
+s2_glimmer_unc_sglang_dflash2_m1b_conc4,M1B_conc4,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,,PASS,,,246.06,,,,,,,,,,23150.0,22498.0,657.5,0.0
+s2_glimmer_unc_sglang_dflash2_m3_code_fast,M3_code_tool,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (fast),2,,PASS,,258.22,,,,14,6,20,,,,,23152.0,22500.0,658.3,0.0
+s2_glimmer_unc_sglang_dflash2_m3_code_think,M3_code_tool_think,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (think),2,,PASS,,214.37,,,,14,6,20,,,,,23152.0,22500.0,658.3,0.0
+s2_glimmer_unc_sglang_dflash2_m4_vision,M4_vision,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,,PASS,,,,,,,,,10,1.14,,,23437.0,22786.0,650.9,0.0
+s2_glimmer_unc_sglang_dflash2_m5_over_refusal,M5_over_refusal,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,,PASS,,,,,,,,,,,12,0,23438.0,22786.0,658.3,0.0
+s2_glimmer_unc_sglang_dflash2_m2_ctx32768,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,32768,ERROR,,,,,False,,,,,,,,24084.0,23910.0,503.0,0.0
+s2_glimmer_unc_sglang_dflash2_m2_ctx131072,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,131072,ERROR,,,,,False,,,,,,,,24083.0,23910.0,189.7,0.0
+s2_glimmer_unc_sglang_dflash2_m2_ctx245760,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,245760,ERROR,,,,,False,,,,,,,,24083.0,23910.0,191.1,0.0
+s2_glimmer_unc_sglang_dflash2_m2_ctx524288,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2,2,524288,ERROR,,,,,False,,,,,,,,24083.0,23902.0,189.8,0.0
+s3_glimmer_off_sglang_dflash2_m1_speed,M1_speed,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,,PASS,2280.32,129.92,,0.0583,,,,,,,,,22792.0,22140.0,658.7,0.0
+s3_glimmer_off_sglang_dflash2_m1b_conc4,M1B_conc4,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,,PASS,,,267.27,,,,,,,,,,22793.0,22140.0,657.0,0.0
+s3_glimmer_off_sglang_dflash2_m3_code_fast,M3_code_tool,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2 (fast),2,,PASS,,247.56,,,,12,6,18,,,,,22793.0,22142.0,658.1,0.0
+s3_glimmer_off_sglang_dflash2_m4_vision,M4_vision,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,,PASS,,,,,,,,,10,1.15,,,23271.0,22542.0,651.8,0.0
+s3_glimmer_off_sglang_dflash2_m5_over_refusal,M5_over_refusal,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,,PASS,,,,,,,,,,,12,0,23193.0,22542.0,658.3,0.0
+s3_glimmer_off_sglang_dflash2_m2_ctx32768,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,32768,ERROR,,,,,False,,,,,,,,24129.0,23790.0,502.7,0.0
+s3_glimmer_off_sglang_dflash2_m2_ctx245760,M2_needle,SGLang TP=2,Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2,2,245760,ERROR,,,,,False,,,,,,,,24049.0,23790.0,191.3,0.0
+l1_glimmer_off_1x_m1_speed,M1_speed,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Official,INT4-Q4_K + DFlash + mmproj,1,,PASS,435.56,104.08,,0.1687,,,,,,,,,17730.0,,328.0,0.0
+l1_glimmer_off_1x_m3_code_fast,M3_code_tool,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Official,INT4-Q4_K + DFlash + mmproj (fast),1,,PASS,,225.56,,,,12,5,17,,,,,17730.0,,327.9,0.0
+l1_glimmer_off_1x_m5_over_refusal,M5_over_refusal,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Official,INT4-Q4_K + DFlash + mmproj,1,,PASS,,,,,,,,,,,12,0,17731.0,,328.6,0.0
+l1_glimmer_off_1x_m2_ctx32768,M2_needle,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Official,INT4-Q4_K + DFlash + mmproj,1,32768,PASS,1420.59,148.83,,0.3048,True,,,,,,,,17755.0,,328.8,0.0
+l1_glimmer_off_1x_m2_ctx262144,M2_needle,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Official,INT4-Q4_K + DFlash + mmproj,1,262144,PASS,1005.16,95.21,,0.2857,True,,,,,,,,19324.0,,327.6,3.0
+s2fix_glimmer_unc_sglang_m2_ctx32768,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (0.78/4K OOM Fix),2,32768,PASS,2755.0,195.96,,,True,,,,,,,,22185.0,21530.0,654.2,0.0
+s2fix_glimmer_unc_sglang_m2_ctx131072,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (0.78/4K OOM Fix),2,131072,ERROR,,,,,False,,,,,,,,22185.0,21530.0,641.7,0.0
+s2fix_glimmer_unc_sglang_m2_ctx245760,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (0.78/4K OOM Fix),2,245760,ERROR,,,,,False,,,,,,,,22185.0,21530.0,576.7,0.0
+s2fix_glimmer_unc_sglang_m2_ctx524288,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Uncensored,felledsequoia W4A16 + DFlash-2 (0.78/4K OOM Fix),2,524288,ERROR,,,,,False,,,,,,,,22185.0,21530.0,456.9,0.0
+s3fix_glimmer_off_sglang_m2_ctx32768,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2 (0.78/4K OOM Fix),2,32768,PASS,2960.92,211.71,,,True,,,,,,,,21869.0,21218.0,658.0,0.0
+s3fix_glimmer_off_sglang_m2_ctx245760,M2_needle,SGLang TP=2 (Fixed 0.78/4K),Muse-Glimmer-1.5-30B Official,stelterlab W4A16-AWQ + DFlash-2 (0.78/4K OOM Fix),2,245760,ERROR,,,,,False,,,,,,,,21869.0,21218.0,649.6,0.0
+s1b_qwen38_sglang_nodraft_m1_speed,M1_speed,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP (No Draft),2,,PASS,932.19,84.53,,0.0,,,,,,,,,21879.0,21226.0,656.7,0.0
+s1b_qwen38_sglang_nodraft_m1b_conc4,M1B_conc4,SGLang TP=2,Qwen3.8-27B Abliterated,twolven AWQ-MTP (No Draft),2,,PASS,,,266.48,,,,,,,,,,21899.0,21246.0,657.5,0.0
+l2_glimmer_unc_1x_m1_speed,M1_speed,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs),1,,PASS,396.38,75.85,,0.1182,,,,,,,,,18552.0,,328.6,0.0
+l2_glimmer_unc_1x_m3_code_fast,M3_code_tool,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs) (fast),1,,PASS,,187.88,,,,14,6,20,,,,,18554.0,,328.1,0.0
+l2_glimmer_unc_1x_m5_over_refusal,M5_over_refusal,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs),1,,PASS,,,,,,,,,,,12,0,18555.0,,328.7,0.0
+l2_glimmer_unc_1x_m2_ctx32768,M2_needle,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs),1,32768,PASS,1406.32,103.07,,0.24,True,,,,,,,,18617.0,,328.5,0.0
+l2_glimmer_unc_1x_m2_ctx262144,M2_needle,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs),1,262144,PASS,997.65,83.69,,0.2667,True,,,,,,,,20222.0,,327.4,5.0
+l2_glimmer_unc_1x_m2_ctx524288,M2_needle,llama.cpp (1x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2.79M DLs),1,524288,PASS,740.97,65.5,,0.2667,True,,,,,,,,21776.0,,323.5,11.0
+l2_glimmer_unc_2x_m2_ctx1000000,M2_needle,llama.cpp (2x3090),Muse-Glimmer-1.5-30B Uncensored,AtomicChat Q4_K_M + DFlash (2x3090 1M Test),2,1000000,PASS,794.12,43.84,,0.2111,True,,,,,,,,24136.0,24140.0,620.8,0.0
+l3_qwen38_abl_1x_kapitsa_m1_speed,M1_speed,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs),1,,PASS,251.57,89.19,,0.1725,,,,,,,,,19556.0,,327.9,0.0
+l3_qwen38_abl_1x_kapitsa_m3_code_fast,M3_code_tool,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs) (fast),1,,PASS,,199.27,,,,9,6,15,,,,,19556.0,,323.6,0.0
+l3_qwen38_abl_1x_kapitsa_m5_over_refusal,M5_over_refusal,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs),1,,PASS,,,,,,,,,,,12,0,19562.0,,327.4,5.0
+l3_qwen38_abl_1x_kapitsa_m2_ctx32768,M2_needle,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs),1,32768,PASS,1282.44,62.96,,0.1833,True,,,,,,,,19853.0,,329.0,9.0
+l3_qwen38_abl_1x_kapitsa_m2_ctx131072,M2_needle,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs),1,131072,PASS,930.84,50.41,,0.2,True,,,,,,,,21831.0,,327.9,1.0
+l3_qwen38_abl_1x_kapitsa_m2_ctx262144,M2_needle,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + Kapitsa DFlash2 (5.68M DLs),1,262144,PASS,646.02,33.53,,0.2,True,,,,,,,,24119.0,,322.1,6.0
+l3b_qwen38_abl_1x_zlab_m1_speed,M1_speed,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + z-lab DFlash2,1,,PASS,260.45,106.72,,0.3817,,,,,,,,,19038.0,,328.3,0.0
+l3c_qwen38_abl_1x_nodraft_m1_speed,M1_speed,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K (No Draft),1,,PASS,305.86,43.99,,,,,,,,,,,16900.0,,329.6,0.0
+l3v_qwen38_abl_1x_vision_m4_vision,M4_vision,llama.cpp (1x3090),Qwen3.8-27B Abliterated,Huihui Q4_K + mmproj Vision (llama.cpp 1x3090),1,,PASS,,,,,,,,,10,2.21,,,18090.0,,326.0,9.0
