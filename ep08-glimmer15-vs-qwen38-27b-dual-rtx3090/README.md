@@ -1,7 +1,7 @@
 # EP08 — Muse Glimmer 1.5 vs Qwen 3.8 27B on Dual RTX 3090: Same Engine, Abliterated & Vision Test
 
 > **Channel**: [The Load Test (@theloadtest)](https://www.youtube.com/@theloadtest)  
-> **YouTube Episode**: *Premieres 2026-12-27 02:00 JST / 12/26 12:00 PM EST (link added upon upload)*  
+> **YouTube Episode**: [Watch EP08 in 4K (Premieres 2026-12-27 02:00 JST / 12/26 12:00 PM EST)](https://youtu.be/8qlAyS_5zkQ)  
 > **Test Date**: 2026-12-24 (JST)  
 > **Hardware**: Dual **NVIDIA GeForce RTX 3090 (24 GB × 2 = 48 GB VRAM)** full `450W + 450W` with `NV4` 4-lane NVLink · Intel Core Ultra 7 270K Plus (24C) · `96 GB` DDR5 RAM · `1Hz nvidia-smi` telemetry on both GPUs  
 > **Engines**: Track 1 `SGLang` (`301a3efab6`, TP=2, W4A16 Marlin, FP8 KV, HiCache, DP Vision, BF16 DFlash-2) · Track 2 `llama.cpp v1.2.0` (`e09483c`, NCCL, Hybrid SWA Q4_1/FP16, DFlash-2)
