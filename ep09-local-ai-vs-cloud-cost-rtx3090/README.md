@@ -1,5 +1,8 @@
 # EP09 — Local AI vs Cloud API Cost (2027): 78 Real Dual RTX 3090 1Hz Power & FinOps Benchmarks
 
+> **Channel**: [The Load Test (@theloadtest)](https://www.youtube.com/@theloadtest)
+> **YouTube Episode**: [Watch EP09 in 4K (Premieres 2026-12-29 02:00 JST / 12/28 12:00 PM EST)](https://youtu.be/7DQcGDnhqmE)
+
 Full reproducible evidence package for **The Load Test — Episode 09**: **78 isolated & dual-GPU hardware runs** across **5 power limits (`200W / 250W / 300W / 350W / 450W`)**, **4 distinct AI workloads**, **3 real Idle Compute Tax states**, and **1,543 rows of 1Hz `nvidia-smi` telemetry** (power, VRAM, temperature, core clock).
 
 ## Hardware & Transparency Disclosure

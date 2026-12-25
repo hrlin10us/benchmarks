@@ -14,6 +14,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP06** | Tela Dev Rematch: 33.9s MiniMax H3 (`--spectral`) & Ideogram 4.6 in 3.7GB VRAM vs ComfyUI v0.49 (93 Runs) | Single RTX 3090 (24GB, 330W Cap) | [`ep06-tela-v0523-ideogram46-rtx3090/`](./ep06-tela-v0523-ideogram46-rtx3090/) | [Watch EP06 (4K · Premieres 2026-12-23)](https://youtu.be/TtIVp6qXhS4) |
 | **EP07** | Meta Muse-Glimmer-1.5-30B vs Qwen4-35B-A3B vs Mistral NemoChonk-95B: Real 512K, 1M & One-Flag 6.2× Coding Comeback (35 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep07-glimmer15-qwen4-nemochonk95b-rtx3090/`](./ep07-glimmer15-qwen4-nemochonk95b-rtx3090/) | [Watch EP07 (4K · Premieres 2026-12-25)](https://youtu.be/JIRxqKXp90E) |
 | **EP08** | Muse Glimmer 1.5 vs Qwen 3.8 27B on Dual RTX 3090: Same Engine, Abliterated & Vision Test (58 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/`](./ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/) | [Watch EP08 (4K · Premieres 2026-12-27)](https://youtu.be/8qlAyS_5zkQ) |
+| **EP09** | Local AI vs Cloud API Cost (2027): Dual RTX 3090 Power Bill vs Claude, GPT-6 & DeepSeek (78 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink · 200W–450W) | [`ep09-local-ai-vs-cloud-cost-rtx3090/`](./ep09-local-ai-vs-cloud-cost-rtx3090/) | [Watch EP09 (4K · Premieres 2026-12-29)](https://youtu.be/7DQcGDnhqmE) |
 
 ## Verification Policy
 - **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).
