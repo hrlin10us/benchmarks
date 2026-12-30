@@ -3,7 +3,7 @@
 Companion raw data, sanitized logs, browser replay screenshots, and SHA-256 verification ledger for **The Load Test — EP10**:
 **Dual RTX 3090 Local AI Agent Test: Why the Slowest 220B Won (321 Runs + 1M Context)**
 
-> Video link will be added immediately upon premiere (`2026-12-30 12:00 PM EST` / `2026-12-31 02:00 JST`).
+> Watch EP10 (4K30 · Premieres `2026-12-30 12:00 PM EST` / `2026-12-31 02:00 JST`): https://youtu.be/OHYEwKTXSQE
 
 ## Hardware Baseline (Pre-Upgrade 96 GB + NV4 NVLink)
 - **Host**: Core Ultra 7 270K Plus (24C) · **96 GB DDR5** · **2x NVIDIA RTX 3090 24 GB** with physical 4-link NVLink (`NV4`) installed
