@@ -1,0 +1,17 @@
+﻿model_id,case,coordinates,passed,actions,wall_s,first_raw_x,first_raw_y,first_applied_x,first_applied_y,replayed_first_panel,final_panel,final_stage,saved_count,error
+A,service,pixel,False,18,18.9944,95,169,95,169,Home,Home,list,0,Action budget exhausted.
+A,service,normalized_0_1000,True,8,8.649,95,171,91,116,Requests,Requests,saved,1,
+A,reconcile,pixel,False,18,19.0692,428,170,428,170,Home,Ledger,list,0,Action budget exhausted.
+A,reconcile,normalized_0_1000,True,8,8.6238,430,169,412,115,Rates,Ledger,saved,1,
+A,appointment,pixel,False,18,19.0174,217,169,217,169,Home,Home,list,0,Action budget exhausted.
+A,appointment,normalized_0_1000,False,18,15.581,,,,,Home,Home,list,0,Action budget exhausted.
+A,catalog,pixel,False,18,18.6265,532,170,532,170,Home,Home,list,0,Action budget exhausted.
+A,catalog,normalized_0_1000,False,18,17.6337,534,171,512,116,Catalog,Catalog,list,0,Action budget exhausted.
+B,service,pixel,False,18,55.1029,94,116,94,116,Requests,Requests,edit,0,Action budget exhausted.
+B,service,normalized_0_1000,False,18,58.1785,94,169,90,115,Requests,Requests,edit,0,Action budget exhausted.
+B,reconcile,pixel,False,18,55.348,431,167,431,167,Home,Ledger,edit,0,Action budget exhausted.
+B,reconcile,normalized_0_1000,True,11,35.9218,431,169,413,115,Rates,Ledger,saved,1,
+B,appointment,pixel,False,18,55.1665,206,169,206,169,Home,Calendar,edit,0,Action budget exhausted.
+B,appointment,normalized_0_1000,True,7,24.5828,217,169,208,115,Calendar,Calendar,saved,1,
+B,catalog,pixel,False,18,54.6241,510,139,510,139,Home,Catalog,list,0,Action budget exhausted.
+B,catalog,normalized_0_1000,False,18,56.7122,532,169,510,115,Catalog,Catalog,list,0,Action budget exhausted.

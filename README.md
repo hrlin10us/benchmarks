@@ -15,6 +15,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP07** | Meta Muse-Glimmer-1.5-30B vs Qwen4-35B-A3B vs Mistral NemoChonk-95B: Real 512K, 1M & One-Flag 6.2× Coding Comeback (35 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep07-glimmer15-qwen4-nemochonk95b-rtx3090/`](./ep07-glimmer15-qwen4-nemochonk95b-rtx3090/) | [Watch EP07 (4K · Premieres 2026-12-25)](https://youtu.be/JIRxqKXp90E) |
 | **EP08** | Muse Glimmer 1.5 vs Qwen 3.8 27B on Dual RTX 3090: Same Engine, Abliterated & Vision Test (58 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/`](./ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/) | [Watch EP08 (4K · Premieres 2026-12-27)](https://youtu.be/8qlAyS_5zkQ) |
 | **EP09** | Local AI vs Cloud API Cost (2027): Dual RTX 3090 Power Bill vs Claude, GPT-6 & DeepSeek (78 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink · 200W–450W) | [`ep09-local-ai-vs-cloud-cost-rtx3090/`](./ep09-local-ai-vs-cloud-cost-rtx3090/) | [Watch EP09 (4K · Premieres 2026-12-29)](https://youtu.be/7DQcGDnhqmE) |
+| **EP10** | Dual RTX 3090 Local AI Agent Test: Why the Slowest 220B Won (329 Trials + 1M Context & TCP Reconnect) | 2× RTX 3090 (`NV4` NVLink) · 96GB DDR5 | [`ep10-dual-3090-ai-agents-1m-context/`](./ep10-dual-3090-ai-agents-1m-context/) | Premiering 2026-12-31 02:00 JST (link pending upload) |
 
 ## Verification Policy
 - **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).

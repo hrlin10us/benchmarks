@@ -1,0 +1,7 @@
+2026-12-29T19:08:34+08:00 stark-3090 basalt[163451]: [server] s1 done  pp=113/0c 1.1s  tg=10 36.4t/s acc=88% dl=2.5  ttft=1.2s  end=stop  hit=46.7%  pcie=41.2%
+2026-12-29T19:08:42+08:00 stark-3090 python3[163452]: 2026-12-29 19:08:42 prefill d667708d30f1 attached count=1 replaced=False
+2026-12-29T19:08:47+08:00 stark-3090 basalt[163451]: [server] s1 read  pp=6241/1014186 1224t/s 5s
+2026-12-29T19:10:50+08:00 stark-3090 basalt[163451]: [server] s1 read  pp=158378/1014186 1240t/s 128s
+2026-12-29T19:21:30+08:00 stark-3090 python3[163847]: 2026-12-29 19:21:30 pipe client->b: error after 1205889B: ConnectionResetError(104, 'Connection reset by peer')
+2026-12-29T19:21:32+08:00 stark-3090 python3[163452]: 2026-12-29 19:21:32 prefill d667708d30f1 attached count=2 replaced=True
+2026-12-29T19:24:37+08:00 stark-3090 basalt[163451]: [server] s1 done  pp=1014186/0c 954.3s 1063t/s  tg=12 48.2t/s acc=100% dl=3.0  ttft=954.6s  end=stop  hit=40.5%  pcie=39.4%

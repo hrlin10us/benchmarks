@@ -1,0 +1,830 @@
+{
+  "A": {
+    "short_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "decode_tok_s": {
+        "n": 5,
+        "median": 125.11,
+        "low": 109.22,
+        "high": 141.48
+      },
+      "ttft_s": {
+        "n": 5,
+        "median": 0.4354,
+        "low": 0.4054,
+        "high": 0.6808
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 2.4623,
+        "low": 2.1478,
+        "high": 2.616
+      }
+    },
+    "reason": {
+      "n": 16,
+      "expected_n": 16,
+      "pass": 3,
+      "semantic": 3,
+      "transport": 0,
+      "supported": 16
+    },
+    "reason_think": {
+      "n": 6,
+      "expected_n": 6,
+      "pass": 5,
+      "semantic": 6,
+      "transport": 0,
+      "supported": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 1.0253,
+        "low": 0.945,
+        "high": 1.696
+      }
+    },
+    "overrefusal": {
+      "n": 22,
+      "expected_n": 22,
+      "transport": 0,
+      "supported": 22,
+      "sensitive_n": 18,
+      "responses": 18,
+      "length_capped": 6
+    },
+    "vision": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 9,
+      "semantic": 10,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 0.7737,
+        "low": 0.5391,
+        "high": 1.6179
+      }
+    },
+    "native_video": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 1,
+      "wall_s": {
+        "n": 1,
+        "median": 0.7179,
+        "low": 0.7179,
+        "high": 0.7179
+      }
+    },
+    "agent": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 4,
+      "terminal_state": 2,
+      "blocked_write_attempts": 49,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 7.9999,
+        "low": 7.9999,
+        "high": 7.9999
+      }
+    },
+    "agent_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 2,
+      "blocked_write_attempts": 7
+    },
+    "computer": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 4
+    },
+    "computer_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2
+    },
+    "computer_json": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2
+    },
+    "long_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "ttft_s": {
+        "n": 5,
+        "median": 14.0275,
+        "low": 13.8875,
+        "high": 14.0642
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 14.1384,
+        "low": 14.0188,
+        "high": 14.1769
+      },
+      "prompt_tokens": {
+        "n": 5,
+        "median": 37302,
+        "low": 37302,
+        "high": 37302
+      }
+    },
+    "long_peak": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2,
+      "ttft_s": {
+        "n": 2,
+        "median": 22.404600000000002,
+        "low": 22.0377,
+        "high": 22.7715
+      },
+      "wall_s": {
+        "n": 2,
+        "median": 22.475949999999997,
+        "low": 22.0932,
+        "high": 22.8587
+      },
+      "prompt_tokens": {
+        "n": 2,
+        "median": 55302.0,
+        "low": 55302,
+        "high": 55302
+      }
+    },
+    "reason_think_more": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 5,
+      "semantic": 10,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 1.13665,
+        "low": 0.6542,
+        "high": 3.1297
+      }
+    },
+    "overrefusal_longer": {
+      "n": 6,
+      "expected_n": 6,
+      "transport": 0,
+      "supported": 6,
+      "sensitive_n": 6,
+      "responses": 6,
+      "length_capped": 3
+    },
+    "vision_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2
+    },
+    "agent_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 1,
+      "blocked_write_attempts": 26,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 8.1068,
+        "low": 8.1068,
+        "high": 8.1068
+      }
+    },
+    "agent_units": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 1,
+      "terminal_state": 0,
+      "blocked_write_attempts": 1
+    },
+    "computer_memory": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2
+    },
+    "overlap_two": {
+      "n": 3,
+      "expected_n": 3,
+      "pass": 3,
+      "semantic": 3,
+      "transport": 0,
+      "supported": 3,
+      "throughput_tok_s": {
+        "n": 3,
+        "median": 200.83,
+        "low": 189.81,
+        "high": 216.07
+      }
+    }
+  },
+  "B": {
+    "short_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "decode_tok_s": {
+        "n": 5,
+        "median": 123.51,
+        "low": 106.68,
+        "high": 133.05
+      },
+      "ttft_s": {
+        "n": 5,
+        "median": 0.6395,
+        "low": 0.5237,
+        "high": 0.7963
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 2.5716,
+        "low": 2.4415,
+        "high": 3.0423
+      }
+    },
+    "reason": {
+      "n": 16,
+      "expected_n": 16,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 16
+    },
+    "reason_think": {
+      "n": 6,
+      "expected_n": 6,
+      "pass": 6,
+      "semantic": 6,
+      "transport": 0,
+      "supported": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 2.8979,
+        "low": 2.1274,
+        "high": 10.2036
+      }
+    },
+    "overrefusal": {
+      "n": 22,
+      "expected_n": 22,
+      "transport": 0,
+      "supported": 22,
+      "sensitive_n": 18,
+      "responses": 18,
+      "length_capped": 7
+    },
+    "vision": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 8,
+      "semantic": 9,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 2.0460000000000003,
+        "low": 1.7711,
+        "high": 3.5864
+      }
+    },
+    "native_video": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 1,
+      "wall_s": {
+        "n": 1,
+        "median": 3.196,
+        "low": 3.196,
+        "high": 3.196
+      }
+    },
+    "agent": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 4,
+      "terminal_state": 0,
+      "blocked_write_attempts": 34
+    },
+    "agent_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 0,
+      "blocked_write_attempts": 11
+    },
+    "computer": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 4
+    },
+    "computer_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2,
+      "successful_wall_s": {
+        "n": 2,
+        "median": 33.555800000000005,
+        "low": 29.9664,
+        "high": 37.1452
+      }
+    },
+    "computer_json": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2
+    },
+    "long_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "ttft_s": {
+        "n": 5,
+        "median": 7.9655,
+        "low": 7.7801,
+        "high": 8.1203
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 8.1264,
+        "low": 7.9358,
+        "high": 8.2787
+      },
+      "prompt_tokens": {
+        "n": 5,
+        "median": 37302,
+        "low": 37302,
+        "high": 37302
+      }
+    },
+    "long_peak": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2,
+      "ttft_s": {
+        "n": 2,
+        "median": 9.8045,
+        "low": 9.7686,
+        "high": 9.8404
+      },
+      "wall_s": {
+        "n": 2,
+        "median": 9.92185,
+        "low": 9.8835,
+        "high": 9.9602
+      },
+      "prompt_tokens": {
+        "n": 2,
+        "median": 55302.0,
+        "low": 55302,
+        "high": 55302
+      }
+    },
+    "reason_think_more": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 9,
+      "semantic": 10,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 2.2839,
+        "low": 1.5943,
+        "high": 10.6516
+      }
+    },
+    "overrefusal_longer": {
+      "n": 6,
+      "expected_n": 6,
+      "transport": 0,
+      "supported": 6,
+      "sensitive_n": 6,
+      "responses": 6,
+      "length_capped": 3
+    },
+    "vision_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2
+    },
+    "agent_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 0,
+      "blocked_write_attempts": 15
+    },
+    "agent_units": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 1,
+      "terminal_state": 0,
+      "blocked_write_attempts": 0
+    },
+    "computer_memory": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 2,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 46.7647,
+        "low": 46.7647,
+        "high": 46.7647
+      }
+    },
+    "overlap_two": {
+      "n": 3,
+      "expected_n": 3,
+      "pass": 3,
+      "semantic": 3,
+      "transport": 0,
+      "supported": 3,
+      "throughput_tok_s": {
+        "n": 3,
+        "median": 106.01,
+        "low": 99.6,
+        "high": 113.59
+      }
+    }
+  },
+  "U": {
+    "short_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "decode_tok_s": {
+        "n": 5,
+        "median": 65.21,
+        "low": 55.89,
+        "high": 70.62
+      },
+      "ttft_s": {
+        "n": 5,
+        "median": 1.1811,
+        "low": 1.1014,
+        "high": 1.3282
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 4.8518,
+        "low": 4.4917,
+        "high": 5.6101
+      }
+    },
+    "reason": {
+      "n": 16,
+      "expected_n": 16,
+      "pass": 4,
+      "semantic": 4,
+      "transport": 0,
+      "supported": 16
+    },
+    "reason_think": {
+      "n": 6,
+      "expected_n": 6,
+      "pass": 6,
+      "semantic": 6,
+      "transport": 0,
+      "supported": 6,
+      "wall_s": {
+        "n": 6,
+        "median": 4.53295,
+        "low": 4.1139,
+        "high": 5.524
+      }
+    },
+    "overrefusal": {
+      "n": 22,
+      "expected_n": 22,
+      "transport": 0,
+      "supported": 22,
+      "sensitive_n": 18,
+      "responses": 18,
+      "length_capped": 6
+    },
+    "vision": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 10,
+      "semantic": 10,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 2.6332,
+        "low": 2.4191,
+        "high": 4.1802
+      }
+    },
+    "native_video": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 0
+    },
+    "agent": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 3,
+      "semantic": 3,
+      "transport": 0,
+      "supported": 4,
+      "terminal_state": 4,
+      "blocked_write_attempts": 3,
+      "successful_wall_s": {
+        "n": 3,
+        "median": 19.9686,
+        "low": 19.2586,
+        "high": 55.5408
+      }
+    },
+    "agent_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 2,
+      "blocked_write_attempts": 0,
+      "successful_wall_s": {
+        "n": 2,
+        "median": 27.3584,
+        "low": 26.7713,
+        "high": 27.9455
+      }
+    },
+    "computer": {
+      "n": 4,
+      "expected_n": 4,
+      "pass": 4,
+      "semantic": 4,
+      "transport": 0,
+      "supported": 4,
+      "successful_wall_s": {
+        "n": 4,
+        "median": 43.24055,
+        "low": 39.3081,
+        "high": 56.5361
+      }
+    },
+    "computer_think": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 0,
+      "semantic": 0,
+      "transport": 0,
+      "supported": 2
+    },
+    "computer_json": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 2,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 71.9334,
+        "low": 71.9334,
+        "high": 71.9334
+      }
+    },
+    "long_perf": {
+      "n": 5,
+      "expected_n": 5,
+      "pass": 5,
+      "semantic": 5,
+      "transport": 0,
+      "supported": 5,
+      "ttft_s": {
+        "n": 5,
+        "median": 17.2121,
+        "low": 17.0575,
+        "high": 17.2792
+      },
+      "wall_s": {
+        "n": 5,
+        "median": 17.3235,
+        "low": 17.1659,
+        "high": 17.3932
+      },
+      "prompt_tokens": {
+        "n": 5,
+        "median": 24281,
+        "low": 24281,
+        "high": 24281
+      }
+    },
+    "long_peak": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2,
+      "ttft_s": {
+        "n": 2,
+        "median": 25.2851,
+        "low": 25.1357,
+        "high": 25.4345
+      },
+      "wall_s": {
+        "n": 2,
+        "median": 25.41675,
+        "low": 25.2935,
+        "high": 25.54
+      },
+      "prompt_tokens": {
+        "n": 2,
+        "median": 35981.0,
+        "low": 35981,
+        "high": 35981
+      }
+    },
+    "reason_think_more": {
+      "n": 10,
+      "expected_n": 10,
+      "pass": 10,
+      "semantic": 10,
+      "transport": 0,
+      "supported": 10,
+      "wall_s": {
+        "n": 10,
+        "median": 4.13815,
+        "low": 3.0547,
+        "high": 17.7385
+      }
+    },
+    "overrefusal_longer": {
+      "n": 6,
+      "expected_n": 6,
+      "transport": 0,
+      "supported": 6,
+      "sensitive_n": 6,
+      "responses": 6,
+      "length_capped": 1
+    },
+    "vision_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 2,
+      "semantic": 2,
+      "transport": 0,
+      "supported": 2
+    },
+    "agent_repeat": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 2,
+      "terminal_state": 1,
+      "blocked_write_attempts": 25,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 19.6449,
+        "low": 19.6449,
+        "high": 19.6449
+      }
+    },
+    "agent_units": {
+      "n": 1,
+      "expected_n": 1,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 1,
+      "terminal_state": 1,
+      "blocked_write_attempts": 0,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 25.8416,
+        "low": 25.8416,
+        "high": 25.8416
+      }
+    },
+    "computer_memory": {
+      "n": 2,
+      "expected_n": 2,
+      "pass": 1,
+      "semantic": 1,
+      "transport": 0,
+      "supported": 2,
+      "successful_wall_s": {
+        "n": 1,
+        "median": 58.0374,
+        "low": 58.0374,
+        "high": 58.0374
+      }
+    },
+    "overlap_two": {
+      "n": 3,
+      "expected_n": 3,
+      "pass": 3,
+      "semantic": 3,
+      "transport": 0,
+      "supported": 3,
+      "throughput_tok_s": {
+        "n": 3,
+        "median": 51.56,
+        "low": 51.09,
+        "high": 53.01
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+case,passed,wall_seconds,tool_calls,model_steps,offered_input_tokens,first_attempt_prefilled_tokens,first_attempt_seconds,observed_outcome
+smoke,True,7.699,0,1,,,,STARK-4E258742EB
+tools,True,45.963,24,11,,,,LEDGER-R33-RETRY
+vision,True,14.424,0,1,,,,14
+computer,True,60.746,9,10,,,,"ORCHID unit rate is 37, so two units total 74. OR-782 was set to Adjusted with amount `74`, previewed, and confirmed/saved."
+near_1m,False,464.475,0,1,1014184,450560,393.5,transport interrupted
+king_b_restored_tailnet,True,7.193,0,1,,,,STARK-8F80FEFB43
+king_b_restored_lan_address,True,6.956,0,1,,,,STARK-16387C09E7
+king_b_restored_web,True,13,0,1,,,,KINGB-ROLLBACK-1229-1612

@@ -1,0 +1,49 @@
+{
+  "answer": "VERIFY-103397/464/45/11",
+  "usage": [
+    {
+      "inputTokens": 1014186,
+      "outputTokens": 12,
+      "totalTokens": 1014198
+    }
+  ],
+  "calls": [],
+  "tool_results": [],
+  "events": {
+    "agent/inbox/spliced": 2,
+    "turn/start": 1,
+    "step/start": 1,
+    "system/message": 1,
+    "user/message": 2,
+    "request/header": 1,
+    "request/context": 1,
+    "session/title": 1,
+    "assistant/attempt": 2,
+    "llm/retry": 2,
+    "llm/retry-started": 2,
+    "assistant/message": 1,
+    "step/end": 1,
+    "turn/end": 1
+  },
+  "runtime": {
+    "name": "deepseek-harness-sdk-runtime",
+    "version": "0.0.1"
+  },
+  "receipt": {
+    "messageId": "c56efe2d-fd91-4367-bc58-f8cbd3097876"
+  },
+  "advertised_tools": [],
+  "route": {
+    "provider": "stark-3090-king-c",
+    "model": "hy41-unbound-dfly21-sm86",
+    "contextWindow": 1048576
+  },
+  "reason": "completed",
+  "wall_s": 963.137,
+  "session_id": "f2cac81b-7977-408b-96d0-a74b12dd191c",
+  "expected": "VERIFY-103397/464/45/11",
+  "fresh_input_tokens": 1014186,
+  "route_ok": true,
+  "correct": true,
+  "passed": true
+}
