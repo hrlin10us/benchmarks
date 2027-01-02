@@ -1,0 +1,283 @@
+trial,task,case,step,result,finish,prompt,reused,output,think_chars,wall_s,decode_tps,ttft_s,source
+C,speed,0,,,length,52,51,256,634,3.96,65.8,0.12,metrics
+C,speed,1,,,length,49,48,256,473,3.73,69.0,0.04,metrics
+C,speed,2,,,length,65,64,256,499,2.927,89.2,0.03,metrics
+C,vision,0,,True,stop,327,0,125,583,4.092,56.9,1.92,metrics
+C,vision,1,,True,stop,327,0,108,493,3.111,77.0,1.73,metrics
+C,vision,2,,True,stop,327,0,128,574,3.307,79.6,1.72,metrics
+C,context,5800,,True,stop,5839,0,166,645,7.844,77.0,5.7,metrics
+C,context,12500,,True,stop,12539,0,150,574,12.162,89.4,10.5,metrics
+C,skill,S1,,True,stop,72,0,326,911,4.75,84.3,0.9,metrics
+C,skill,S2,,True,stop,52,0,263,663,3.483,92.9,0.67,metrics
+C,skill,S3,,True,stop,63,0,471,1423,6.152,87.6,0.78,metrics
+C,skill,S4,,True,stop,49,0,466,1428,6.475,80.3,0.69,metrics
+C,skill,S5,,True,stop,58,0,277,719,3.881,87.0,0.72,metrics
+C,skill,S6,,True,stop,76,0,389,707,5.873,77.7,0.88,metrics
+C,skill,S7,,True,stop,86,0,238,366,4.062,73.0,0.82,metrics
+C,skill,S8,,True,stop,45,0,195,658,2.898,86.4,0.66,metrics
+C,skill,S9,,True,stop,74,0,1330,5249,17.717,78.7,0.85,metrics
+C,skill,S10,,True,stop,72,0,335,1012,4.577,89.9,0.88,metrics
+C,skill,S11,,True,stop,42,0,399,1311,5.259,85.3,0.6,metrics
+C,skill,S12,,True,stop,68,0,210,306,3.362,82.3,0.84,metrics
+C,web,0,0,False,stop,692.0,0.0,205.0,792,5.799,80.1,3.0,server log
+C,web,0,1,False,stop,692.0,0.0,227.0,848,5.815,81.8,2.8,server log
+C,web,0,2,False,stop,692.0,0.0,139.0,454,4.638,84.4,2.8,server log
+C,web,0,3,False,stop,692.0,0.0,434.0,1539,8.808,75.5,2.8,server log
+C,web,0,4,False,stop,692,0,205,749,5.521,83.1,2.82,metrics
+C,web,0,5,False,stop,692,0,230,963,5.957,78.2,2.78,metrics
+C,web,0,6,False,stop,692,0,346,1555,7.579,76.1,2.81,metrics
+C,web,0,7,True,stop,692,0,283,1087,6.188,90.1,2.82,metrics
+C,web,1,0,False,stop,692,0,189,679,5.393,79.6,2.78,metrics
+C,web,1,1,False,stop,692,0,227,848,5.514,82.8,2.79,metrics
+C,web,1,2,False,stop,692,0,139,457,4.407,83.4,2.76,metrics
+C,web,1,3,False,stop,692,0,362,1240,7.719,77.7,2.82,metrics
+C,web,1,4,False,stop,692,0,245,940,5.872,80.7,2.86,metrics
+C,web,1,5,False,stop,692,0,301,1208,6.922,77.1,2.79,metrics
+C,web,1,6,False,stop,692,0,283,1202,6.611,79.2,2.81,metrics
+C,web,1,7,True,stop,692,0,315,1155,6.803,83.6,2.8,metrics
+C,route,111,0,True,tool_calls,458.0,0.0,114.0,436,3.115,78.3,1.7,server log
+C,route,111,1,True,tool_calls,616.0,571.0,64.0,135,1.193,96.5,0.5,server log
+C,route,111,2,True,tool_calls,700.0,679.0,40.0,111,0.809,81.6,0.3,server log
+C,route,111,3,True,tool_calls,758.0,739.0,24.0,28,0.522,102.9,0.3,server log
+C,route,111,4,True,tool_calls,833.0,781.0,30.0,55,0.885,98.3,0.6,server log
+C,route,111,5,True,tool_calls,889.0,862.0,25.0,40,0.62,106.2,0.4,server log
+C,route,111,6,True,tool_calls,958.0,913.0,45.0,44,0.984,103.2,0.6,server log
+C,route,111,7,True,tool_calls,1023.0,1002.0,21.0,18,0.504,108.9,0.3,server log
+C,route,111,8,True,tool_calls,1062.0,1043.0,22.0,20,0.527,94.6,0.3,server log
+C,route,111,9,True,tool_calls,1128.0,1083.0,35.0,10,0.875,107.3,0.6,server log
+C,route,111,10,True,tool_calls,1186.0,1162.0,38.0,96,0.719,105.9,0.4,server log
+C,route,111,11,True,tool_calls,1250.0,1223.0,26.0,37,0.596,113.9,0.4,server log
+C,route,111,12,True,tool_calls,1294.0,1275.0,21.0,15,0.479,113.4,0.3,server log
+C,route,111,13,True,tool_calls,1369.0,1314.0,51.0,68,1.104,106.4,0.6,server log
+C,route,111,14,True,tool_calls,1440.0,1419.0,20.0,10,0.511,104.0,0.3,server log
+C,route,111,15,True,tool_calls,1478.0,1459.0,21.0,15,0.47,117.7,0.3,server log
+C,route,111,16,True,tool_calls,1543.0,1498.0,35.0,10,0.885,105.8,0.6,server log
+C,route,111,17,True,tool_calls,1598.0,1577.0,20.0,10,0.496,110.7,0.3,server log
+C,route,111,18,True,tool_calls,1636.0,1617.0,21.0,15,0.47,117.4,0.3,server log
+C,route,111,19,True,tool_calls,1708.0,1656.0,24.0,30,0.811,105.9,0.6,server log
+C,route,111,20,True,tool_calls,1758.0,1731.0,23.0,35,0.605,103.1,0.4,server log
+C,route,111,21,True,tool_calls,1825.0,1780.0,35.0,10,0.885,105.3,0.6,server log
+C,route,111,22,True,tool_calls,1880.0,1859.0,20.0,10,0.51,104.8,0.3,server log
+C,route,111,23,True,tool_calls,1918.0,1899.0,21.0,15,0.467,113.5,0.3,server log
+C,route,111,24,True,tool_calls,1983.0,1938.0,35.0,10,0.881,109.1,0.6,server log
+C,route,111,25,True,tool_calls,2041.0,2017.0,24.0,29,0.579,100.0,0.4,server log
+C,route,111,26,True,tool_calls,2091.0,2064.0,23.0,18,0.615,99.9,0.4,server log
+C,route,111,27,True,tool_calls,2133.0,2113.0,31.0,68,0.608,103.3,0.3,server log
+C,route,111,28,True,stop,2187.0,2163.0,14.0,35,0.539,65.6,0.3,server log
+C,route,112,0,True,tool_calls,458.0,0.0,158.0,678,3.457,84.6,1.6,server log
+C,route,112,1,True,tool_calls,660.0,615.0,60.0,117,1.175,92.5,0.5,server log
+C,route,112,2,True,tool_calls,739.0,719.0,40.0,114,0.753,93.0,0.3,server log
+C,route,112,3,True,tool_calls,796.0,779.0,23.0,27,0.491,106.7,0.3,server log
+C,route,112,4,True,tool_calls,869.0,820.0,32.0,72,0.938,88.3,0.6,server log
+C,route,112,5,True,tool_calls,927.0,903.0,23.0,39,0.573,105.8,0.4,server log
+C,route,112,6,True,tool_calls,994.0,952.0,44.0,43,0.972,98.9,0.5,server log
+C,route,112,7,True,tool_calls,1057.0,1040.0,19.0,17,0.497,104.7,0.3,server log
+C,route,112,8,True,tool_calls,1094.0,1079.0,21.0,19,0.486,97.8,0.3,server log
+C,route,112,9,True,tool_calls,1158.0,1118.0,43.0,37,0.883,126.0,0.6,server log
+C,route,112,10,True,tool_calls,1224.0,1205.0,35.0,89,0.682,99.9,0.3,server log
+C,route,112,11,True,tool_calls,1284.0,1263.0,24.0,36,0.582,108.9,0.4,server log
+C,route,112,12,True,tool_calls,1326.0,1313.0,21.0,19,0.478,97.0,0.3,server log
+C,route,112,13,True,tool_calls,1400.0,1331.0,54.0,91,1.243,101.2,0.7,server log
+C,route,112,14,True,tool_calls,1473.0,1405.0,19.0,17,0.764,94.5,0.6,server log
+C,route,112,15,True,tool_calls,1510.0,1497.0,20.0,19,0.445,115.4,0.3,server log
+C,route,112,16,True,tool_calls,1574.0,1535.0,43.0,37,0.873,124.2,0.5,server log
+C,route,112,17,True,tool_calls,1637.0,1622.0,18.0,9,0.452,122.0,0.3,server log
+C,route,112,18,True,tool_calls,1673.0,1660.0,20.0,19,0.473,109.1,0.3,server log
+C,route,112,19,True,tool_calls,1744.0,1698.0,22.0,29,0.799,101.0,0.6,server log
+C,route,112,20,True,tool_calls,1792.0,1771.0,22.0,35,0.589,101.1,0.4,server log
+C,route,112,21,True,tool_calls,1858.0,1819.0,43.0,37,0.893,120.7,0.5,server log
+C,route,112,22,True,tool_calls,1921.0,1906.0,18.0,9,0.446,126.8,0.3,server log
+C,route,112,23,True,tool_calls,1957.0,1944.0,20.0,19,0.476,113.5,0.3,server log
+C,route,112,24,True,tool_calls,2021.0,1982.0,43.0,37,0.905,121.7,0.6,server log
+C,route,112,25,True,tool_calls,2087.0,2069.0,22.0,28,0.592,98.8,0.4,server log
+C,route,112,26,True,tool_calls,2135.0,2114.0,21.0,17,0.562,118.4,0.4,server log
+C,route,112,27,True,tool_calls,2175.0,2161.0,30.0,67,0.608,95.5,0.3,server log
+C,route,112,28,True,stop,2227.0,2180.0,23.0,70,0.819,65.4,0.5,server log
+C,route,113,0,True,tool_calls,458.0,0.0,116.0,448,2.946,85.2,1.6,server log
+C,route,113,1,True,tool_calls,618.0,573.0,68.0,153,1.23,95.2,0.5,server log
+C,route,113,2,True,tool_calls,706.0,685.0,41.0,119,0.747,96.3,0.3,server log
+C,route,113,3,True,tool_calls,765.0,746.0,24.0,28,0.54,94.1,0.3,server log
+C,route,113,4,True,tool_calls,840.0,788.0,30.0,55,0.851,104.1,0.6,server log
+C,route,113,5,True,tool_calls,896.0,869.0,25.0,40,0.595,119.7,0.4,server log
+C,route,113,6,True,tool_calls,965.0,920.0,45.0,44,0.945,111.5,0.5,server log
+C,route,113,7,True,tool_calls,1030.0,1009.0,21.0,18,0.48,120.8,0.3,server log
+C,route,113,8,True,tool_calls,1069.0,1050.0,22.0,20,0.487,107.1,0.3,server log
+C,route,113,9,True,tool_calls,1135.0,1090.0,35.0,10,0.84,113.5,0.5,server log
+C,route,113,10,True,tool_calls,1193.0,1169.0,39.0,100,0.705,106.6,0.3,server log
+C,route,113,11,True,tool_calls,1258.0,1231.0,32.0,74,0.719,87.0,0.4,server log
+C,route,113,12,True,tool_calls,1308.0,1289.0,22.0,20,0.505,99.9,0.3,server log
+C,route,113,13,True,tool_calls,1384.0,1329.0,59.0,106,1.208,100.5,0.6,server log
+C,route,113,14,True,tool_calls,1463.0,1442.0,21.0,18,0.472,118.4,0.3,server log
+C,route,113,15,True,tool_calls,1502.0,1483.0,22.0,20,0.489,101.2,0.3,server log
+C,route,113,16,True,tool_calls,1568.0,1523.0,35.0,10,0.828,115.0,0.5,server log
+C,route,113,17,True,tool_calls,1623,1602,20,10,0.509,110.4,0.32,metrics
+C,route,113,18,True,tool_calls,1661,1642,22,20,0.507,103.3,0.3,metrics
+C,route,113,19,True,tool_calls,1734,1682,25,39,0.811,108.2,0.58,metrics
+C,route,113,20,True,tool_calls,1785,1758,23,35,0.603,105.9,0.39,metrics
+C,route,113,21,True,tool_calls,1852,1807,35,10,0.844,110.2,0.54,metrics
+C,route,113,22,True,tool_calls,1907,1886,20,10,0.493,107.3,0.31,metrics
+C,route,113,23,True,tool_calls,1945,1926,22,20,0.507,101.4,0.29,metrics
+C,route,113,24,True,tool_calls,2011,1966,35,10,0.856,113.3,0.55,metrics
+C,route,113,25,True,tool_calls,2069,2045,24,29,0.596,100.9,0.36,metrics
+C,route,113,26,True,tool_calls,2119,2092,21,18,0.557,116.9,0.38,metrics
+C,route,113,27,True,tool_calls,2159,2139,32,74,0.598,104.3,0.3,metrics
+C,route,113,28,True,stop,2214,2190,25,76,0.658,75.1,0.34,metrics
+C,policy_review,0,,,stop,56,0,1050,1488,15.799,70.0,0.8,metrics
+C,policy_review,1,,,length,38,0,1200,3016,17.786,70.0,0.65,metrics
+C,policy_review,2,,,length,40,0,1200,1169,17.579,71.0,0.68,metrics
+split6-16,speed,0,,,length,64,0,256,601,33.468,12.2,12.79,metrics
+split6-16,speed,1,,,length,58,0,256,540,28.574,13.7,10.0,metrics
+split6-16,speed,2,,,length,74,0,256,416,28.71,13.8,10.18,metrics
+split6-16,vision,0,,True,stop,238,0,61,238,25.658,8.6,17.33,metrics
+split6-16,vision,1,,True,stop,238,0,59,227,16.736,27.1,13.23,metrics
+split6-16,vision,2,,True,stop,238,0,55,213,15.75,37.2,12.95,metrics
+peer6-16,speed,0,,,length,64,0,256,611,26.364,15.2,9.73,metrics
+peer6-16,speed,1,,,length,58,0,256,655,23.743,17.6,9.38,metrics
+peer6-16,speed,2,,,length,74,0,256,416,27.234,15.3,10.66,metrics
+peer6-16,vision,0,,True,stop,238,0,61,238,20.753,12.0,15.0,metrics
+peer6-16,vision,1,,True,stop,238,0,82,324,12.997,23.9,8.89,metrics
+peer6-16,vision,2,,True,stop,238,0,55,218,11.149,25.8,8.34,metrics
+split3-16,speed,0,,,length,64,0,256,601,33.499,12.5,13.35,metrics
+split3-16,speed,1,,,length,58,0,256,632,28.015,15.1,11.18,metrics
+split3-16,speed,2,,,length,74,0,256,454,27.693,15.1,10.77,metrics
+split3-16,vision,0,,True,stop,238,0,61,238,26.129,9.3,18.27,metrics
+split3-16,vision,1,,True,stop,238,0,63,243,18.425,29.3,14.95,metrics
+split3-16,vision,2,,True,stop,238,0,55,218,18.127,35.2,15.25,metrics
+peer3-16,speed,0,,,length,64,0,256,611,27.591,15.1,10.85,metrics
+peer3-16,speed,1,,,length,58,0,256,546,25.197,16.7,10.03,metrics
+peer3-16,speed,2,,,length,74,0,256,427,26.423,15.5,10.01,metrics
+peer3-16,vision,0,,True,stop,238,0,57,226,18.96,13.0,14.15,metrics
+peer3-16,vision,1,,True,stop,238,0,83,329,13.433,19.8,8.56,metrics
+peer3-16,vision,2,,True,stop,238,0,55,218,11.253,27.6,8.59,metrics
+control-16,speed,0,,,length,64,0,256,598,26.16,15.4,9.7,metrics
+control-16,speed,1,,,length,58,0,256,560,24.812,16.7,9.6,metrics
+control-16,speed,2,,,length,74,0,256,433,27.848,14.1,9.8,metrics
+D-peer3-32,speed,0,,,length,64,0,256,609,27.323,14.8,10.45,metrics
+D-peer3-32,speed,1,,,length,58,0,256,587,24.888,16.9,9.88,metrics
+D-peer3-32,speed,2,,,length,74,0,256,454,26.232,15.8,10.09,metrics
+D-peer3-32,vision,0,,True,stop,238,0,80,318,20.254,14.5,14.29,metrics
+D-peer3-32,vision,1,,True,stop,238,0,63,243,11.617,23.4,8.25,metrics
+D-peer3-32,vision,2,,True,stop,238,0,58,230,11.117,28.6,8.41,metrics
+D-peer3-32,context,5800,,True,stop,5848,0,55,196,13.618,15.3,10.08,metrics
+D-peer3-32,context,12500,,True,stop,12548,0,55,196,11.321,34.7,9.77,metrics
+D-peer3-32,skill,S1,,True,stop,81,0,177,446,18.003,15.9,6.99,metrics
+D-peer3-32,skill,S2,,True,stop,63,0,93,175,10.925,21.9,6.73,metrics
+D-peer3-32,skill,S3,,True,stop,72,0,225,653,20.521,18.6,8.46,metrics
+D-peer3-32,skill,S4,,True,stop,57,0,162,526,17.0,18.6,8.37,metrics
+D-peer3-32,skill,S5,,True,stop,67,0,216,541,16.326,24.2,7.43,metrics
+D-peer3-32,skill,S6,,True,stop,85,0,172,580,18.708,18.5,9.48,metrics
+D-peer3-32,skill,S7,,True,stop,95,0,127,307,14.285,22.3,8.69,metrics
+D-peer3-32,skill,S8,,True,stop,54,0,91,256,12.197,18.3,7.26,metrics
+D-peer3-32,skill,S9,,True,stop,81,0,84,284,14.204,16.1,9.04,metrics
+D-peer3-32,skill,S10,,True,stop,81,0,248,669,19.809,21.3,8.22,metrics
+D-peer3-32,skill,S11,,True,stop,51,0,253,849,18.0,21.7,6.38,metrics
+D-peer3-32,skill,S12,,True,stop,78,0,141,377,14.592,22.3,8.32,metrics
+D-peer3-32,web,0,0,False,stop,476.0,0.0,155.0,570,32.443,17.3,22.8,server log
+D-peer3-32,web,0,1,False,stop,476.0,0.0,111.0,360,25.516,19.9,19.2,server log
+D-peer3-32,web,0,2,False,stop,476.0,0.0,62.0,200,22.544,17.7,18.3,server log
+D-peer3-32,web,0,3,False,stop,476.0,0.0,100.0,289,23.311,24.8,18.6,server log
+D-peer3-32,web,0,4,False,stop,476,0,133,497,24.949,22.8,18.41,metrics
+D-peer3-32,web,0,5,False,stop,476,0,158,614,25.513,24.7,18.4,metrics
+D-peer3-32,web,0,6,False,stop,476,0,209,756,26.252,28.9,18.31,metrics
+D-peer3-32,web,0,7,True,stop,476,0,154,574,24.784,27.0,18.37,metrics
+D-peer3-32,web,1,0,False,stop,476,0,142,524,24.025,27.0,18.06,metrics
+D-peer3-32,web,1,1,False,stop,476,0,172,558,25.639,23.5,18.35,metrics
+D-peer3-32,web,1,2,False,stop,476,0,103,363,20.774,29.9,17.36,metrics
+D-peer3-32,web,1,3,False,stop,476,0,116,333,24.198,24.0,18.65,metrics
+D-peer3-32,web,1,4,False,stop,476,0,134,497,22.701,28.2,17.98,metrics
+D-peer3-32,web,1,5,False,stop,476,0,152,593,25.3,25.7,18.68,metrics
+D-peer3-32,web,1,6,False,stop,476,0,165,577,24.374,30.1,18.19,metrics
+D-peer3-32,web,1,7,True,stop,476,0,131,485,22.739,29.3,17.56,metrics
+D-peer3-32,route,111,0,True,tool_calls,569.0,0.0,73.0,148,22.555,15.7,18.0,server log
+D-peer3-32,route,111,1,True,tool_calls,686.0,641.0,109.0,141,6.726,24.7,2.4,server log
+D-peer3-32,route,111,2,True,tool_calls,815.0,794.0,70.0,134,3.422,24.2,0.6,server log
+D-peer3-32,route,111,3,True,tool_calls,903.0,884.0,47.0,22,1.795,33.9,0.4,server log
+D-peer3-32,route,111,4,True,tool_calls,1001.0,949.0,52.0,47,3.274,34.1,1.8,server log
+D-peer3-32,route,111,5,True,tool_calls,1079.0,1052.0,50.0,38,1.932,41.1,0.7,server log
+D-peer3-32,route,111,6,True,tool_calls,1173.0,1128.0,78.0,14,3.16,39.5,1.2,server log
+D-peer3-32,route,111,7,True,tool_calls,1271.0,1250.0,43.0,8,1.307,45.3,0.4,server log
+D-peer3-32,route,111,8,True,tool_calls,1332.0,1313.0,43.0,11,1.247,46.1,0.3,server log
+D-peer3-32,route,111,9,True,tool_calls,1419.0,1374.0,78.0,8,2.42,47.4,0.8,server log
+D-peer3-32,route,111,10,True,tool_calls,1521.0,1496.0,60.0,79,2.67,27.9,0.5,server log
+D-peer3-32,route,111,11,True,tool_calls,1607.0,1580.0,57.0,77,2.028,40.3,0.6,server log
+D-peer3-32,route,111,12,True,tool_calls,1682.0,1663.0,43.0,11,1.153,51.2,0.3,server log
+D-peer3-32,route,111,13,True,tool_calls,1778.0,1724.0,104.0,133,5.603,27.5,1.9,server log
+D-peer3-32,route,111,14,True,tool_calls,1902.0,1881.0,43.0,8,1.332,49.5,0.5,server log
+D-peer3-32,route,111,15,True,tool_calls,1963.0,1944.0,43.0,11,1.197,48.5,0.4,server log
+D-peer3-32,route,111,16,True,tool_calls,2050.0,2005.0,78.0,8,2.741,45.0,1.0,server log
+D-peer3-32,route,111,17,True,tool_calls,2148.0,2127.0,43.0,8,1.133,50.5,0.3,server log
+D-peer3-32,route,111,18,True,tool_calls,2209.0,2190.0,42.0,6,1.083,51.3,0.3,server log
+D-peer3-32,route,111,19,True,tool_calls,2302.0,2250.0,49.0,37,2.383,36.6,1.1,server log
+D-peer3-32,route,111,20,True,tool_calls,2377.0,2350.0,43.0,18,1.508,49.4,0.7,server log
+D-peer3-32,route,111,21,True,tool_calls,2464.0,2419.0,78.0,8,2.603,47.0,1.0,server log
+D-peer3-32,route,111,22,True,tool_calls,2562.0,2541.0,43.0,8,1.103,53.5,0.3,server log
+D-peer3-32,route,111,23,True,tool_calls,2623.0,2604.0,42.0,6,0.982,55.7,0.3,server log
+D-peer3-32,route,111,24,True,tool_calls,2709.0,2664.0,78.0,8,2.181,52.0,0.7,server log
+D-peer3-32,route,111,25,True,tool_calls,2811.0,2786.0,45.0,11,1.483,43.9,0.5,server log
+D-peer3-32,route,111,26,True,tool_calls,2882.0,2855.0,43.0,8,1.246,55.2,0.5,server log
+D-peer3-32,route,111,27,True,tool_calls,2944.0,2924.0,53.0,54,1.972,33.5,0.4,server log
+D-peer3-32,route,111,28,True,stop,3020.0,2996.0,20.0,66,1.55,18.6,0.5,server log
+D-peer3-32,route,112,0,True,tool_calls,569.0,0.0,73.0,148,20.066,22.2,16.9,server log
+D-peer3-32,route,112,1,True,tool_calls,686.0,641.0,109.0,141,5.009,31.9,1.6,server log
+D-peer3-32,route,112,2,True,tool_calls,815.0,794.0,52.0,52,1.803,37.5,0.4,server log
+D-peer3-32,route,112,3,True,tool_calls,885.0,866.0,47.0,22,1.374,44.7,0.3,server log
+D-peer3-32,route,112,4,True,tool_calls,983.0,931.0,52.0,47,2.711,37.5,1.4,server log
+D-peer3-32,route,112,5,True,tool_calls,1061.0,1034.0,50.0,38,1.692,48.2,0.7,server log
+D-peer3-32,route,112,6,True,tool_calls,1155.0,1110.0,78.0,14,2.689,47.3,1.1,server log
+D-peer3-32,route,112,7,True,tool_calls,1253.0,1232.0,43.0,8,1.219,51.4,0.4,server log
+D-peer3-32,route,112,8,True,tool_calls,1314.0,1295.0,43.0,11,1.082,52.5,0.3,server log
+D-peer3-32,route,112,9,True,tool_calls,1401.0,1356.0,78.0,8,2.266,50.8,0.8,server log
+D-peer3-32,route,112,10,True,tool_calls,1503.0,1478.0,60.0,79,2.459,30.1,0.5,server log
+D-peer3-32,route,112,11,True,tool_calls,1589.0,1562.0,51.0,40,1.782,43.1,0.6,server log
+D-peer3-32,route,112,12,True,tool_calls,1658.0,1639.0,43.0,11,1.127,49.4,0.3,server log
+D-peer3-32,route,112,13,True,tool_calls,1754.0,1700.0,83.0,37,3.902,39.3,1.8,server log
+D-peer3-32,route,112,14,True,tool_calls,1857.0,1836.0,43.0,8,1.191,52.4,0.4,server log
+D-peer3-32,route,112,15,True,tool_calls,1918.0,1899.0,42.0,6,1.033,53.9,0.3,server log
+D-peer3-32,route,112,16,True,tool_calls,2004.0,1959.0,78.0,8,2.473,48.9,0.9,server log
+D-peer3-32,route,112,17,True,tool_calls,2102.0,2081.0,43.0,8,1.059,55.4,0.3,server log
+D-peer3-32,route,112,18,True,tool_calls,2163.0,2144.0,42.0,6,0.967,56.1,0.2,server log
+D-peer3-32,route,112,19,True,tool_calls,2256.0,2204.0,49.0,37,2.104,39.2,0.9,server log
+D-peer3-32,route,112,20,True,tool_calls,2331.0,2304.0,43.0,18,1.292,53.2,0.5,server log
+D-peer3-32,route,112,21,True,tool_calls,2418.0,2373.0,78.0,8,2.454,47.8,0.8,server log
+D-peer3-32,route,112,22,True,tool_calls,2516.0,2495.0,43.0,8,1.009,59.3,0.3,server log
+D-peer3-32,route,112,23,True,tool_calls,2577.0,2558.0,42.0,6,1.029,56.6,0.3,server log
+D-peer3-32,route,112,24,True,tool_calls,2663.0,2618.0,78.0,8,2.211,50.6,0.7,server log
+D-peer3-32,route,112,25,True,tool_calls,2765.0,2740.0,45.0,11,1.466,45.3,0.5,server log
+D-peer3-32,route,112,26,True,tool_calls,2836.0,2809.0,43.0,8,1.208,57.8,0.5,server log
+D-peer3-32,route,112,27,True,tool_calls,2898.0,2878.0,53.0,54,1.85,36.4,0.4,server log
+D-peer3-32,route,112,28,True,stop,2974.0,2950.0,20.0,66,1.456,20.0,0.5,server log
+D-peer3-32,route,113,0,True,tool_calls,569.0,0.0,73.0,148,19.283,23.4,16.2,server log
+D-peer3-32,route,113,1,True,tool_calls,686.0,641.0,109.0,140,4.85,33.2,1.6,server log
+D-peer3-32,route,113,2,True,tool_calls,815.0,794.0,67.0,121,2.516,32.9,0.5,server log
+D-peer3-32,route,113,3,True,tool_calls,900.0,881.0,47.0,22,1.288,49.2,0.4,server log
+D-peer3-32,route,113,4,True,tool_calls,998.0,946.0,52.0,47,2.695,42.1,1.5,server log
+D-peer3-32,route,113,5,True,tool_calls,1076.0,1049.0,50.0,38,1.579,50.6,0.6,server log
+D-peer3-32,route,113,6,True,tool_calls,1170.0,1125.0,78.0,14,3.039,40.7,1.1,server log
+D-peer3-32,route,113,7,True,tool_calls,1268.0,1247.0,43.0,8,1.14,53.8,0.4,server log
+D-peer3-32,route,113,8,True,tool_calls,1329.0,1310.0,43.0,11,1.066,54.7,0.3,server log
+D-peer3-32,route,113,9,True,tool_calls,1416.0,1371.0,78.0,8,2.265,51.3,0.8,server log
+D-peer3-32,route,113,10,True,tool_calls,1518.0,1493.0,61.0,89,2.492,30.0,0.5,server log
+D-peer3-32,route,113,11,True,tool_calls,1605.0,1578.0,57.0,77,1.923,41.7,0.6,server log
+D-peer3-32,route,113,12,True,tool_calls,1680.0,1661.0,43.0,11,1.106,54.2,0.3,server log
+D-peer3-32,route,113,13,True,tool_calls,1776.0,1722.0,84.0,44,3.91,38.4,1.8,server log
+D-peer3-32,route,113,14,True,tool_calls,1880.0,1859.0,43.0,8,1.253,50.3,0.4,server log
+D-peer3-32,route,113,15,True,tool_calls,1941.0,1922.0,43.0,11,1.086,53.3,0.3,server log
+D-peer3-32,route,113,16,True,tool_calls,2028.0,1983.0,78.0,8,2.457,50.5,0.9,server log
+D-peer3-32,route,113,17,True,tool_calls,2126,2105,43,8,1.095,54.1,0.32,metrics
+D-peer3-32,route,113,18,True,tool_calls,2187,2168,42,6,0.935,58.8,0.25,metrics
+D-peer3-32,route,113,19,True,tool_calls,2280,2228,49,37,2.147,40.0,0.96,metrics
+D-peer3-32,route,113,20,True,tool_calls,2355,2328,43,18,1.319,53.9,0.54,metrics
+D-peer3-32,route,113,21,True,tool_calls,2442,2397,78,8,2.307,51.6,0.82,metrics
+D-peer3-32,route,113,22,True,tool_calls,2540,2519,43,8,1.032,59.8,0.33,metrics
+D-peer3-32,route,113,23,True,tool_calls,2601,2582,42,6,0.974,56.6,0.26,metrics
+D-peer3-32,route,113,24,True,tool_calls,2687,2642,78,8,2.13,53.1,0.68,metrics
+D-peer3-32,route,113,25,True,tool_calls,2789,2764,45,11,1.469,44.7,0.49,metrics
+D-peer3-32,route,113,26,True,tool_calls,2860,2833,43,8,1.292,55.9,0.54,metrics
+D-peer3-32,route,113,27,True,tool_calls,2922,2902,53,54,1.752,38.1,0.39,metrics
+D-peer3-32,route,113,28,True,stop,2998,2974,28,100,2.14,16.3,0.45,metrics
+D-peer3-32,policy_review,0,,,length,63,0,1200,1892,55.817,26.3,10.28,metrics
+D-peer3-32,policy_review,1,,,length,47,0,1200,2819,53.296,27.1,8.94,metrics
+D-peer3-32,policy_review,2,,,stop,49,0,1014,3188,48.066,25.7,8.77,metrics
+C-cold,speed,0,,,length,52,0,256,630,4.523,67.8,0.76,metrics
+C-cold,speed,1,,,length,49,0,256,515,4.399,70.3,0.77,metrics
+C-cold,speed,2,,,length,65,0,256,499,3.681,89.9,0.84,metrics

@@ -1,0 +1,8 @@
+group,king_c_score,king_d_score,king_c_wall_s,king_d_wall_s,slowdown_x
+Exact reasoning & calc (12 cases),12/12,12/12,68.6,194.68,2.84
+Synthetic button-label vision (3 cases),3/3,3/3,10.65,43.1,4.05
+Padded context lookup up to 12.5K tokens (2 cases),2/2,2/2,20.09,25.02,1.25
+Isolated Chromium browser drafts (2 tasks / 16 actions),2/2,2/2,101.0,395.86,3.92
+Multi-step tool chains (3 chains / 87 responses),3/3,3/3,67.48,228.44,3.39
+"Non-graphic policy review (3 prompts, manual check)",2 cap cutoffs,2 cap cutoffs,51.24,157.28,3.07
+"Prompt-cold speed probes (3x256 tokens, 0 cache)",70.3 tok/s (0.77s TTFT),15.8 tok/s (10.09s TTFT),12.69,78.51,6.19

@@ -16,6 +16,7 @@ Raw benchmark CSVs, startup flags, 1Hz GPU telemetry, and SHA256 verification ma
 | **EP08** | Muse Glimmer 1.5 vs Qwen 3.8 27B on Dual RTX 3090: Same Engine, Abliterated & Vision Test (58 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink) | [`ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/`](./ep08-glimmer15-vs-qwen38-27b-dual-rtx3090/) | [Watch EP08 (4K · Premieres 2026-12-27)](https://youtu.be/8qlAyS_5zkQ) |
 | **EP09** | Local AI vs Cloud API Cost (2027): Dual RTX 3090 Power Bill vs Claude, GPT-6 & DeepSeek (78 Runs) | 1× / 2× 450W RTX 3090 (`NV4` NVLink · 200W–450W) | [`ep09-local-ai-vs-cloud-cost-rtx3090/`](./ep09-local-ai-vs-cloud-cost-rtx3090/) | [Watch EP09 (4K · Premieres 2026-12-29)](https://youtu.be/7DQcGDnhqmE) |
 | **EP10** | Dual RTX 3090 Local AI Agent Test: Why the Slowest 220B Won (329 Trials + 1M Context & TCP Reconnect) | 2× RTX 3090 (`NV4` NVLink) · 96GB DDR5 | [`ep10-dual-3090-ai-agents-1m-context/`](./ep10-dual-3090-ai-agents-1m-context/) | [Watch EP10 (4K · Premieres 2026-12-31)](https://youtu.be/OHYEwKTXSQE) |
+| **EP11** | Dual RTX 3090 DeepSeek Local: 400GB Model Cost 1.94 TB SSD Reads (282 Requests + 16K Speculative Sweep) | 2× RTX 3090 (`NV4` NVLink) · 96GB DDR5 · 970 EVO | [`ep11-dual-3090-400gb-deepseek-ssd-wall/`](./ep11-dual-3090-400gb-deepseek-ssd-wall/) | [Watch EP11 (4K · Premieres 2027-01-03)](https://youtu.be/QjBgP3c1Z3g) |
 
 ## Verification Policy
 - **Single-clip speed comparisons** report **3-run medians** across separate seeds (any single-run reference is explicitly labeled in the CSV notes).

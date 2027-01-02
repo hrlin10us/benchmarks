@@ -1,0 +1,6 @@
+mode,draft_cap,median_decode_tps,median_ttft_s,speed_3prompts_s,vision_3imgs_s
+split,6,13.7,10.18,90.84,58.24
+split,3,15.1,11.18,89.28,62.81
+peer,6,15.3,9.73,77.41,45.0
+peer,3,15.5,10.03,79.31,43.74
+peer,off (control),15.4,9.7,78.92,
